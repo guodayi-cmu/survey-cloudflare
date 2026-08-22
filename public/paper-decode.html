@@ -335,13 +335,14 @@
     };
 
     const headers = [
-      "id","created_at","consent","is_adult","age_group","education_stage","major_category","nationality_background","region","gender_identity","gender_identity_label","gender_identity_group","gender_identity_self_describe","sexual_orientation","sexual_orientation_group","sexual_orientation_self_describe","relationship_status","relationship_willingness","love_importance","influence_factors","love_view","partner_factors","long_distance_acceptance","study_impact","relationship_core_values","conflict_handling","relationship_pressure","boundary_awareness","help_seeking","school_education_need","school_support","open_problem","open_suggestion","cf_country","turnstile_success","request_headers","duration_seconds","device_type","screen_width","screen_height","device_pixel_ratio","color_depth","timezone","languages","platform","network_type"
+      "id","created_at","consent","cross_border_consent","is_adult","age_group","education_stage","major_category","nationality_background","region","gender_identity","gender_identity_label","gender_identity_group","gender_identity_self_describe","sexual_orientation","sexual_orientation_group","sexual_orientation_self_describe","relationship_status","relationship_willingness","love_importance","influence_factors","love_view","partner_factors","long_distance_acceptance","study_impact","relationship_core_values","conflict_handling","relationship_pressure","boundary_awareness","help_seeking","school_education_need","school_support","open_problem","open_suggestion","cf_country","turnstile_success","request_headers","duration_seconds","device_type","screen_width","screen_height","device_pixel_ratio","color_depth","timezone","languages","platform","network_type"
     ];
 
     const row = {
       id: d.paper_id || "P-UNKNOWN",
       created_at: new Date().toISOString(),
       consent: 1,
+      cross_border_consent: 0,
       is_adult: d.is_adult || "",
       age_group: d.age_group || "",
       education_stage: d.education_stage || "",

@@ -132,6 +132,10 @@ export async function onRequestPost(context) {
       return json({ error: "MISSING_CONSENT" }, 400);
     }
 
+    if (body.cross_border_consent !== true) {
+      return json({ error: "MISSING_CROSS_BORDER_CONSENT" }, 400);
+    }
+
     if (body.is_adult !== "yes_18_or_above") {
       return json({ error: "AGE_RESTRICTION" }, 400);
     }
@@ -191,6 +195,7 @@ export async function onRequestPost(context) {
         INSERT INTO responses (
           created_at,
           consent,
+          cross_border_consent,
           is_adult,
           age_group,
           education_stage,
@@ -237,11 +242,12 @@ export async function onRequestPost(context) {
           platform,
           network_type
         )
-        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
         `
       )
         .bind(
           createdAt,
+          1,
           1,
           body.is_adult,
           body.age_group,

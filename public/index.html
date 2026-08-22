@@ -331,6 +331,7 @@
       <p data-i18n="ui.privacy.read_first">在开始填写前，请你仔细阅读以下说明：</p>
       <ol>
         <li><strong data-i18n="ui.privacy.data_security.title">关于数据托管与安全</strong><br><span data-i18n="ui.privacy.data_security.body">本问卷网页使用经多重第三方合规审查与数据安全检验的 Cloudflare 公司托管服务，并采用必要的访问保护与防滥用验证措施。我们会以可信、审慎和负责任的方式处理数据，所有结果仅用于群体层面的汇总统计、图表分析和结论讨论，不会将单份答卷直接关联到具体个人。</span></li>
+        <li><strong data-i18n="ui.privacy.cross_border.title">关于数据跨境存储与提供</strong><br><span data-i18n="ui.privacy.cross_border.body">为向全体受访者提供一致且更严格的数据保护，本问卷的数据托管与处理服务器位于欧盟境内，由 Cloudflare 公司在欧盟辖区运行。这意味着你所提交的匿名答卷及少量网络元数据会被传输至中国大陆境外的欧盟服务器进行存储与处理，且不会转移至其他地区。跨境传输的唯一目的，是完成本课程作业的群体统计分析，不涉及任何商业用途。我们会按欧盟《通用数据保护条例》（GDPR）这一目前公认最严格的数据保护标准处理数据。</span></li>
         <li><strong data-i18n="ui.privacy.ai.title">关于 AI 数据接触</strong><br><span data-i18n="ui.privacy.ai.body">0 AI 接触数据。所有结果不会经由任何 AI 处理。</span></li>
         <li><strong data-i18n="ui.privacy.anonymity.title">关于匿名性</strong><br><span data-i18n="ui.privacy.anonymity.body">本问卷不要求填写姓名、学号、手机号、身份证号、详细住址、宿舍号、微信号、QQ 号等可直接识别个人身份的信息。请不要在开放题中主动填写任何可识别个人身份的内容。</span></li>
         <li><strong data-i18n="ui.privacy.abuse.title">关于防滥用信息</strong><br><span data-i18n="ui.privacy.abuse.body">为防止重复提交、恶意刷票和机器人提交，系统可能会记录必要的 HTTPS 请求元数据，例如提交时间、浏览器 User-Agent、Cloudflare 提供的请求安全信息，以及经哈希处理的网络请求标识。</span></li>
@@ -343,6 +344,10 @@
       <label>
         <input type="checkbox" id="consent-check" />
         <span data-i18n="ui.privacy.consent_check">我确认已阅读以上说明，并自愿参加本问卷调查。</span>
+      </label>
+      <label>
+        <input type="checkbox" id="cross-border-consent-check" />
+        <span data-i18n="ui.privacy.cross_border_consent">我已知悉并单独同意，我的匿名答卷数据跨境传输至欧盟境内存储与处理。</span>
       </label>
       <div class="btn-row">
         <button class="btn btn-primary" id="btn-agree" disabled data-i18n="ui.button.agree">我已阅读并同意，开始填写</button>
@@ -993,6 +998,7 @@
   // Privacy modal logic
   const modal = document.getElementById("privacy-modal");
   const consentCheck = document.getElementById("consent-check");
+  const crossBorderConsentCheck = document.getElementById("cross-border-consent-check");
   const btnAgree = document.getElementById("btn-agree");
   const btnDecline = document.getElementById("btn-decline");
   const declinePage = document.getElementById("decline-page");
@@ -1001,9 +1007,11 @@
   const successPage = document.getElementById("success-page");
   const adultFields = document.getElementById("adult-fields");
 
-  consentCheck.addEventListener("change", () => {
-    btnAgree.disabled = !consentCheck.checked;
-  });
+  function updateAgreeButton() {
+    btnAgree.disabled = !(consentCheck.checked && crossBorderConsentCheck.checked);
+  }
+  consentCheck.addEventListener("change", updateAgreeButton);
+  crossBorderConsentCheck.addEventListener("change", updateAgreeButton);
 
   document.getElementById("btn-start").addEventListener("click", () => {
     document.getElementById("intro-page").style.display = "none";
@@ -1087,6 +1095,7 @@
 
     // Consent
     payload.consent = true;
+    payload.cross_border_consent = crossBorderConsentCheck.checked;
 
     // Device info
     payload.duration_seconds = Math.round((Date.now() - loadTime) / 1000);

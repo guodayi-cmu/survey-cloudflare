@@ -245,6 +245,10 @@
         "title": "Data Hosting & Security",
         "body": "This survey is hosted on Cloudflare services, which have undergone multiple third-party compliance and security audits. We handle data in a trustworthy and responsible manner. All results are used for aggregated group-level statistical analysis only."
       },
+      "cross_border": {
+        "title": "Cross-Border Data Storage & Transfer",
+        "body": "To provide all respondents with consistent and stricter data protection, this survey's data hosting and processing servers are located within the European Union, operated by Cloudflare under EU jurisdiction. This means your submitted anonymous responses and a small amount of network metadata will be transferred to EU servers outside mainland China for storage and processing, and will not be transferred to any other region. The sole purpose of the cross-border transfer is course-assignment group-level statistical analysis, and it involves no commercial use. Data is processed under the EU General Data Protection Regulation (GDPR), currently the strictest widely recognized data protection standard."
+      },
       "anonymity": {
         "title": "Anonymity",
         "body": "This survey does not require name, student ID, phone number, ID card number, detailed address, dorm number, WeChat, or QQ. Please do not include any personally identifiable information in open-ended responses."
@@ -266,6 +270,7 @@
         "body": "If you are under 18, it is recommended not to continue with questions involving gender identity, sexual orientation, and relationship experience. The system will determine whether to proceed based on your age and education stage selection."
       },
       "consent_check": "I confirm that I have read the above and voluntarily participate in this survey.",
+      "cross_border_consent": "I am aware of and separately consent to the cross-border transfer of my anonymous responses to the EU for storage and processing.",
       "paper_option": "If online submission is inconvenient, you may also choose",
       "paper_link": "📄 Paper mail submission",
       "ai": {
