@@ -460,6 +460,15 @@
     "sexual_orientation_self_describe": {
       "label": "你可以用自己的語言描述。",
       "placeholder": "最多 80 字"
+    },
+    "influence_factors": {
+      "label": "哪些因素影響你目前的戀愛狀態？"
+    },
+    "partner_factors": {
+      "label": "擇偶時你最看重什麼？"
+    },
+    "sexual_orientation": {
+      "label": "你的性取向更接近以下哪一項？"
     }
   },
   "options": {
@@ -1559,5 +1568,7 @@
     "MY": "馬來西亞",
     "MG": "馬達加斯加",
     "LB": "黎巴嫩"
-  }
+  },
+  "gender.search_placeholder": "搜尋...",
+  "gender.no_results": "找不到符合的選項，您可以選擇「其他／自行描述」。"
 }
