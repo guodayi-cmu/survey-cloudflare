@@ -175,10 +175,10 @@
   </div>
 
   <div class="step-bar">
-    <div class="step active" id="step1"><span class="step-num">01</span>在线填写问卷</div>
-    <div class="step" id="step2"><span class="step-num">02</span>本地加密</div>
-    <div class="step" id="step3"><span class="step-num">03</span>打印密文</div>
-    <div class="step" id="step4"><span class="step-num">04</span>邮寄纸质密文</div>
+    <div class="step active" id="step1"><span class="step-num">01</span><span data-i18n="ui.encrypt.step1">在线填写问卷</span></div>
+    <div class="step" id="step2"><span class="step-num">02</span><span data-i18n="ui.encrypt.step2">本地加密</span></div>
+    <div class="step" id="step3"><span class="step-num">03</span><span data-i18n="ui.encrypt.step3">打印密文</span></div>
+    <div class="step" id="step4"><span class="step-num">04</span><span data-i18n="ui.encrypt.step4">邮寄纸质密文</span></div>
   </div>
 
   <div class="password-box no-print">
@@ -193,27 +193,27 @@
     <div class="panel">
       <h2 data-i18n="sections.background">一、筛查与基本背景</h2>
       <div class="field">
-        <label>Q1. 是否年满 18 岁</label>
+        <label>Q1. <span data-i18n="questions.is_adult.label">是否年满 18 岁</span></label>
         <select name="is_adult" required data-i18n-options="is_adult"></select>
       </div>
       <div class="field">
-        <label>Q2. 年龄段</label>
+        <label>Q2. <span data-i18n="questions.age_group.label">年龄段</span></label>
         <select name="age_group" required data-i18n-options="age_group"></select>
       </div>
       <div class="field">
-        <label>Q3. 教育阶段</label>
+        <label>Q3. <span data-i18n="questions.education_stage.label">教育阶段</span></label>
         <select name="education_stage" required data-i18n-options="education_stage"></select>
       </div>
       <div class="field">
-        <label>Q4. 专业大类（选填）</label>
+        <label>Q4. <span data-i18n="questions.major_category.label">专业大类</span> <span data-i18n="ui.common.optional">（选填）</span></label>
         <select name="major_category" data-i18n-options="major_category"></select>
       </div>
       <div class="field">
-        <label>Q5. 国籍/户籍背景（选填）</label>
+        <label>Q5. <span data-i18n="questions.nationality_background.label">国籍/户籍背景</span> <span data-i18n="ui.common.optional">（选填）</span></label>
         <select name="nationality_background" data-i18n-options="nationality_background"></select>
       </div>
       <div class="field">
-        <label>Q6. 所在地区（选填）</label>
+        <label>Q6. <span data-i18n="questions.region.label">所在地区</span> <span data-i18n="ui.common.optional">（选填）</span></label>
         <select name="region" data-i18n-options="region"></select>
       </div>
     </div>
@@ -221,29 +221,29 @@
     <div class="panel">
       <h2 data-i18n="sections.gender">二、性别认同与性取向</h2>
       <div class="field">
-        <label>Q5. 性别认同（选填）</label>
+        <label>Q7. <span data-i18n="questions.gender_identity.label">性别认同</span> <span data-i18n="ui.common.optional">（选填）</span></label>
         <div class="combobox" id="gender-combobox">
-          <div class="combobox-input" id="gender-display" tabindex="0">请选择或搜索你的自我性别认同</div>
+          <div class="combobox-input" id="gender-display" tabindex="0" data-i18n="ui.gender.display_placeholder">请选择或搜索你的自我性别认同</div>
           <input type="hidden" name="gender_identity" id="gender-value" />
           <input type="hidden" name="gender_identity_label" id="gender-label" />
           <div class="combobox-dropdown" id="gender-dropdown">
             <div class="combobox-search">
-              <input type="text" id="gender-search" placeholder="搜索..." autocomplete="off" />
+              <input type="text" id="gender-search" data-i18n-placeholder="gender.search_placeholder" placeholder="搜索..." autocomplete="off" />
             </div>
             <div id="gender-options"></div>
           </div>
         </div>
         <div id="gender-self-describe-box" style="display:none; margin-top:8px;">
-          <label style="font-size:13px; color:#888;">你可以用自己的语言描述。请不要填写姓名、学号、联系方式等身份信息。</label>
-          <input type="text" name="gender_identity_self_describe" id="gender-self-describe" maxlength="80" placeholder="最多 80 字" style="width:100%; margin-top:4px;" />
+          <label style="font-size:13px; color:#888;" data-i18n="questions.gender_identity_self_describe.label">你可以用自己的语言描述。请不要填写姓名、学号、联系方式等身份信息。</label>
+          <input type="text" name="gender_identity_self_describe" id="gender-self-describe" maxlength="80" data-i18n-placeholder="questions.gender_identity_self_describe.placeholder" placeholder="最多 80 字" style="width:100%; margin-top:4px;" />
         </div>
       </div>
       <div class="field">
-        <label>Q6. 性取向（选填）</label>
+        <label>Q8. <span data-i18n="questions.sexual_orientation.label">性取向</span> <span data-i18n="ui.common.optional">（选填）</span></label>
         <select name="sexual_orientation" id="sexual-orientation-select" data-i18n-options="sexual_orientation"></select>
         <div id="so-self-describe-box" style="display:none; margin-top:8px;">
-          <label style="font-size:13px; color:#888;">你可以用自己的语言描述。请不要填写姓名、学号、联系方式等身份信息。</label>
-          <input type="text" name="sexual_orientation_self_describe" id="so-self-describe" maxlength="80" placeholder="最多 80 字" style="width:100%; margin-top:4px;" />
+          <label style="font-size:13px; color:#888;" data-i18n="questions.gender_identity_self_describe.label">你可以用自己的语言描述。请不要填写姓名、学号、联系方式等身份信息。</label>
+          <input type="text" name="sexual_orientation_self_describe" id="so-self-describe" maxlength="80" data-i18n-placeholder="questions.sexual_orientation_self_describe.placeholder" placeholder="最多 80 字" style="width:100%; margin-top:4px;" />
         </div>
       </div>
     </div>
@@ -251,11 +251,11 @@
     <div class="panel">
       <h2 data-i18n="sections.relationship">三、恋爱现状</h2>
       <div class="field">
-        <label>Q7. 恋爱状态（选填）</label>
+        <label>Q9. <span data-i18n="questions.relationship_status.label">恋爱状态</span> <span data-i18n="ui.common.optional">（选填）</span></label>
         <select name="relationship_status" data-i18n-options="relationship_status"></select>
       </div>
       <div class="field">
-        <label>Q8. 恋爱意愿（选填）</label>
+        <label>Q10. <span data-i18n="questions.relationship_willingness.label">恋爱意愿</span> <span data-i18n="ui.common.optional">（选填）</span></label>
         <select name="relationship_willingness" data-i18n-options="relationship_willingness"></select>
       </div>
     </div>
@@ -263,81 +263,81 @@
     <div class="panel">
       <h2 data-i18n="sections.views">四、恋爱观念与影响因素</h2>
       <div class="field">
-        <label>Q11. 你认为恋爱在大学生活中重要吗？（选填）</label>
+        <label>Q11. <span data-i18n="questions.love_importance.label">你认为恋爱在大学生活中重要吗？</span> <span data-i18n="ui.common.optional">（选填）</span></label>
         <select name="love_importance" data-i18n-options="love_importance"></select>
       </div>
       <div class="field">
-        <label>Q12. 哪些因素影响你目前的恋爱状态？（可多选）</label>
+        <label>Q12. <span data-i18n="questions.influence_factors.label">哪些因素影响你目前的恋爱状态？</span> <span data-i18n="ui.common.multiple">（可多选）</span></label>
         <div class="checkbox-group">
-          <label><input type="checkbox" name="influence_factors" value="academic_pressure" /> 学业压力</label>
-          <label><input type="checkbox" name="influence_factors" value="small_social_circle" /> 社交圈较小</label>
-          <label><input type="checkbox" name="influence_factors" value="lack_of_suitable_partner" /> 缺少合适的交往对象</label>
-          <label><input type="checkbox" name="influence_factors" value="financial_constraints" /> 经济因素</label>
-          <label><input type="checkbox" name="influence_factors" value="family_expectations" /> 家庭期望或态度</label>
-          <label><input type="checkbox" name="influence_factors" value="personal_goals" /> 个人发展目标优先</label>
-          <label><input type="checkbox" name="influence_factors" value="past_experiences" /> 过往经历影响</label>
-          <label><input type="checkbox" name="influence_factors" value="social_media_influence" /> 社交媒体影响</label>
-          <label><input type="checkbox" name="influence_factors" value="peer_pressure" /> 同辈压力</label>
-          <label><input type="checkbox" name="influence_factors" value="no_time" /> 没有足够时间</label>
-          <label><input type="checkbox" name="influence_factors" value="prefer_not_to_say" /> 不愿透露</label>
+          <label><input type="checkbox" name="influence_factors" value="academic_pressure" /> <span data-i18n="options.academic_pressure">学业压力</span></label>
+          <label><input type="checkbox" name="influence_factors" value="small_social_circle" /> <span data-i18n="options.small_social_circle">社交圈较小</span></label>
+          <label><input type="checkbox" name="influence_factors" value="lack_of_suitable_partner" /> <span data-i18n="options.lack_of_suitable_partner">缺少合适的交往对象</span></label>
+          <label><input type="checkbox" name="influence_factors" value="financial_constraints" /> <span data-i18n="options.financial_constraints">经济因素</span></label>
+          <label><input type="checkbox" name="influence_factors" value="family_expectations" /> <span data-i18n="options.family_expectations">家庭期望或态度</span></label>
+          <label><input type="checkbox" name="influence_factors" value="personal_goals" /> <span data-i18n="options.personal_goals">个人发展目标优先</span></label>
+          <label><input type="checkbox" name="influence_factors" value="past_experiences" /> <span data-i18n="options.past_experiences">过往经历影响</span></label>
+          <label><input type="checkbox" name="influence_factors" value="social_media_influence" /> <span data-i18n="options.social_media_influence">社交媒体影响</span></label>
+          <label><input type="checkbox" name="influence_factors" value="peer_pressure" /> <span data-i18n="options.peer_pressure">同辈压力</span></label>
+          <label><input type="checkbox" name="influence_factors" value="no_time" /> <span data-i18n="options.no_time">没有足够时间</span></label>
+          <label><input type="checkbox" name="influence_factors" value="prefer_not_to_say" /> <span data-i18n="options.prefer_not_to_say">不愿透露</span></label>
         </div>
       </div>
       <div class="field">
-        <label>Q13. 你的恋爱观更接近以下哪种？（选填）</label>
+        <label>Q13. <span data-i18n="questions.love_view.label">你的恋爱观更接近以下哪种？</span> <span data-i18n="ui.common.optional">（选填）</span></label>
         <select name="love_view" data-i18n-options="love_view"></select>
       </div>
       <div class="field">
-        <label>Q14. 择偶时你最看重什么？（可多选）</label>
+        <label>Q14. <span data-i18n="questions.partner_factors.label">择偶时你最看重什么？</span> <span data-i18n="ui.common.multiple">（可多选）</span></label>
         <div class="checkbox-group">
-          <label><input type="checkbox" name="partner_factors" value="personality" /> 性格相合</label>
-          <label><input type="checkbox" name="partner_factors" value="appearance" /> 外貌形象</label>
-          <label><input type="checkbox" name="partner_factors" value="values_match" /> 三观一致</label>
-          <label><input type="checkbox" name="partner_factors" value="education_background" /> 教育背景</label>
-          <label><input type="checkbox" name="partner_factors" value="family_background" /> 家庭背景</label>
-          <label><input type="checkbox" name="partner_factors" value="sense_of_humor" /> 幽默感</label>
-          <label><input type="checkbox" name="partner_factors" value="emotional_stability" /> 情绪稳定</label>
-          <label><input type="checkbox" name="partner_factors" value="ambition" /> 上进心</label>
-          <label><input type="checkbox" name="partner_factors" value="shared_interests" /> 共同兴趣</label>
-          <label><input type="checkbox" name="partner_factors" value="financial_stability" /> 经济稳定</label>
-          <label><input type="checkbox" name="partner_factors" value="physical_attraction" /> 身体吸引力</label>
-          <label><input type="checkbox" name="partner_factors" value="kindness" /> 善良体贴</label>
-          <label><input type="checkbox" name="partner_factors" value="prefer_not_to_say" /> 不愿透露</label>
+          <label><input type="checkbox" name="partner_factors" value="personality" /> <span data-i18n="options.personality">性格相合</span></label>
+          <label><input type="checkbox" name="partner_factors" value="appearance" /> <span data-i18n="options.appearance">外貌形象</span></label>
+          <label><input type="checkbox" name="partner_factors" value="values_match" /> <span data-i18n="options.values_match">三观一致</span></label>
+          <label><input type="checkbox" name="partner_factors" value="education_background" /> <span data-i18n="options.education_background">教育背景</span></label>
+          <label><input type="checkbox" name="partner_factors" value="family_background" /> <span data-i18n="options.family_background">家庭背景</span></label>
+          <label><input type="checkbox" name="partner_factors" value="sense_of_humor" /> <span data-i18n="options.sense_of_humor">幽默感</span></label>
+          <label><input type="checkbox" name="partner_factors" value="emotional_stability" /> <span data-i18n="options.emotional_stability">情绪稳定</span></label>
+          <label><input type="checkbox" name="partner_factors" value="ambition" /> <span data-i18n="options.ambition">上进心</span></label>
+          <label><input type="checkbox" name="partner_factors" value="shared_interests" /> <span data-i18n="options.shared_interests">共同兴趣</span></label>
+          <label><input type="checkbox" name="partner_factors" value="financial_stability" /> <span data-i18n="options.financial_stability">经济稳定</span></label>
+          <label><input type="checkbox" name="partner_factors" value="physical_attraction" /> <span data-i18n="options.physical_attraction">身体吸引力</span></label>
+          <label><input type="checkbox" name="partner_factors" value="kindness" /> <span data-i18n="options.kindness">善良体贴</span></label>
+          <label><input type="checkbox" name="partner_factors" value="prefer_not_to_say" /> <span data-i18n="options.prefer_not_to_say">不愿透露</span></label>
         </div>
       </div>
       <div class="field">
-        <label>Q15. 你能接受异地恋吗？（选填）</label>
+        <label>Q15. <span data-i18n="questions.long_distance_acceptance.label">你能接受异地恋吗？</span> <span data-i18n="ui.common.optional">（选填）</span></label>
         <select name="long_distance_acceptance" data-i18n-options="long_distance_acceptance"></select>
       </div>
       <div class="field">
-        <label>Q16. 你认为恋爱对学业有什么影响？（选填）</label>
+        <label>Q16. <span data-i18n="questions.study_impact.label">你认为恋爱对学业有什么影响？</span> <span data-i18n="ui.common.optional">（选填）</span></label>
         <select name="study_impact" data-i18n-options="study_impact"></select>
       </div>
       <div class="field">
-        <label>Q17. 你认为恋爱关系中最重要的是什么？（选填）</label>
+        <label>Q17. <span data-i18n="questions.relationship_core_values.label">你认为恋爱关系中最重要的是什么？</span> <span data-i18n="ui.common.optional">（选填）</span></label>
         <select name="relationship_core_values" data-i18n-options="relationship_core_values"></select>
       </div>
       <div class="field">
-        <label>Q18. 恋爱中发生冲突时你倾向于？（选填）</label>
+        <label>Q18. <span data-i18n="questions.conflict_handling.label">恋爱中发生冲突时你倾向于？</span> <span data-i18n="ui.common.optional">（选填）</span></label>
         <select name="conflict_handling" data-i18n-options="conflict_handling"></select>
       </div>
       <div class="field">
-        <label>Q19. 你是否感受到来自外界或自身的恋爱压力？（选填）</label>
+        <label>Q19. <span data-i18n="questions.relationship_pressure.label">你是否感受到来自外界或自身的恋爱压力？</span> <span data-i18n="ui.common.optional">（选填）</span></label>
         <select name="relationship_pressure" data-i18n-options="relationship_pressure"></select>
       </div>
       <div class="field">
-        <label>Q20. 你对恋爱中个人边界感的看法？（选填）</label>
+        <label>Q20. <span data-i18n="questions.boundary_awareness.label">你对恋爱中个人边界感的看法？</span> <span data-i18n="ui.common.optional">（选填）</span></label>
         <select name="boundary_awareness" data-i18n-options="boundary_awareness"></select>
       </div>
       <div class="field">
-        <label>Q21. 遇到情感问题时你会寻求帮助吗？（选填）</label>
+        <label>Q21. <span data-i18n="questions.help_seeking.label">遇到情感问题时你会寻求帮助吗？</span> <span data-i18n="ui.common.optional">（选填）</span></label>
         <select name="help_seeking" data-i18n-options="help_seeking"></select>
       </div>
       <div class="field">
-        <label>Q22. 你认为学校是否需要开展恋爱/情感教育？（选填）</label>
+        <label>Q22. <span data-i18n="questions.school_education_need.label">你认为学校是否需要开展恋爱/情感教育？</span> <span data-i18n="ui.common.optional">（选填）</span></label>
         <select name="school_education_need" data-i18n-options="school_education_need"></select>
       </div>
       <div class="field">
-        <label>Q23. 你认为学校目前提供的情感支持是否足够？（选填）</label>
+        <label>Q23. <span data-i18n="questions.school_support.label">你认为学校目前提供的情感支持是否足够？</span> <span data-i18n="ui.common.optional">（选填）</span></label>
         <select name="school_support" data-i18n-options="school_support"></select>
       </div>
     </div>
@@ -345,11 +345,11 @@
     <div class="panel">
       <h2 data-i18n="sections.open">五、开放题</h2>
       <div class="field">
-        <label>Q24. 目前你在恋爱方面最大的困扰或挑战是什么？（选填，最多 200 字）</label>
+        <label>Q24. <span data-i18n="questions.open_problem.label">目前你在恋爱方面最大的困扰或挑战是什么？</span> <span data-i18n="ui.common.optional">（选填）</span></label>
         <textarea name="open_problem" maxlength="200" rows="3"></textarea>
       </div>
       <div class="field">
-        <label>Q25. 你对高校恋爱教育或情感支持有什么建议？（选填，最多 200 字）</label>
+        <label>Q25. <span data-i18n="questions.open_suggestion.label">你对高校恋爱教育或情感支持有什么建议？</span> <span data-i18n="ui.common.optional">（选填）</span></label>
         <textarea name="open_suggestion" maxlength="200" rows="3"></textarea>
       </div>
     </div>
@@ -590,10 +590,11 @@
 
     function renderOptions(query) {
       const q = (query || "").toLowerCase().trim();
+      const translated = I18n.raw("gender_options") || optionsData;
       if (!q) {
-        filtered = [...optionsData];
+        filtered = [...translated];
       } else {
-        filtered = optionsData.filter(o =>
+        filtered = translated.filter(o =>
           o.label.toLowerCase().includes(q) ||
           o.value.toLowerCase().includes(q) ||
           o.group.toLowerCase().includes(q)
@@ -601,7 +602,10 @@
       }
       optionsEl.innerHTML = "";
       if (filtered.length === 0) {
-        optionsEl.innerHTML = '<div class="combobox-empty">未找到匹配项，你可以选择“其他 / 自我描述”。</div>';
+        const empty = document.createElement("div");
+        empty.className = "combobox-empty";
+        empty.textContent = I18n.t("gender.no_results");
+        optionsEl.appendChild(empty);
         highlightedIndex = -1;
         return;
       }
@@ -642,6 +646,12 @@
         if (!SELF_DESCRIBE_VALUES.has(opt.value)) selfDescribeInput.value = "";
       }
     }
+
+    window.addEventListener("i18n:changed", () => {
+      const option = (I18n.raw("gender_options") || optionsData).find(item => item.value === valueEl.value);
+      if (option) { displayEl.textContent = option.label; labelEl.value = option.label; }
+      if (open) renderOptions(searchEl.value);
+    });
 
     function openDropdown() {
       open = true;

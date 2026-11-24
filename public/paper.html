@@ -78,7 +78,7 @@
   <script src="./js/i18n.js"></script>
 </head>
 <body>
-<div class="shared-language-switcher" style="text-align:center; padding:12px; font:14px sans-serif;"><label for="lang-select" data-i18n="ui.lang.switch">🌐 语言</label> <select id="lang-select" aria-label="Language / 语言" style="padding:8px 12px; border:1px solid #d1d5db; border-radius:8px; background:white; color:#1f2937;"><option value="zh-CN">简体中文</option><option value="zh-TW">繁體中文（台灣）</option><option value="zh-HK">繁體中文（香港）</option><option value="en">English</option><option value="ja">日本語</option><option value="ko">한국어</option></select></div>
+<div class="shared-language-switcher no-print" style="text-align:center; padding:12px; font:14px sans-serif;"><label for="lang-select" data-i18n="ui.lang.switch">🌐 语言</label> <select id="lang-select" aria-label="Language / 语言" style="padding:8px 12px; border:1px solid #d1d5db; border-radius:8px; background:white; color:#1f2937;"><option value="zh-CN">简体中文</option><option value="zh-TW">繁體中文（台灣）</option><option value="zh-HK">繁體中文（香港）</option><option value="en">English</option><option value="ja">日本語</option><option value="ko">한국어</option></select></div>
   <div class="no-print">
     <button onclick="window.print()">打印此页</button>
   </div>
@@ -110,330 +110,330 @@
       <p>5. 填写完成后，请将本页装入信封，按下方地址邮寄。</p>
     </div>
 
-    <div class="section-title">一、筛查与基本背景</div>
+    <div class="section-title" data-i18n="sections.background">一、筛查与基本背景</div>
 
     <div class="question">
-      <div class="question-label">Q1. 你是否已年满 18 周岁？</div>
+      <div class="question-label">Q1. <span data-i18n="questions.is_adult.label">你是否已年满 18 周岁？</span></div>
       <div class="options">
-        <div class="option"><span class="box"></span> 是，我已年满 18 周岁</div>
-        <div class="option"><span class="box"></span> 否，我未满 18 周岁</div>
-        <div class="option"><span class="box"></span> 不愿透露</div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.yes_18_or_above">是，我已年满 18 周岁</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.no_under_18">否，我未满 18 周岁</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.prefer_not_to_say">不愿透露</span></div>
       </div>
     </div>
 
     <div class="question">
-      <div class="question-label">Q2. 你的年龄段是？</div>
+      <div class="question-label">Q2. <span data-i18n="questions.age_group.label">你的年龄段是？</span></div>
       <div class="options">
-        <div class="option"><span class="box"></span> 18–20 岁</div>
-        <div class="option"><span class="box"></span> 21–23 岁</div>
-        <div class="option"><span class="box"></span> 24–26 岁</div>
-        <div class="option"><span class="box"></span> 27 岁及以上</div>
-        <div class="option"><span class="box"></span> 不愿透露</div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.18_20">18–20 岁</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.21_23">21–23 岁</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.24_26">24–26 岁</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.27_or_above">27 岁及以上</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.prefer_not_to_say">不愿透露</span></div>
       </div>
     </div>
 
     <div class="question">
-      <div class="question-label">Q3. 你目前所处的教育阶段是？</div>
-      <div class="question-hint">如果你的教育路径不是普通高中或普通本科，请选择最接近的选项。</div>
+      <div class="question-label">Q3. <span data-i18n="questions.education_stage.label">你目前所处的教育阶段是？</span></div>
+      <div class="question-hint" data-i18n="questions.education_stage.hint">如果你的教育路径不是普通高中或普通本科，请选择最接近的选项。</div>
       <div class="options">
-        <div class="option"><span class="box"></span> 普通高中高三</div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.senior_high_grade_3">普通高中高三</span></div>
         <div class="option"><span class="box"></span> 同等教育阶段毕业年级（中职/技校/职高/国际高中等）</div>
         <div class="option"><span class="box"></span> 高中毕业后暂未入学 / 间隔年</div>
-        <div class="option"><span class="box"></span> 大学预科 / Foundation / 桥梁课程</div>
-        <div class="option"><span class="box"></span> 本科一年级 / 大一</div>
-        <div class="option"><span class="box"></span> 本科二年级 / 大二</div>
-        <div class="option"><span class="box"></span> 本科三年级 / 大三</div>
-        <div class="option"><span class="box"></span> 本科四年级 / 大四</div>
-        <div class="option"><span class="box"></span> 五年制或更高年级本科</div>
-        <div class="option"><span class="box"></span> 专科 / 高职</div>
-        <div class="option"><span class="box"></span> 硕士研究生</div>
-        <div class="option"><span class="box"></span> 博士研究生</div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.college_preparatory_or_foundation">大学预科 / Foundation / 桥梁课程</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.undergraduate_year_1">本科一年级 / 大一</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.undergraduate_year_2">本科二年级 / 大二</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.undergraduate_year_3">本科三年级 / 大三</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.undergraduate_year_4">本科四年级 / 大四</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.undergraduate_year_5_or_above">五年制或更高年级本科</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.junior_college">专科 / 高职</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.postgraduate_master">硕士研究生</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.postgraduate_doctoral">博士研究生</span></div>
         <div class="option"><span class="box"></span> 其他：__________</div>
-        <div class="option"><span class="box"></span> 不愿透露</div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.prefer_not_to_say">不愿透露</span></div>
       </div>
     </div>
 
     <div class="question">
-      <div class="question-label">Q4. 你的专业所属大类是？（选填）</div>
+      <div class="question-label">Q4. <span data-i18n="questions.major_category.label">你的专业所属大类是？</span> <span data-i18n="ui.common.optional">（选填）</span></div>
       <div class="options">
-        <div class="option"><span class="box"></span> 人文科学</div>
-        <div class="option"><span class="box"></span> 社会科学</div>
-        <div class="option"><span class="box"></span> 自然科学</div>
-        <div class="option"><span class="box"></span> 工程技术</div>
-        <div class="option"><span class="box"></span> 医药卫生</div>
-        <div class="option"><span class="box"></span> 艺术体育</div>
-        <div class="option"><span class="box"></span> 经济管理</div>
-        <div class="option"><span class="box"></span> 法学</div>
-        <div class="option"><span class="box"></span> 教育</div>
-        <div class="option"><span class="box"></span> 农学</div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.humanities">人文科学</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.social_science">社会科学</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.natural_science">自然科学</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.engineering">工程技术</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.medicine">医药卫生</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.arts">艺术体育</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.business">经济管理</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.law">法学</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.education">教育</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.agriculture">农学</span></div>
         <div class="option"><span class="box"></span> 其他：__________</div>
-        <div class="option"><span class="box"></span> 不愿透露</div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.prefer_not_to_say">不愿透露</span></div>
       </div>
     </div>
 
     <div class="question">
-      <div class="question-label">Q5. 你的国籍/户籍背景是？（选填）</div>
+      <div class="question-label">Q5. <span data-i18n="questions.nationality_background.label">你的国籍/户籍背景是？</span> <span data-i18n="ui.common.optional">（选填）</span></div>
       <div class="options">
-        <div class="option"><span class="box"></span> 中国大陆</div>
-        <div class="option"><span class="box"></span> 港澳台地区</div>
-        <div class="option"><span class="box"></span> 海外华侨</div>
-        <div class="option"><span class="box"></span> 其他国家/地区</div>
-        <div class="option"><span class="box"></span> 不愿透露</div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.china_mainland">中国大陆</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.hong_kong_macau_taiwan">港澳台地区</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.overseas_chinese">海外华侨</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.other_country">其他国家/地区</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.prefer_not_to_say">不愿透露</span></div>
       </div>
     </div>
 
     <div class="question">
-      <div class="question-label">Q6. 你目前主要居住/学习的地区是？（选填）</div>
+      <div class="question-label">Q6. <span data-i18n="questions.region.label">你目前主要居住/学习的地区是？</span> <span data-i18n="ui.common.optional">（选填）</span></div>
       <div class="options">
-        <div class="option"><span class="box"></span> 华北地区</div>
-        <div class="option"><span class="box"></span> 东北地区</div>
-        <div class="option"><span class="box"></span> 华东地区</div>
-        <div class="option"><span class="box"></span> 华中地区</div>
-        <div class="option"><span class="box"></span> 华南地区</div>
-        <div class="option"><span class="box"></span> 西南地区</div>
-        <div class="option"><span class="box"></span> 西北地区</div>
-        <div class="option"><span class="box"></span> 海外</div>
-        <div class="option"><span class="box"></span> 不愿透露</div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.north_china">华北地区</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.northeast_china">东北地区</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.east_china">华东地区</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.central_china">华中地区</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.south_china">华南地区</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.southwest_china">西南地区</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.northwest_china">西北地区</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.overseas">海外</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.prefer_not_to_say">不愿透露</span></div>
       </div>
     </div>
 
-    <div class="section-title">二、性别认同与性取向</div>
+    <div class="section-title" data-i18n="sections.gender">二、性别认同与性取向</div>
     <div class="question-hint">以下题目较为私密，仅用于群体统计分析。可选择"不愿透露"或跳过。</div>
 
     <div class="question">
-      <div class="question-label">Q7. 你的自我性别认同是？（选填）</div>
+      <div class="question-label">Q7. <span data-i18n="questions.gender_identity.label">你的自我性别认同是？</span> <span data-i18n="ui.common.optional">（选填）</span></div>
       <div class="question-hint">如列表中没有合适选项，可在"其他"处补充。</div>
       <div class="options">
         <div class="option"><span class="box"></span> Female / 女性</div>
         <div class="option"><span class="box"></span> Male / 男性</div>
-        <div class="option"><span class="box"></span> 不愿透露</div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.prefer_not_to_say">不愿透露</span></div>
         <div class="option"><span class="box"></span> 尚不确定</div>
         <div class="option"><span class="box"></span> 其他：__________</div>
       </div>
     </div>
 
     <div class="question">
-      <div class="question-label">Q8. 你的性取向更接近以下哪一项？（选填）</div>
+      <div class="question-label">Q8. <span data-i18n="questions.sexual_orientation.label">你的性取向更接近以下哪一项？</span> <span data-i18n="ui.common.optional">（选填）</span></div>
       <div class="options">
-        <div class="option"><span class="box"></span> 异性恋 / Heterosexual</div>
-        <div class="option"><span class="box"></span> 同性恋 / Homosexual</div>
-        <div class="option"><span class="box"></span> Gay</div>
-        <div class="option"><span class="box"></span> Lesbian</div>
-        <div class="option"><span class="box"></span> 双性恋 / Bisexual</div>
-        <div class="option"><span class="box"></span> 泛性恋 / Pansexual</div>
-        <div class="option"><span class="box"></span> 无性恋 / Asexual</div>
-        <div class="option"><span class="box"></span> 半性恋 / Demisexual</div>
-        <div class="option"><span class="box"></span> 酷儿 / Queer</div>
-        <div class="option"><span class="box"></span> 尚不确定 / Questioning</div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.heterosexual">异性恋 / Heterosexual</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.homosexual">同性恋 / Homosexual</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.gay">Gay</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.lesbian">Lesbian</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.bisexual">双性恋 / Bisexual</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.pansexual">泛性恋 / Pansexual</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.asexual">无性恋 / Asexual</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.demisexual">半性恋 / Demisexual</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.queer">酷儿 / Queer</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.questioning">尚不确定 / Questioning</span></div>
         <div class="option"><span class="box"></span> 其他：__________</div>
-        <div class="option"><span class="box"></span> 不愿透露</div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.prefer_not_to_say">不愿透露</span></div>
       </div>
     </div>
 
-    <div class="section-title">三、恋爱现状</div>
+    <div class="section-title" data-i18n="sections.relationship">三、恋爱现状</div>
 
     <div class="question">
-      <div class="question-label">Q9. 你目前的恋爱状态是？（选填）</div>
+      <div class="question-label">Q9. <span data-i18n="questions.relationship_status.label">你目前的恋爱状态是？</span> <span data-i18n="ui.common.optional">（选填）</span></div>
       <div class="options">
-        <div class="option"><span class="box"></span> 从未恋爱过</div>
-        <div class="option"><span class="box"></span> 曾经恋爱，目前单身</div>
-        <div class="option"><span class="box"></span> 正在恋爱中</div>
-        <div class="option"><span class="box"></span> 处于暧昧或非正式关系中</div>
-        <div class="option"><span class="box"></span> 不确定如何定义目前关系</div>
-        <div class="option"><span class="box"></span> 不愿透露</div>
-      </div>
-    </div>
-
-    <div class="question">
-      <div class="question-label">Q10. 你对恋爱的意愿更接近？（选填）</div>
-      <div class="options">
-        <div class="option"><span class="box"></span> 很希望恋爱</div>
-        <div class="option"><span class="box"></span> 比较希望恋爱</div>
-        <div class="option"><span class="box"></span> 顺其自然</div>
-        <div class="option"><span class="box"></span> 暂时不想恋爱</div>
-        <div class="option"><span class="box"></span> 明确不想恋爱</div>
-        <div class="option"><span class="box"></span> 不愿透露</div>
-      </div>
-    </div>
-
-    <div class="section-title">四、恋爱观念与影响因素</div>
-
-    <div class="question">
-      <div class="question-label">Q11. 你认为恋爱在大学生活中重要吗？（选填）</div>
-      <div class="options">
-        <div class="option"><span class="box"></span> 非常重要</div>
-        <div class="option"><span class="box"></span> 比较重要</div>
-        <div class="option"><span class="box"></span> 一般</div>
-        <div class="option"><span class="box"></span> 不太重要</div>
-        <div class="option"><span class="box"></span> 完全不重要</div>
-        <div class="option"><span class="box"></span> 不愿透露</div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.never_dated">从未恋爱过</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.dated_before_currently_single">曾经恋爱，目前单身</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.currently_in_relationship">正在恋爱中</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.ambiguous_or_unofficial_relationship">处于暧昧或非正式关系中</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.not_sure_how_to_define">不确定如何定义目前关系</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.prefer_not_to_say">不愿透露</span></div>
       </div>
     </div>
 
     <div class="question">
-      <div class="question-label">Q12. 哪些因素影响你目前的恋爱状态？（可多选）</div>
+      <div class="question-label">Q10. <span data-i18n="questions.relationship_willingness.label">你对恋爱的意愿更接近？</span> <span data-i18n="ui.common.optional">（选填）</span></div>
       <div class="options">
-        <div class="option"><span class="box"></span> 学业压力</div>
-        <div class="option"><span class="box"></span> 社交圈较小</div>
-        <div class="option"><span class="box"></span> 缺少合适的交往对象</div>
-        <div class="option"><span class="box"></span> 经济因素</div>
-        <div class="option"><span class="box"></span> 家庭期望或态度</div>
-        <div class="option"><span class="box"></span> 个人发展目标优先</div>
-        <div class="option"><span class="box"></span> 过往经历影响</div>
-        <div class="option"><span class="box"></span> 社交媒体影响</div>
-        <div class="option"><span class="box"></span> 同辈压力</div>
-        <div class="option"><span class="box"></span> 没有足够时间</div>
-        <div class="option"><span class="box"></span> 不愿透露</div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.strongly_want">很希望恋爱</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.somewhat_want">比较希望恋爱</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.let_it_be">顺其自然</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.not_now">暂时不想恋爱</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.clearly_not_want">明确不想恋爱</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.prefer_not_to_say">不愿透露</span></div>
+      </div>
+    </div>
+
+    <div class="section-title" data-i18n="sections.views">四、恋爱观念与影响因素</div>
+
+    <div class="question">
+      <div class="question-label">Q11. <span data-i18n="questions.love_importance.label">你认为恋爱在大学生活中重要吗？</span> <span data-i18n="ui.common.optional">（选填）</span></div>
+      <div class="options">
+        <div class="option"><span class="box"></span> <span data-i18n="options.very_important">非常重要</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.somewhat_important">比较重要</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.neutral">一般</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.not_very_important">不太重要</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.not_important_at_all">完全不重要</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.prefer_not_to_say">不愿透露</span></div>
       </div>
     </div>
 
     <div class="question">
-      <div class="question-label">Q13. 你的恋爱观更接近以下哪种？（选填）</div>
+      <div class="question-label">Q12. <span data-i18n="questions.influence_factors.label">哪些因素影响你目前的恋爱状态？</span> <span data-i18n="ui.common.multiple">（可多选）</span></div>
       <div class="options">
-        <div class="option"><span class="box"></span> 以结婚为目的的认真交往</div>
-        <div class="option"><span class="box"></span> 享受当下，不一定以结婚为目的</div>
-        <div class="option"><span class="box"></span> 顺其自然，不刻意追求</div>
-        <div class="option"><span class="box"></span> 以寻找终身伴侣为目标</div>
-        <div class="option"><span class="box"></span> 积累恋爱经验为主</div>
-        <div class="option"><span class="box"></span> 保持独立，恋爱是生活的补充</div>
-        <div class="option"><span class="box"></span> 不愿透露</div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.academic_pressure">学业压力</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.small_social_circle">社交圈较小</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.lack_of_suitable_partner">缺少合适的交往对象</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.financial_constraints">经济因素</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.family_expectations">家庭期望或态度</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.personal_goals">个人发展目标优先</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.past_experiences">过往经历影响</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.social_media_influence">社交媒体影响</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.peer_pressure">同辈压力</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.no_time">没有足够时间</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.prefer_not_to_say">不愿透露</span></div>
       </div>
     </div>
 
     <div class="question">
-      <div class="question-label">Q14. 择偶时你最看重什么？（可多选）</div>
+      <div class="question-label">Q13. <span data-i18n="questions.love_view.label">你的恋爱观更接近以下哪种？</span> <span data-i18n="ui.common.optional">（选填）</span></div>
       <div class="options">
-        <div class="option"><span class="box"></span> 性格相合</div>
-        <div class="option"><span class="box"></span> 外貌形象</div>
-        <div class="option"><span class="box"></span> 三观一致</div>
-        <div class="option"><span class="box"></span> 教育背景</div>
-        <div class="option"><span class="box"></span> 家庭背景</div>
-        <div class="option"><span class="box"></span> 幽默感</div>
-        <div class="option"><span class="box"></span> 情绪稳定</div>
-        <div class="option"><span class="box"></span> 上进心</div>
-        <div class="option"><span class="box"></span> 共同兴趣</div>
-        <div class="option"><span class="box"></span> 经济稳定</div>
-        <div class="option"><span class="box"></span> 身体吸引力</div>
-        <div class="option"><span class="box"></span> 善良体贴</div>
-        <div class="option"><span class="box"></span> 不愿透露</div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.serious_commitment">以结婚为目的的认真交往</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.casual_dating">享受当下，不一定以结婚为目的</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.let_nature_take_course">顺其自然，不刻意追求</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.marriage_oriented">以寻找终身伴侣为目标</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.experience_oriented">积累恋爱经验为主</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.independent_love">保持独立，恋爱是生活的补充</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.prefer_not_to_say">不愿透露</span></div>
       </div>
     </div>
 
     <div class="question">
-      <div class="question-label">Q15. 你能接受异地恋吗？（选填）</div>
+      <div class="question-label">Q14. <span data-i18n="questions.partner_factors.label">择偶时你最看重什么？</span> <span data-i18n="ui.common.multiple">（可多选）</span></div>
       <div class="options">
-        <div class="option"><span class="box"></span> 完全可以接受</div>
-        <div class="option"><span class="box"></span> 比较可以接受</div>
-        <div class="option"><span class="box"></span> 视具体情况而定</div>
-        <div class="option"><span class="box"></span> 比较不能接受</div>
-        <div class="option"><span class="box"></span> 完全不能接受</div>
-        <div class="option"><span class="box"></span> 不愿透露</div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.personality">性格相合</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.appearance">外貌形象</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.values_match">三观一致</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.education_background">教育背景</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.family_background">家庭背景</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.sense_of_humor">幽默感</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.emotional_stability">情绪稳定</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.ambition">上进心</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.shared_interests">共同兴趣</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.financial_stability">经济稳定</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.physical_attraction">身体吸引力</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.kindness">善良体贴</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.prefer_not_to_say">不愿透露</span></div>
       </div>
     </div>
 
     <div class="question">
-      <div class="question-label">Q16. 你认为恋爱对学业有什么影响？（选填）</div>
+      <div class="question-label">Q15. <span data-i18n="questions.long_distance_acceptance.label">你能接受异地恋吗？</span> <span data-i18n="ui.common.optional">（选填）</span></div>
       <div class="options">
-        <div class="option"><span class="box"></span> 非常积极</div>
-        <div class="option"><span class="box"></span> 比较积极</div>
-        <div class="option"><span class="box"></span> 没有明显影响</div>
-        <div class="option"><span class="box"></span> 比较消极</div>
-        <div class="option"><span class="box"></span> 非常消极</div>
-        <div class="option"><span class="box"></span> 视具体情况而定</div>
-        <div class="option"><span class="box"></span> 不愿透露</div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.fully_accept">完全可以接受</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.somewhat_accept">比较可以接受</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.depends">视具体情况而定</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.somewhat_reject">比较不能接受</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.fully_reject">完全不能接受</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.prefer_not_to_say">不愿透露</span></div>
       </div>
     </div>
 
     <div class="question">
-      <div class="question-label">Q17. 你认为恋爱关系中最重要的是什么？（选填）</div>
+      <div class="question-label">Q16. <span data-i18n="questions.study_impact.label">你认为恋爱对学业有什么影响？</span> <span data-i18n="ui.common.optional">（选填）</span></div>
       <div class="options">
-        <div class="option"><span class="box"></span> 相互信任</div>
-        <div class="option"><span class="box"></span> 有效沟通</div>
-        <div class="option"><span class="box"></span> 相互尊重</div>
-        <div class="option"><span class="box"></span> 共同目标</div>
-        <div class="option"><span class="box"></span> 情感支持</div>
-        <div class="option"><span class="box"></span> 个人空间</div>
-        <div class="option"><span class="box"></span> 诚实坦诚</div>
-        <div class="option"><span class="box"></span> 忠诚专一</div>
-        <div class="option"><span class="box"></span> 共同成长</div>
-        <div class="option"><span class="box"></span> 激情浪漫</div>
-        <div class="option"><span class="box"></span> 不愿透露</div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.very_positive">非常积极</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.somewhat_positive">比较积极</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.no_impact">没有明显影响</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.somewhat_negative">比较消极</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.very_negative">非常消极</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.depends">视具体情况而定</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.prefer_not_to_say">不愿透露</span></div>
       </div>
     </div>
 
     <div class="question">
-      <div class="question-label">Q18. 恋爱中发生冲突时你倾向于？（选填）</div>
+      <div class="question-label">Q17. <span data-i18n="questions.relationship_core_values.label">你认为恋爱关系中最重要的是什么？</span> <span data-i18n="ui.common.optional">（选填）</span></div>
       <div class="options">
-        <div class="option"><span class="box"></span> 直接沟通，表达想法</div>
-        <div class="option"><span class="box"></span> 先冷静一段时间</div>
-        <div class="option"><span class="box"></span> 寻求妥协方案</div>
-        <div class="option"><span class="box"></span> 回避冲突，等对方先开口</div>
-        <div class="option"><span class="box"></span> 向朋友倾诉或寻求建议</div>
-        <div class="option"><span class="box"></span> 寻求专业心理咨询</div>
-        <div class="option"><span class="box"></span> 不愿透露</div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.mutual_trust">相互信任</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.communication">有效沟通</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.respect">相互尊重</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.shared_goals">共同目标</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.emotional_support">情感支持</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.personal_space">个人空间</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.honesty">诚实坦诚</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.loyalty">忠诚专一</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.growth_together">共同成长</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.passion">激情浪漫</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.prefer_not_to_say">不愿透露</span></div>
       </div>
     </div>
 
     <div class="question">
-      <div class="question-label">Q19. 你是否感受到来自外界或自身的恋爱压力？（选填）</div>
+      <div class="question-label">Q18. <span data-i18n="questions.conflict_handling.label">恋爱中发生冲突时你倾向于？</span> <span data-i18n="ui.common.optional">（选填）</span></div>
       <div class="options">
-        <div class="option"><span class="box"></span> 压力很大</div>
-        <div class="option"><span class="box"></span> 有一定压力</div>
-        <div class="option"><span class="box"></span> 没有压力</div>
-        <div class="option"><span class="box"></span> 不愿透露</div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.communicate_openly">直接沟通，表达想法</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.cool_down_first">先冷静一段时间</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.seek_compromise">寻求妥协方案</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.avoid_conflict">回避冲突，等对方先开口</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.ask_friends">向朋友倾诉或寻求建议</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.seek_professional_help">寻求专业心理咨询</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.prefer_not_to_say">不愿透露</span></div>
       </div>
     </div>
 
     <div class="question">
-      <div class="question-label">Q20. 你对恋爱中个人边界感的看法？（选填）</div>
+      <div class="question-label">Q19. <span data-i18n="questions.relationship_pressure.label">你是否感受到来自外界或自身的恋爱压力？</span> <span data-i18n="ui.common.optional">（选填）</span></div>
       <div class="options">
-        <div class="option"><span class="box"></span> 非常重要</div>
-        <div class="option"><span class="box"></span> 比较重要</div>
-        <div class="option"><span class="box"></span> 一般</div>
-        <div class="option"><span class="box"></span> 不太重要</div>
-        <div class="option"><span class="box"></span> 不愿透露</div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.strong_pressure">压力很大</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.some_pressure">有一定压力</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.no_pressure">没有压力</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.prefer_not_to_say">不愿透露</span></div>
       </div>
     </div>
 
     <div class="question">
-      <div class="question-label">Q21. 遇到情感问题时你会寻求帮助吗？（选填）</div>
+      <div class="question-label">Q20. <span data-i18n="questions.boundary_awareness.label">你对恋爱中个人边界感的看法？</span> <span data-i18n="ui.common.optional">（选填）</span></div>
       <div class="options">
-        <div class="option"><span class="box"></span> 总是寻求帮助</div>
-        <div class="option"><span class="box"></span> 有时会</div>
-        <div class="option"><span class="box"></span> 很少</div>
-        <div class="option"><span class="box"></span> 从不</div>
-        <div class="option"><span class="box"></span> 不愿透露</div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.very_important">非常重要</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.somewhat_important">比较重要</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.neutral">一般</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.not_very_important">不太重要</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.prefer_not_to_say">不愿透露</span></div>
       </div>
     </div>
 
     <div class="question">
-      <div class="question-label">Q22. 你认为学校是否需要开展恋爱/情感教育？（选填）</div>
+      <div class="question-label">Q21. <span data-i18n="questions.help_seeking.label">遇到情感问题时你会寻求帮助吗？</span> <span data-i18n="ui.common.optional">（选填）</span></div>
       <div class="options">
-        <div class="option"><span class="box"></span> 非常需要</div>
-        <div class="option"><span class="box"></span> 比较需要</div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.always">总是寻求帮助</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.sometimes">有时会</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.rarely">很少</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.never">从不</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.prefer_not_to_say">不愿透露</span></div>
+      </div>
+    </div>
+
+    <div class="question">
+      <div class="question-label">Q22. <span data-i18n="questions.school_education_need.label">你认为学校是否需要开展恋爱/情感教育？</span> <span data-i18n="ui.common.optional">（选填）</span></div>
+      <div class="options">
+        <div class="option"><span class="box"></span> <span data-i18n="options.very_needed">非常需要</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.somewhat_needed">比较需要</span></div>
         <div class="option"><span class="box"></span> 无所谓</div>
-        <div class="option"><span class="box"></span> 不太需要</div>
-        <div class="option"><span class="box"></span> 完全不需要</div>
-        <div class="option"><span class="box"></span> 不愿透露</div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.not_very_needed">不太需要</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.not_needed_at_all">完全不需要</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.prefer_not_to_say">不愿透露</span></div>
       </div>
     </div>
 
     <div class="question">
-      <div class="question-label">Q23. 你认为学校目前提供的情感支持是否足够？（选填）</div>
+      <div class="question-label">Q23. <span data-i18n="questions.school_support.label">你认为学校目前提供的情感支持是否足够？</span> <span data-i18n="ui.common.optional">（选填）</span></div>
       <div class="options">
-        <div class="option"><span class="box"></span> 非常充足</div>
-        <div class="option"><span class="box"></span> 比较充足</div>
-        <div class="option"><span class="box"></span> 一般</div>
-        <div class="option"><span class="box"></span> 不太充足</div>
-        <div class="option"><span class="box"></span> 非常不足</div>
-        <div class="option"><span class="box"></span> 不愿透露</div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.very_sufficient">非常充足</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.somewhat_sufficient">比较充足</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.neutral">一般</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.somewhat_insufficient">不太充足</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.very_insufficient">非常不足</span></div>
+        <div class="option"><span class="box"></span> <span data-i18n="options.prefer_not_to_say">不愿透露</span></div>
       </div>
     </div>
 
-    <div class="section-title">五、开放题</div>
+    <div class="section-title" data-i18n="sections.open">五、开放题</div>
 
     <div class="question">
-      <div class="question-label">Q24. 目前你在恋爱方面最大的困扰或挑战是什么？（选填，最多 200 字）</div>
+      <div class="question-label">Q24. <span data-i18n="questions.open_problem.label">目前你在恋爱方面最大的困扰或挑战是什么？</span> <span data-i18n="ui.common.optional">（选填）</span></div>
       <div class="lines"></div>
       <div class="lines"></div>
       <div class="lines"></div>
@@ -441,7 +441,7 @@
     </div>
 
     <div class="question">
-      <div class="question-label">Q25. 你对高校恋爱教育或情感支持有什么建议？（选填，最多 200 字）</div>
+      <div class="question-label">Q25. <span data-i18n="questions.open_suggestion.label">你对高校恋爱教育或情感支持有什么建议？</span> <span data-i18n="ui.common.optional">（选填）</span></div>
       <div class="lines"></div>
       <div class="lines"></div>
       <div class="lines"></div>

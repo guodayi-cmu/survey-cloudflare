@@ -107,7 +107,7 @@
     <div class="field">
       <label data-i18n="ui.decode.cipher_label">加密密文（从纸质问卷上抄写或扫描）</label>
       <textarea id="cipher-input" rows="4" placeholder="粘贴加密密文... 格式: ivBase64:cipherBase64" data-i18n-placeholder="ui.decode.cipher_placeholder"></textarea>
-      <div class="hint">密文仅包含随机字符，不包含任何可识别的个人信息。</div>
+      <div class="hint" data-i18n="ui.decode.cipher_hint">密文仅包含随机字符，不包含任何可识别的个人信息。</div>
     </div>
   </div>
 
@@ -116,18 +116,18 @@
     <div class="field">
       <label data-i18n="ui.decode.key_label">解密密钥</label>
       <input type="text" id="decrypt-key" value="cmu-survey-paper-2026-key" />
-      <div class="hint">此密钥与加密端使用的密钥相同。密钥不会上传到服务器。</div>
+      <div class="hint" data-i18n="ui.decode.key_hint">此密钥与加密端使用的密钥相同。密钥不会上传到服务器。</div>
     </div>
   </div>
 
-  <button class="btn" id="decrypt-btn" onclick="startDecrypt()">🔓 执行解密</button>
+  <button class="btn" id="decrypt-btn" onclick="startDecrypt()" data-i18n="ui.decode.decrypt_btn">🔓 执行解密</button>
 
   <div id="result-panel" class="panel hidden" style="margin-top:16px;">
     <h2 data-i18n="ui.decode.result_title">✅ 解密结果</h2>
     <table class="result-table" id="result-table"></table>
     <div class="action-bar">
-      <button class="btn" onclick="downloadCsv()">📥 导出 CSV</button>
-      <button class="btn btn-secondary" onclick="location.reload()">🔄 解密下一份</button>
+      <button class="btn" onclick="downloadCsv()" data-i18n="ui.decode.export_btn">📥 导出 CSV</button>
+      <button class="btn btn-secondary" onclick="location.reload()" data-i18n="ui.decode.reset_btn">🔄 解密下一份</button>
     </div>
   </div>
 
