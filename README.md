@@ -27,6 +27,7 @@ A mixed-channel survey covering 95 valid responses from this system plus an inde
 | **Age gate** | Respondents under 18 are stopped before the questionnaire |
 | **Inclusive gender options** | 158 gender identity options in 10 searchable groups |
 | **Country/region picker** | Shown automatically when the respondent is not a mainland China resident |
+| **Cross-border consent** | Separate consent for storing and processing data outside mainland China (PIPL Art. 39) |
 | **Paper questionnaire** | Print a blank A4 form to mail in, or encrypt answers in the browser and mail the ciphertext |
 | **End-to-end encryption** | `paper-encrypt.html` encrypts with AES-256-GCM locally; the server never sees plaintext |
 | **CSV export** | Token-protected endpoint, UTF-8 with BOM so Excel opens it correctly |
@@ -54,7 +55,7 @@ survey-cloudflare/
 ├── functions/api/               # Pages Functions (backend)
 │   ├── submit.js                # Submission endpoint
 │   └── export.csv.js            # Token-protected CSV export
-├── migrations/                  # D1 schema migrations (0001–0004)
+├── migrations/                  # D1 schema migrations (0001–0005)
 ├── analysis/                    # R scripts for statistics and figures
 │   ├── 00_setup.R               # Shared setup: data loading, fonts, palette, theme
 │   ├── 01_stats.R               # Statistical tests
