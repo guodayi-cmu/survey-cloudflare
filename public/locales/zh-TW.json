@@ -190,13 +190,28 @@
   "ui": {
     "survey": {
       "title": "高校大學生戀愛現狀調研",
-      "subtitle": "課程作業 · 匿名問卷 · 僅用於統計分析"
+      "subtitle": "課程作業 · 匿名問卷 · 僅用於統計分析",
+      "title_line1": "高校大學生",
+      "title_line2": "戀愛現狀調研",
+      "short_title": "戀愛現狀調研"
     },
     "intro": {
       "desc": "這是一份用於課程作業的匿名問卷，旨在了解高校學生在戀愛狀態、親密關係觀念、情感壓力與校園支持需求方面的整體情況。",
       "time": "預計填写時間：5–8 分鐘",
       "method": "填写方式：匿名、自願、可跳過敏感題",
-      "purpose": "數據用途：僅用於課程作業統計分析"
+      "purpose": "數據用途：僅用於課程作業統計分析",
+      "eyebrow": "課程作業 · 匿名問卷",
+      "nav_about": "關於調研",
+      "nav_privacy": "隱私承諾",
+      "time_label": "所需時間",
+      "time_value": "5–8 分鐘，按自己的節奏填寫",
+      "method_label": "填寫方式",
+      "method_value": "匿名、自願，敏感題目可跳過",
+      "purpose_label": "資料用途",
+      "purpose_value": "僅用於課程作業的群體統計分析",
+      "footer_note": "不收集可直接識別身分的資訊",
+      "english_title": "College Student Relationship Survey",
+      "footer_project": "高校大學生戀愛現狀調研 · 課程作業"
     },
     "button": {
       "start": "查看隱私說明並開始填写",

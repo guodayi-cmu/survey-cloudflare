@@ -4,320 +4,92 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>高校大学生恋爱现状调研</title>
-  <style>
-    * { box-sizing: border-box; }
-    html, body {
-      margin: 0; padding: 0;
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
-      background: #f5f6f8;
-      color: #1f2937;
-      line-height: 1.7;
-    }
-
-    /* Modal */
-    .modal-overlay {
-      position: fixed; inset: 0;
-      background: rgba(0,0,0,0.55);
-      display: flex; align-items: center; justify-content: center;
-      z-index: 1000; padding: 16px;
-    }
-    .modal-box {
-      background: #fff;
-      max-width: 720px; width: 100%;
-      max-height: 90vh; overflow-y: auto;
-      border-radius: 16px;
-      padding: 28px;
-      box-shadow: 0 20px 60px rgba(0,0,0,0.18);
-    }
-    .modal-box h2 {
-      margin: 0 0 12px;
-      font-size: 20px;
-      color: #111827;
-    }
-    .modal-box .modal-body {
-      font-size: 14px;
-      color: #374151;
-    }
-    .modal-box .modal-body p { margin: 0 0 10px; }
-    .modal-box .modal-body ol {
-      margin: 8px 0; padding-left: 20px;
-    }
-    .modal-box .modal-body li {
-      margin-bottom: 8px;
-    }
-    .modal-box .modal-body strong {
-      color: #111827;
-    }
-    .modal-actions {
-      margin-top: 20px;
-      display: flex; flex-direction: column; gap: 10px;
-    }
-    .modal-actions label {
-      display: flex; align-items: flex-start; gap: 8px;
-      font-size: 14px; cursor: pointer;
-    }
-    .modal-actions input[type="checkbox"] {
-      margin-top: 2px; width: 16px; height: 16px; flex-shrink: 0;
-    }
-    .btn-row {
-      display: flex; gap: 10px; flex-wrap: wrap;
-    }
-    .btn {
-      padding: 10px 18px; border-radius: 10px; border: none;
-      font-size: 15px; cursor: pointer; font-weight: 600;
-    }
-    .btn:disabled {
-      opacity: 0.5; cursor: not-allowed;
-    }
-    .btn-primary {
-      background: #111827; color: #fff;
-    }
-    .btn-secondary {
-      background: #e5e7eb; color: #374151;
-    }
-
-    /* Pages */
-    .page { display: none; }
-    .page.active { display: block; }
-
-    .country-option {
-      padding: 10px 14px;
-      cursor: pointer;
-      border-bottom: 1px solid #f3f4f6;
-      font-size: 14px;
-    }
-    .country-option:hover {
-      background: #eff6ff;
-    }
-    .country-option.selected {
-      background: #dbeafe;
-      font-weight: 600;
-    }
-    .country-option .country-code {
-      font-size: 12px;
-      color: #6b7280;
-      margin-left: 8px;
-    }
-
-    .lang-switcher { text-align: center; }
-    .lang-select {
-      padding: 8px 16px;
-      border: 1px solid #d1d5db;
-      border-radius: 8px;
-      font-size: 14px;
-      background: #fff;
-      cursor: pointer;
-    }
-
-    .intro-page {
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-    }
-    .intro-card {
-      background: #fff;
-      border-radius: 16px;
-      box-shadow: 0 4px 24px rgba(0,0,0,0.08);
-      max-width: 520px;
-      width: 100%;
-      padding: 48px 36px;
-      text-align: center;
-    }
-    .intro-card h1 {
-      font-size: 24px;
-      font-weight: 700;
-      margin-bottom: 20px;
-      color: #111827;
-      border: none;
-      padding: 0;
-    }
-    .intro-card p.desc {
-      font-size: 15px;
-      color: #4b5563;
-      line-height: 1.7;
-      margin-bottom: 28px;
-    }
-    .intro-meta {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      text-align: left;
-      background: #f9fafb;
-      border-radius: 12px;
-      padding: 20px 24px;
-      margin-bottom: 28px;
-    }
-    .intro-meta .item {
-      font-size: 14px;
-      color: #374151;
-      display: flex;
-      align-items: flex-start;
-      gap: 8px;
-    }
-    .intro-meta .item::before {
-      content: "•";
-      color: #00aa66;
-      font-weight: bold;
-    }
-    .intro-card .btn {
-      width: 100%;
-      padding: 14px 24px;
-      font-size: 16px;
-    }
-
-
-    /* Form */
-    main {
-      max-width: 760px; margin: 0 auto;
-      padding: 24px 16px 48px;
-    }
-    .form-card {
-      background: #fff;
-      border-radius: 16px;
-      padding: 24px;
-      margin-bottom: 16px;
-      box-shadow: 0 2px 10px rgba(0,0,0,0.04);
-    }
-    .form-card h2 {
-      margin: 0 0 16px;
-      font-size: 17px;
-      color: #111827;
-      border-bottom: 1px solid #e5e7eb;
-      padding-bottom: 10px;
-    }
-    .field {
-      margin-bottom: 18px;
-    }
-    .field label.field-label {
-      display: block;
-      font-weight: 600;
-      font-size: 15px;
-      margin-bottom: 6px;
-      color: #1f2937;
-    }
-    .field .field-hint {
-      font-size: 13px; color: #6b7280; margin-bottom: 6px;
-    }
-    .field select,
-    .field input[type="text"],
-    .field textarea {
-      width: 100%;
-      padding: 10px 12px;
-      border: 1px solid #d1d5db;
-      border-radius: 10px;
-      font-size: 15px;
-      font-family: inherit;
-      background: #fff;
-    }
-    .field textarea { resize: vertical; min-height: 80px; }
-    .field .optional-tag {
-      font-size: 12px; color: #9ca3af; font-weight: 400; margin-left: 4px;
-    }
-
-    /* Checkbox / radio groups */
-    .option-group {
-      display: flex; flex-direction: column; gap: 8px;
-    }
-    .option-group label {
-      display: flex; align-items: flex-start; gap: 8px;
-      font-size: 14.5px; cursor: pointer; padding: 6px 8px; border-radius: 8px;
-    }
-    .option-group label:hover { background: #f9fafb; }
-    .option-group input { margin-top: 2px; flex-shrink: 0; }
-
-    /* Combobox */
-    .combobox {
-      position: relative;
-    }
-    .combobox-input {
-      width: 100%;
-      padding: 10px 12px;
-      border: 1px solid #d1d5db;
-      border-radius: 10px;
-      font-size: 15px;
-      cursor: pointer;
-      background: #fff;
-    }
-    .combobox-dropdown {
-      position: absolute; top: calc(100% + 4px); left: 0; right: 0;
-      background: #fff; border: 1px solid #d1d5db; border-radius: 10px;
-      max-height: 320px; overflow-y: auto;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.12);
-      z-index: 100; display: none;
-    }
-    .combobox-dropdown.open { display: block; }
-    .combobox-search {
-      position: sticky; top: 0; background: #fff; padding: 8px 10px;
-      border-bottom: 1px solid #e5e7eb;
-    }
-    .combobox-search input {
-      width: 100%; padding: 8px 10px; border: 1px solid #e5e7eb;
-      border-radius: 8px; font-size: 14px;
-    }
-    .combobox-group {
-      padding: 6px 10px; font-size: 12px; color: #6b7280;
-      background: #f9fafb; font-weight: 600;
-    }
-    .combobox-option {
-      padding: 8px 12px; cursor: pointer; font-size: 14px;
-    }
-    .combobox-option:hover, .combobox-option.highlighted {
-      background: #eff6ff;
-    }
-    .combobox-option.selected {
-      background: #dbeafe;
-      font-weight: 600;
-    }
-    .combobox-empty {
-      padding: 12px; font-size: 13px; color: #6b7280; text-align: center;
-    }
-
-    /* Submit */
-    .submit-area {
-      text-align: center; margin-top: 8px;
-    }
-    .submit-area button {
-      padding: 12px 28px; font-size: 16px;
-    }
-    #status {
-      margin-top: 14px; font-weight: 600; font-size: 14px; min-height: 20px;
-    }
-    #status.ok { color: #15803d; }
-    #status.err { color: #b91c1c; }
-
-    /* Responsive */
-    @media (max-width: 640px) {
-      .modal-box { padding: 18px; }
-      main { padding: 16px 12px 40px; }
-      .form-card { padding: 18px; }
-    }
-  </style>
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./immersive.css" />
+  <script>
+    window.SURVEY_API_BASE = (location.hostname.endsWith(".pages.dev") || location.hostname === "localhost" || location.hostname === "127.0.0.1") ? "" : "https://surveycmu.66110721.xyz";
+  </script>
   <script src="./js/i18n.js"></script>
 </head>
 <body>
+<a class="sr-only" href="#survey-form">跳转到问卷</a>
 
 <!-- Intro Landing Page -->
 <div id="intro-page" class="intro-page">
-  <div class="intro-card">
-    <h1 data-i18n="ui.survey.title">高校大学生恋爱现状调研</h1>
-    <p class="desc" data-i18n="ui.intro.desc">这是一份用于课程作业的匿名问卷，旨在了解高校学生在恋爱状态、亲密关系观念、情感压力与校园支持需求方面的整体情况。</p>
-    <div class="intro-meta">
-      <div class="item" data-i18n="ui.intro.time">预计填写时间：5–8 分钟</div>
-      <div class="item" data-i18n="ui.intro.method">填写方式：匿名、自愿、可跳过敏感题</div>
-      <div class="item" data-i18n="ui.intro.purpose">数据用途：仅用于课程作业统计分析</div>
+  <div class="immersive-stage" id="immersive-stage">
+    <div class="painting-bg" role="img" aria-label="莫奈《睡莲池上的桥》，绿意与光影环绕的水上花园">
+      <img src="./assets/monet-garden.webp" alt="" width="1600" height="2022" fetchpriority="high">
     </div>
-    <button class="btn btn-primary" id="btn-start" data-i18n="ui.button.start">查看隐私说明并开始填写</button>
-    <div class="lang-switcher" style="margin-top:16px;">
-      <select id="lang-select" class="lang-select">
-        <option value="zh-CN">简体中文</option>
-        <option value="zh-TW">繁體中文（台灣）</option>
-        <option value="zh-HK">繁體中文（香港）</option>
-        <option value="en">English</option>
-        <option value="ja">日本語</option>
-        <option value="ko">한국어</option>
-      </select>
+    <div class="painting-wash"></div>
+    <div class="paint-layer water-layer" data-depth="0.12"><img src="./assets/garden-water.webp" alt="" width="1600" height="1011"></div>
+    <div class="paint-layer canopy-layer" data-depth="0.18"><img src="./assets/garden-canopy.webp" alt="" width="2400" height="758"></div>
+    <div class="paint-layer branch-left" data-depth="0.32"><img src="./assets/monet-branches-shade.webp" alt="" width="936" height="746"></div>
+    <div class="paint-layer branch-right" data-depth="0.24"><img src="./assets/monet-branches-silver.webp" alt="" width="1224" height="773"></div>
+    <div class="paint-layer willow-left" data-depth="0.46"><img src="./assets/willow-left.webp" alt="" width="672" height="773"></div>
+    <div class="paint-layer willow-right" data-depth="0.4"><img src="./assets/willow-right.webp" alt="" width="672" height="683"></div>
+    <div class="paint-layer fern-left" data-depth="0.55"><img src="./assets/monet-bank-ferns.webp" alt="" width="1008" height="188"></div>
+    <div class="paint-layer fern-right" data-depth="0.5"><img src="./assets/monet-bank-ferns.webp" alt="" width="1008" height="188"></div>
+    <div class="paint-layer lily-left" data-depth="0.7"><img src="./assets/lilies-left.webp" alt="" width="864" height="561"></div>
+    <div class="paint-layer lily-right" data-depth="0.62"><img src="./assets/lilies-right.webp" alt="" width="1152" height="546"></div>
+    <canvas class="pollen-canvas" id="pollen-canvas" aria-hidden="true"></canvas>
+    <div class="paint-vignette"></div>
+
+    <div class="landing-shell">
+      <header class="site-header">
+        <a class="brand" href="#" aria-label="高校大学生恋爱现状调研，返回首页">
+          <svg class="brand-mark" viewBox="0 0 48 48" fill="none" stroke="currentColor" aria-hidden="true">
+            <path d="M24 41V21M24 31c-7 0-12-4-13-10 7-1 12 3 13 10Zm0-5c7 0 12-4 13-10-7-1-12 3-13 10Z"/>
+            <path d="M24 21c-5-4-6-10 0-16 6 6 5 12 0 16Z"/>
+            <path d="M18 36c-5 1-9-1-11-5M30 36c5 1 9-1 11-5"/>
+          </svg>
+          <span><span class="brand-name" data-i18n="ui.survey.short_title">恋爱现状调研</span><span class="brand-caption" data-i18n="ui.survey.subtitle">课程作业 · 匿名问卷 · 仅用于统计分析</span></span>
+        </a>
+        <nav class="header-nav" aria-label="主导航">
+          <button class="nav-button" onclick="document.getElementById('about-survey').scrollIntoView({behavior:'smooth',block:'nearest'})" data-i18n="ui.intro.nav_about">关于调研</button>
+          <button class="nav-button" onclick="document.getElementById('btn-start').click()" data-i18n="ui.intro.nav_privacy">隐私承诺</button>
+        </nav>
+      </header>
+
+      <main class="immersive-hero">
+        <p class="hero-eyebrow" data-i18n="ui.intro.eyebrow">课程作业 · 匿名问卷</p>
+        <p class="hero-english" lang="en" data-i18n="ui.intro.english_title">College Student Relationship Survey</p>
+        <h1 class="hero-title" id="intro-title"><span data-i18n="ui.survey.title_line1">高校大学生</span><span data-i18n="ui.survey.title_line2">恋爱现状调研</span></h1>
+        <p class="hero-copy-text" data-i18n="ui.intro.desc">这是一份用于课程作业的匿名问卷，旨在了解高校学生在恋爱状态、亲密关系观念、情感压力与校园支持需求方面的整体情况。</p>
+        <div class="hero-actions">
+          <button class="enter-button" id="btn-start">
+            <span class="enter-circle" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <span id="enter-label" data-i18n="ui.button.start">查看隐私说明并开始填写</span>
+          </button>
+          <label class="lang-switcher">
+            <span class="sr-only" data-i18n="ui.lang.switch">语言</span>
+            <select id="lang-select" class="lang-select" aria-label="选择语言">
+              <option value="zh-CN">简体中文</option>
+              <option value="zh-TW">繁體中文（台灣）</option>
+              <option value="zh-HK">繁體中文（香港）</option>
+              <option value="en">English</option>
+              <option value="ja">日本語</option>
+              <option value="ko">한국어</option>
+            </select>
+          </label>
+        </div>
+      </main>
+
+      <aside class="art-detail" aria-hidden="true">
+        <div class="art-detail-image"><img src="./assets/monet-preview.webp" alt="" width="560" height="708"></div>
+        <p>Bridge over a Pond<br>of Water Lilies</p>
+        <small>CLAUDE MONET · 1899</small>
+      </aside>
+      <div class="paint-year" aria-hidden="true">1899</div>
+
+      <section class="landing-meta" id="about-survey" aria-label="调研说明">
+        <div class="meta-item"><span class="meta-number">01</span><div><strong data-i18n="ui.intro.time_label">所需时间</strong><span data-i18n="ui.intro.time_value">5–8 分钟，按自己的节奏填写</span></div></div>
+        <div class="meta-item"><span class="meta-number">02</span><div><strong data-i18n="ui.intro.method_label">填写方式</strong><span data-i18n="ui.intro.method_value">匿名、自愿，敏感题目可跳过</span></div></div>
+        <div class="meta-item"><span class="meta-number">03</span><div><strong data-i18n="ui.intro.purpose_label">数据用途</strong><span data-i18n="ui.intro.purpose_value">仅用于课程作业的群体统计分析</span></div></div>
+      </section>
+      <footer class="landing-footer">
+        <span data-i18n="ui.intro.footer_project">高校大学生恋爱现状调研 · 课程作业</span>
+        <span data-i18n="ui.intro.footer_note">不收集可直接识别身份的信息</span>
+      </footer>
     </div>
   </div>
 </div>
@@ -441,7 +213,7 @@
 <!-- Survey Form -->
 <div id="survey-page" class="page">
   <main>
-    <div class="form-card">
+    <div class="form-card survey-masthead">
       <h1 style="margin:0 0 8px; font-size:22px;" data-i18n="ui.survey.title">高校大学生恋爱现状调研</h1>
       <p style="margin:0 0 12px; color:#6b7280; font-size:14px;" data-i18n="ui.survey.subtitle">课程作业 · 匿名问卷 · 仅用于统计分析</p>
       <button onclick="openPaperModal()" class="btn btn-secondary" style="font-size:13px; padding:8px 16px;" data-i18n="ui.button.paper_submit">📄 不方便在线填写？使用纸质邮寄提交</button>
@@ -670,6 +442,7 @@
           <div id="status"></div>
         </div>
       </div>
+      <input type="hidden" name="nationality_country_code" id="nationality-country-code" />
     </form>
   </main>
 </div>
@@ -1017,13 +790,23 @@
   crossBorderConsentCheck.addEventListener("change", updateAgreeButton);
 
   document.getElementById("btn-start").addEventListener("click", () => {
-    document.getElementById("intro-page").style.display = "none";
-    modal.style.display = "flex";
+    const intro = document.getElementById("intro-page");
+    if (intro.classList.contains("is-leaving")) return;
+    intro.classList.add("is-leaving");
+    document.getElementById("btn-start").disabled = true;
+    setTimeout(() => {
+      intro.style.display = "none";
+      modal.style.display = "flex";
+    }, 460);
   });
 
   btnAgree.addEventListener("click", () => {
     modal.style.display = "none";
     surveyPage.classList.add("active");
+    window.scrollTo({ top: 0, behavior: "instant" });
+    void surveyPage.offsetHeight;
+    updateProgress();
+    requestAnimationFrame(() => requestAnimationFrame(() => updateProgress()));
   });
 
   btnDecline.addEventListener("click", () => {
@@ -1066,11 +849,9 @@
   const isAdultRadios = document.querySelectorAll('input[name="is_adult"]');
   isAdultRadios.forEach(r => {
     r.addEventListener("change", () => {
-      if (r.value === "yes_18_or_above") {
-        adultFields.style.display = "block";
-      } else {
-        adultFields.style.display = "none";
-      }
+      const isAdult = form.querySelector('input[name="is_adult"]:checked')?.value === "yes_18_or_above";
+      adultFields.style.display = isAdult ? "block" : "none";
+      adultFields.querySelectorAll('[required]').forEach(field => { field.disabled = !isAdult; });
     });
   });
 
@@ -1122,7 +903,7 @@
     }
 
     try {
-      const res = await fetch("https://surveycmu.66110721.xyz/api/submit", {
+      const res = await fetch(`${window.SURVEY_API_BASE || ""}/api/submit`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(payload)
@@ -1224,7 +1005,6 @@
     </div>
   </div>
 </div>
-<input type="hidden" name="nationality_country_code" id="nationality-country-code" />
-
+<script src="./immersive.js"></script>
 </body>
 </html>

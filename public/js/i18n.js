@@ -51,9 +51,7 @@ class I18nEngine {
     try { saved = localStorage.getItem('survey-lang'); } catch (_) {}
     saved = this.normalizeLang(saved || '');
     if (saved && this.isSupported(saved)) return saved;
-    const nav = navigator.language || navigator.userLanguage || 'zh-CN';
-    const normalized = this.normalizeLang(nav);
-    if (this.isSupported(normalized)) return normalized;
+    // Chinese is the primary audience language; visitors can still switch explicitly.
     return 'zh-CN';
   }
 

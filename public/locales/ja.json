@@ -190,13 +190,28 @@
   "ui": {
     "survey": {
       "title": "大学生恋愛実態調査",
-      "subtitle": "課題研究・匿名アンケート・統計分析のみに使用"
+      "subtitle": "課題研究・匿名アンケート・統計分析のみに使用",
+      "title_line1": "大学生の",
+      "title_line2": "恋愛実態調査",
+      "short_title": "恋愛実態調査"
     },
     "intro": {
       "desc": "これは課題研究のための匿名アンケートであり、大学生の恋愛状況、親密な関係の価値観、感情的ストレス、およびキャンパス支援ニーズの全体的な状況を把握することを目的としています。",
       "time": "所要時間：5〜8分",
       "method": "匿名・自由意志・センシティブな質問はスキップ可能",
-      "purpose": "データ用途：課題研究の統計分析のみ"
+      "purpose": "データ用途：課題研究の統計分析のみ",
+      "eyebrow": "授業課題 · 匿名調査",
+      "nav_about": "調査について",
+      "nav_privacy": "プライバシー",
+      "time_label": "所要時間",
+      "time_value": "5〜8分、自分のペースで",
+      "method_label": "参加方法",
+      "method_value": "匿名・任意回答。デリケートな質問はスキップ可",
+      "purpose_label": "データの目的",
+      "purpose_value": "授業課題の集団統計分析のみに使用",
+      "footer_note": "個人を直接特定する情報は収集しません",
+      "english_title": "College Student Relationship Survey",
+      "footer_project": "大学生恋愛実態調査 · 授業課題"
     },
     "button": {
       "start": "プライバシー説明を確認して回答を開始",

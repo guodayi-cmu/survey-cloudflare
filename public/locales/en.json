@@ -190,13 +190,28 @@
   "ui": {
     "survey": {
       "title": "College Student Romantic Relationships Survey",
-      "subtitle": "Course Assignment · Anonymous · For Statistical Analysis Only"
+      "subtitle": "Course Assignment · Anonymous · For Statistical Analysis Only",
+      "title_line1": "College Student",
+      "title_line2": "Romantic Relationships Survey",
+      "short_title": "Relationship Survey"
     },
     "intro": {
       "desc": "This is an anonymous survey for a course assignment, aiming to understand college students' romantic relationship status, intimate relationship perspectives, emotional stress, and campus support needs.",
       "time": "Estimated time: 5–8 minutes",
       "method": "Anonymous, voluntary, sensitive questions can be skipped",
-      "purpose": "Data use: Course assignment statistical analysis only"
+      "purpose": "Data use: Course assignment statistical analysis only",
+      "eyebrow": "Coursework · Anonymous survey",
+      "nav_about": "About",
+      "nav_privacy": "Privacy",
+      "time_label": "Time needed",
+      "time_value": "5–8 minutes, at your own pace",
+      "method_label": "Participation",
+      "method_value": "Anonymous, voluntary, skip any sensitive question",
+      "purpose_label": "Purpose",
+      "purpose_value": "Coursework and group-level statistical analysis only",
+      "footer_note": "No directly identifying information is collected",
+      "english_title": "College Student Relationship Survey",
+      "footer_project": "College Student Romantic Relationships Survey · Coursework"
     },
     "button": {
       "start": "View privacy notice and start",

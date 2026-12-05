@@ -190,13 +190,28 @@
   "ui": {
     "survey": {
       "title": "高校大学生恋爱现状调研",
-      "subtitle": "课程作业 · 匿名问卷 · 仅用于统计分析"
+      "subtitle": "课程作业 · 匿名问卷 · 仅用于统计分析",
+      "title_line1": "高校大学生",
+      "title_line2": "恋爱现状调研",
+      "short_title": "恋爱现状调研"
     },
     "intro": {
       "desc": "这是一份用于课程作业的匿名问卷，旨在了解高校学生在恋爱状态、亲密关系观念、情感压力与校园支持需求方面的整体情况。",
       "time": "预计填写时间：5–8 分钟",
       "method": "填写方式：匿名、自愿、可跳过敏感题",
-      "purpose": "数据用途：仅用于课程作业统计分析"
+      "purpose": "数据用途：仅用于课程作业统计分析",
+      "eyebrow": "课程作业 · 匿名问卷",
+      "nav_about": "关于调研",
+      "nav_privacy": "隐私承诺",
+      "time_label": "所需时间",
+      "time_value": "5–8 分钟，按自己的节奏填写",
+      "method_label": "填写方式",
+      "method_value": "匿名、自愿，敏感题目可跳过",
+      "purpose_label": "数据用途",
+      "purpose_value": "仅用于课程作业的群体统计分析",
+      "footer_note": "不收集可直接识别身份的信息",
+      "english_title": "College Student Relationship Survey",
+      "footer_project": "高校大学生恋爱现状调研 · 课程作业"
     },
     "button": {
       "start": "查看隐私说明并开始填写",

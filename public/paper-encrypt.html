@@ -163,6 +163,7 @@
       padding: 12px; font-size: 13px; color: #888; text-align: center;
     }
   </style>
+  <link rel="stylesheet" href="./auxiliary.css" />
   <script src="./js/i18n.js"></script>
 </head>
 <body>
@@ -829,7 +830,7 @@
     countrySearch.addEventListener("input", function() { renderCountryList(this.value); });
     countrySearch.addEventListener("keydown", function(e) { if (e.key === "Escape") closeCountryModal(); });
   }
-  countryModal.addEventListener("click", function(e) { if (e.target === countryModal) closeCountryModal(); });
+  countryModal?.addEventListener("click", function(e) { if (e.target === countryModal) closeCountryModal(); });
 </script>
 <script>
   (async function() {

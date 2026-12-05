@@ -18,6 +18,12 @@ The questionnaire asks about gender identity, sexual orientation, relationship h
 
 A mixed-channel survey covering 95 valid responses from this system plus an independent shared dataset of 226 responses. The two datasets are analysed separately and never pooled. The report includes the abstract, methodology, statistical results, figures and a de-identified copy of the core R analysis code.
 
+## Interface
+
+The frontend has been redesigned as an immersive, Monet-inspired landing experience with layered artwork, subtle parallax and pollen motion. The questionnaire itself uses a calm editorial layout for readability. Responsive layouts cover small phones, phones, tablet portrait, phone landscape, laptops and desktop screens. The interface respects reduced-motion preferences.
+
+API requests use the same origin on Cloudflare Pages and local development. Static preview hosts fall back to the configured live survey API, and the submission endpoint includes CORS support for preview deployments.
+
 ## Features
 
 | Feature | Details |
@@ -50,6 +56,8 @@ survey-cloudflare/
 │   ├── paper.html               # Printable blank A4 questionnaire
 │   ├── paper-encrypt.html       # Paper questionnaire with in-browser AES-256-GCM encryption
 │   ├── paper-decode.html        # Decryption demo for encrypted paper responses
+│   ├── immersive.css / .js       # Layered landing, parallax and pollen motion
+│   ├── styles.css                # Questionnaire and modal design system
 │   ├── js/i18n.js               # Zero-dependency i18n engine
 │   └── locales/                 # zh-CN, zh-TW, zh-HK, en, ja, ko
 ├── functions/api/               # Pages Functions (backend)
@@ -69,7 +77,7 @@ survey-cloudflare/
 
 ## Getting started
 
-**Prerequisites:** Node.js 18+ and a Cloudflare account.
+**Prerequisites:** Node.js 22+ and a Cloudflare account.
 
 1. Install dependencies
 
