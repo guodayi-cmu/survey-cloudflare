@@ -1,0 +1,1028 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>高校大学生恋爱现状调研</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./immersive.css" />
+  <script>
+    window.SURVEY_API_BASE = "";
+  </script>
+  <script src="./js/i18n.js"></script>
+</head>
+<body>
+<a class="sr-only" href="#survey-form">跳转到问卷</a>
+
+<!-- Intro Landing Page -->
+<div id="intro-page" class="intro-page">
+  <div class="immersive-stage" id="immersive-stage">
+    <div class="painting-bg" role="img" aria-label="莫奈《睡莲池上的桥》，绿意与光影环绕的水上花园">
+      <img src="./assets/monet-garden.webp" alt="" width="1600" height="2022" fetchpriority="high">
+    </div>
+    <div class="painting-wash"></div>
+    <div class="paint-layer water-layer" data-depth="0.12"><img src="./assets/garden-water.webp" alt="" width="1600" height="1011"></div>
+    <div class="paint-layer canopy-layer" data-depth="0.18"><img src="./assets/garden-canopy.webp" alt="" width="2400" height="758"></div>
+    <div class="paint-layer branch-left" data-depth="0.32"><img src="./assets/monet-branches-shade.webp" alt="" width="936" height="746"></div>
+    <div class="paint-layer branch-right" data-depth="0.24"><img src="./assets/monet-branches-silver.webp" alt="" width="1224" height="773"></div>
+    <div class="paint-layer willow-left" data-depth="0.46"><img src="./assets/willow-left.webp" alt="" width="672" height="773"></div>
+    <div class="paint-layer willow-right" data-depth="0.4"><img src="./assets/willow-right.webp" alt="" width="672" height="683"></div>
+    <div class="paint-layer fern-left" data-depth="0.55"><img src="./assets/monet-bank-ferns.webp" alt="" width="1008" height="188"></div>
+    <div class="paint-layer fern-right" data-depth="0.5"><img src="./assets/monet-bank-ferns.webp" alt="" width="1008" height="188"></div>
+    <div class="paint-layer lily-left" data-depth="0.7"><img src="./assets/lilies-left.webp" alt="" width="864" height="561"></div>
+    <div class="paint-layer lily-right" data-depth="0.62"><img src="./assets/lilies-right.webp" alt="" width="1152" height="546"></div>
+    <canvas class="pollen-canvas" id="pollen-canvas" aria-hidden="true"></canvas>
+    <div class="paint-vignette"></div>
+
+    <div class="landing-shell">
+      <header class="site-header">
+        <a class="brand" href="#" aria-label="高校大学生恋爱现状调研，返回首页">
+          <svg class="brand-mark" viewBox="0 0 48 48" fill="none" stroke="currentColor" aria-hidden="true">
+            <path d="M24 41V21M24 31c-7 0-12-4-13-10 7-1 12 3 13 10Zm0-5c7 0 12-4 13-10-7-1-12 3-13 10Z"/>
+            <path d="M24 21c-5-4-6-10 0-16 6 6 5 12 0 16Z"/>
+            <path d="M18 36c-5 1-9-1-11-5M30 36c5 1 9-1 11-5"/>
+          </svg>
+          <span><span class="brand-name" data-i18n="ui.survey.short_title">恋爱现状调研</span><span class="brand-caption" data-i18n="ui.survey.subtitle">课程作业 · 匿名问卷 · 仅用于统计分析</span></span>
+        </a>
+        <nav class="header-nav" aria-label="主导航">
+          <button class="nav-button" onclick="document.getElementById('about-survey').scrollIntoView({behavior:'smooth',block:'nearest'})" data-i18n="ui.intro.nav_about">关于调研</button>
+          <button class="nav-button" onclick="document.getElementById('btn-start').click()" data-i18n="ui.intro.nav_privacy">隐私承诺</button>
+        </nav>
+      </header>
+
+      <main class="immersive-hero">
+        <p class="hero-eyebrow" data-i18n="ui.intro.eyebrow">课程作业 · 匿名问卷</p>
+        <p class="hero-english" lang="en" data-i18n="ui.intro.english_title">College Student Relationship Survey</p>
+        <h1 class="hero-title" id="intro-title"><span data-i18n="ui.survey.title_line1">高校大学生</span><span data-i18n="ui.survey.title_line2">恋爱现状调研</span></h1>
+        <p class="hero-copy-text" data-i18n="ui.intro.desc">这是一份用于课程作业的匿名问卷，旨在了解高校学生在恋爱状态、亲密关系观念、情感压力与校园支持需求方面的整体情况。</p>
+        <div class="hero-actions">
+          <button class="enter-button" id="btn-start">
+            <span class="enter-circle" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <span id="enter-label" data-i18n="ui.button.start">查看隐私说明并开始填写</span>
+          </button>
+          <label class="lang-switcher">
+            <span class="sr-only" data-i18n="ui.lang.switch">语言</span>
+            <select id="lang-select" class="lang-select" aria-label="选择语言">
+              <option value="zh-CN">简体中文</option>
+              <option value="zh-TW">繁體中文（台灣）</option>
+              <option value="zh-HK">繁體中文（香港）</option>
+              <option value="en">English</option>
+              <option value="ja">日本語</option>
+              <option value="ko">한국어</option>
+            </select>
+          </label>
+        </div>
+      </main>
+
+      <aside class="art-detail" aria-hidden="true">
+        <div class="art-detail-image"><img src="./assets/monet-preview.webp" alt="" width="560" height="708"></div>
+        <p>Bridge over a Pond<br>of Water Lilies</p>
+        <small>CLAUDE MONET · 1899</small>
+      </aside>
+      <div class="paint-year" aria-hidden="true">1899</div>
+
+      <section class="landing-meta" id="about-survey" aria-label="调研说明">
+        <div class="meta-item"><span class="meta-number">01</span><div><strong data-i18n="ui.intro.time_label">所需时间</strong><span data-i18n="ui.intro.time_value">5–8 分钟，按自己的节奏填写</span></div></div>
+        <div class="meta-item"><span class="meta-number">02</span><div><strong data-i18n="ui.intro.method_label">填写方式</strong><span data-i18n="ui.intro.method_value">匿名、自愿，敏感题目可跳过</span></div></div>
+        <div class="meta-item"><span class="meta-number">03</span><div><strong data-i18n="ui.intro.purpose_label">数据用途</strong><span data-i18n="ui.intro.purpose_value">仅用于课程作业的群体统计分析</span></div></div>
+      </section>
+      <footer class="landing-footer">
+        <span data-i18n="ui.intro.footer_project">高校大学生恋爱现状调研 · 课程作业</span>
+        <span data-i18n="ui.intro.footer_note">不收集可直接识别身份的信息</span>
+      </footer>
+    </div>
+  </div>
+</div>
+
+<!-- Privacy Modal -->
+<div id="privacy-modal" class="modal-overlay" style="display:none;">
+  <div class="modal-box">
+    <h2 data-i18n="ui.privacy.title">研究对象告知与隐私说明</h2>
+    <div class="modal-body">
+      <p data-i18n="ui.privacy.welcome">欢迎参加《高校大学生恋爱现状调研》。本问卷仅用于课程作业中的统计分析与学习研究，不用于商业用途、个体评价或身份识别。</p>
+      <p data-i18n="ui.privacy.read_first">在开始填写前，请你仔细阅读以下说明：</p>
+      <ol>
+        <li><strong data-i18n="ui.privacy.data_security.title">关于数据托管与安全</strong><br><span data-i18n="ui.privacy.data_security.body">本问卷网页使用经多重第三方合规审查与数据安全检验的 Cloudflare 公司托管服务，并采用必要的访问保护与防滥用验证措施。我们会以可信、审慎和负责任的方式处理数据，所有结果仅用于群体层面的汇总统计、图表分析和结论讨论，不会将单份答卷直接关联到具体个人。</span></li>
+        <li><strong data-i18n="ui.privacy.cross_border.title">关于数据跨境存储与提供</strong><br><span data-i18n="ui.privacy.cross_border.body">为向全体受访者提供一致且更严格的数据保护，本问卷的数据托管与处理服务器位于欧盟境内，由 Cloudflare 公司在欧盟辖区运行。这意味着你所提交的匿名答卷及少量网络元数据会被传输至中国大陆境外的欧盟服务器进行存储与处理，且不会转移至其他地区。跨境传输的唯一目的，是完成本课程作业的群体统计分析，不涉及任何商业用途。我们会按欧盟《通用数据保护条例》（GDPR）这一目前公认最严格的数据保护标准处理数据。</span></li>
+        <li><strong data-i18n="ui.privacy.ai.title">关于 AI 数据接触</strong><br><span data-i18n="ui.privacy.ai.body">0 AI 接触数据。所有结果不会经由任何 AI 处理。</span></li>
+        <li><strong data-i18n="ui.privacy.anonymity.title">关于匿名性</strong><br><span data-i18n="ui.privacy.anonymity.body">本问卷不要求填写姓名、学号、手机号、身份证号、详细住址或宿舍号，也不要求提供微信、QQ、微博、小红书等社交媒体或即时通讯账号的用户名、账号、二维码或联系方式。请勿在开放题中填写任何可识别你本人或他人身份的内容。</span></li>
+        <li><strong data-i18n="ui.privacy.abuse.title">关于防滥用信息</strong><br><span data-i18n="ui.privacy.abuse.body">为防止重复提交、恶意刷票和机器人提交，系统可能会记录必要的 HTTPS 请求元数据，例如提交时间、浏览器 User-Agent、Cloudflare 提供的请求安全信息，以及经哈希处理的网络请求标识。</span></li>
+        <li><strong data-i18n="ui.privacy.sensitive.title">关于敏感问题</strong><br><span data-i18n="ui.privacy.sensitive.body">本问卷可能涉及国籍与居住地区、自我性别认同、性取向、恋爱状态、恋爱观念等较为私密的问题。相关题目仅用于群体统计分析。对于你不愿回答的问题，可以选择「不愿透露」或跳过。</span></li>
+        <li><strong data-i18n="ui.privacy.voluntary.title">关于自愿参与</strong><br><span data-i18n="ui.privacy.voluntary.body">你可以自愿决定是否填写本问卷，提交前也可以随时退出。提交问卷即表示你已阅读并理解以上说明，并同意将你的匿名答卷用于本课程作业的数据分析。</span></li>
+        <li><strong data-i18n="ui.privacy.age.title">关于年龄限制</strong><br><span data-i18n="ui.privacy.age.body">如你未满 18 周岁，建议不要继续填写涉及性别认同、性取向、恋爱经历等私密内容的问题。系统会根据年龄与教育阶段选择，决定是否继续进入正式问卷。</span></li>
+        <li><strong data-i18n="ui.privacy.controller.title">关于个人信息处理者与联系方式</strong><br><span data-i18n="ui.privacy.controller.body">本问卷的个人信息处理者为调查团队（《高校大学生恋爱现状调研》项目组）。如你对数据处理有任何疑问，或希望行使查询、更正、删除、撤回同意等权利，可发送邮件至 {CONTACT_EMAIL}。</span></li>
+        <li><strong data-i18n="ui.privacy.retention.title">关于保存期限</strong><br><span data-i18n="ui.privacy.retention.body">本问卷数据仅用于本课程作业的统计分析，课程作业完成并提交报告后即删除原始数据。</span></li>
+        <li><strong data-i18n="ui.privacy.disclaimer.title">关于问卷性质与责任边界</strong><br><span data-i18n="ui.privacy.disclaimer.body">本问卷仅用于课程作业中的学习研究与群体统计分析，不提供医疗、心理、法律或其他专业建议，也不构成任何专业服务关系。请在理解问卷性质的前提下自愿参与。我们会依照本说明处理答卷，但任何网络存储或传输都无法保证绝对安全；对因不可抗力、基础设施故障或我们无法合理控制的第三方服务中断造成的影响，在法律允许范围内不承担责任。上述约定不排除因故意、重大过失或适用法律规定的义务所产生的责任。</span></li>
+        <li><strong data-i18n="ui.privacy.jurisdiction.title">关于适用法律与争议解决</strong><br><span data-i18n="ui.privacy.jurisdiction.body">本问卷及本隐私说明的订立、效力、解释、履行和争议解决，均适用中华人民共和国法律。你因使用本问卷或处理答卷与我们产生任何争议，可先通过本说明所载联系方式协商解决；协商不成的，任何一方均可提交有管辖权的法院处理。继续填写问卷，即表示你已阅读并同意上述法律适用和争议解决方式。本隐私说明任何条款被有权机关认定无效或不可执行的，不影响其他条款的效力；对受影响条款，应按原目的作最接近的有效解释。</span></li>
+      </ol>
+    </div>
+    <div class="modal-actions">
+      <label>
+        <input type="checkbox" id="consent-check" />
+        <span data-i18n="ui.privacy.consent_check">我确认已阅读以上说明，并自愿参加本问卷调查。</span>
+      </label>
+      <label>
+        <input type="checkbox" id="cross-border-consent-check" />
+        <span data-i18n="ui.privacy.cross_border_consent">我已知悉并单独同意，我的匿名答卷数据跨境传输至欧盟境内存储与处理。</span>
+      </label>
+      <div class="btn-row">
+        <button class="btn btn-primary" id="btn-agree" disabled data-i18n="ui.button.agree">我已阅读并同意，开始填写</button>
+        <button class="btn btn-secondary" id="btn-decline" data-i18n="ui.button.decline">不同意，退出问卷</button>
+      </div>
+      <p style="font-size:13px; color:#6b7280; margin-top:12px;">
+        <span data-i18n="ui.privacy.paper_option">如果你不方便在线填写，也可以选择</span><a href="#" onclick="openPaperModal(); return false;" data-i18n="ui.privacy.paper_link">📄 纸质邮寄提交</a>。
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- Decline Page -->
+<div id="decline-page" class="page">
+  <main>
+    <div class="form-card" style="text-align:center; padding: 60px 24px;">
+      <h2 style="border:none;" data-i18n="ui.decline.title">你已选择不参与本次问卷</h2>
+      <p style="color:#6b7280;" data-i18n="ui.decline.message">感谢你的阅读。</p>
+    </div>
+  </main>
+</div>
+
+<!-- Paper Submission Modal -->
+<div id="paper-modal" class="modal-overlay" style="display:none;">
+  <div class="modal-box" style="max-width: 800px;">
+    <h2 data-i18n="ui.paper.submit_title">📄 纸质问卷提交方式</h2>
+    <div class="modal-body">
+      <p style="margin-bottom:14px;" data-i18n="ui.paper.desc">如果你不方便在线填写，可以选择以下任意一种纸质方式提交答卷。所有纸质结果与在线结果采用相同的数据结构，可统一导出分析。</p>
+
+      <div style="display:grid; gap:12px; grid-template-columns:1fr 1fr;">
+        <div style="border:1px solid #e5e7eb; border-radius:12px; padding:16px;">
+          <h3 style="font-size:15px; margin-bottom:8px;" data-i18n="ui.paper.method1.title">方式一：传统纸质版</h3>
+          <ol style="font-size:13px; padding-left:18px; color:#374151; line-height:1.8;">
+            <li data-i18n="ui.paper.method1.step1">下载打印空白问卷</li>
+            <li data-i18n="ui.paper.method1.step2">手写填写所有题目</li>
+            <li data-i18n="ui.paper.method1.step3">将问卷装入信封邮寄</li>
+          </ol>
+          <a id="paper-link" href="/paper.html" target="_blank" class="btn btn-primary" style="display:block; text-align:center; margin-top:10px; text-decoration:none;" data-i18n="ui.button.download_paper">下载纸质版问卷</a>
+        </div>
+        <div style="border:1px solid #e5e7eb; border-radius:12px; padding:16px;">
+          <h3 style="font-size:15px; margin-bottom:8px;" data-i18n="ui.paper.method2.title">方式二：端到端加密纸质版</h3>
+          <ol style="font-size:13px; padding-left:18px; color:#374151; line-height:1.8;">
+            <li data-i18n="ui.paper.method2.step1">在线填写问卷</li>
+            <li data-i18n="ui.paper.method2.step2">浏览器本地 AES-256-GCM 加密</li>
+            <li data-i18n="ui.paper.method2.step3">打印加密密文后邮寄</li>
+          </ol>
+          <a id="paper-encrypt-link" href="/paper-encrypt.html" target="_blank" class="btn btn-primary" style="display:block; text-align:center; margin-top:10px; text-decoration:none;" data-i18n="ui.button.go_encrypt">前往加密填写端</a>
+        </div>
+      </div>
+
+      <div style="margin-top:16px; background:#f1f5f9; padding:14px; border-radius:10px;">
+        <p style="font-size:13px; font-weight:600; color:#111827; margin-bottom:6px;" data-i18n="ui.paper.address.title">📮 收件地址</p>
+        <p style="font-size:13px; color:#374151; line-height:1.7;">
+          <span data-i18n="ui.paper.address.line1">{MAILING_ADDRESS} {ORGANIZATION}</span><br>
+          <span data-i18n="ui.paper.address_zip">邮编：{MAILING_POSTCODE}</span><br>
+          <span style="color:#6b7280;" data-i18n="ui.paper.address.note">支持：中国邮政 EMS、中国邮政挂号信、万国邮政联盟（境外寄往中国大陆）、DHL</span>
+        </p>
+      </div>
+    </div>
+    <div class="modal-actions" style="margin-top:16px;">
+      <button class="btn btn-secondary" onclick="closePaperModal()" data-i18n="ui.paper.close">关闭</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  function openPaperModal() {
+    document.getElementById('paper-modal').style.display = 'flex';
+  }
+  function closePaperModal() {
+    document.getElementById('paper-modal').style.display = 'none';
+  }
+  document.getElementById('paper-modal').addEventListener('click', function(e) {
+    if (e.target === this) closePaperModal();
+  });
+</script>
+
+<!-- Underage Page -->
+<div id="underage-page" class="page">
+  <main>
+    <div class="form-card" style="text-align:center; padding: 60px 24px;">
+      <h2 style="border:none;">感谢你的关注</h2>
+      <p style="color:#6b7280;">由于本问卷涉及较为私密的个人问题，为保护未成年受访者隐私，本问卷仅面向已年满 18 周岁的受访者开放。</p>
+    </div>
+  </main>
+</div>
+
+<!-- Survey Form -->
+<div id="survey-page" class="page">
+  <main>
+    <div class="form-card survey-masthead">
+      <h1 style="margin:0 0 8px; font-size:22px;" data-i18n="ui.survey.title">高校大学生恋爱现状调研</h1>
+      <p style="margin:0 0 12px; color:#6b7280; font-size:14px;" data-i18n="ui.survey.subtitle">课程作业 · 匿名问卷 · 仅用于统计分析</p>
+      <button onclick="openPaperModal()" class="btn btn-secondary" style="font-size:13px; padding:8px 16px;" data-i18n="ui.button.paper_submit">📄 不方便在线填写？使用纸质邮寄提交</button>
+    </div>
+
+    <!-- Progress Bar -->
+    <div id="progress-bar" class="progress-bar">
+      <div class="progress-info">
+        <span id="progress-section">第 1 / 6 部分</span>
+        <span id="progress-percent">已完成 0%</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+    </div>
+
+    <form id="survey-form">
+      <!-- Section 1: Screening & Background -->
+      <div class="form-card" id="section-background" data-section-name="筛查与基本背景">
+        <h2 data-i18n="sections.background">一、筛查与基本背景</h2>
+
+        <div class="field">
+          <label class="field-label">Q1. <span data-i18n="questions.is_adult.label">你是否已年满 18 周岁？</span></label>
+          <div class="option-group">
+            <label><input type="radio" name="is_adult" value="yes_18_or_above" required /> <span data-i18n="options.yes_18_or_above">是，我已年满 18 周岁</span></label>
+            <label><input type="radio" name="is_adult" value="no_under_18" /> <span data-i18n="options.no_under_18">否，我未满 18 周岁</span></label>
+            <label><input type="radio" name="is_adult" value="prefer_not_to_say" /> <span data-i18n="options.prefer_not_to_say">不愿透露</span></label>
+          </div>
+        </div>
+
+        <div id="adult-fields">
+          <div class="field">
+            <label class="field-label">Q2. <span data-i18n="questions.age_group.label">你的年龄段是？</span></label>
+            <select name="age_group" required data-i18n-options="age_group"></select>
+          </div>
+
+          <div class="field">
+            <label class="field-label">Q3. <span data-i18n="questions.education_stage.label">你目前所处的教育阶段是？</span></label>
+            <p class="field-hint" data-i18n="questions.education_stage.hint">如果你的教育路径不是普通高中或普通本科，请选择最接近你当前学习阶段的选项。</p>
+            <select name="education_stage" required data-i18n-options="education_stage"></select>
+          </div>
+
+          <div class="field">
+            <label class="field-label">Q4. <span data-i18n="questions.major_category.label">你的专业所属大类是？</span><span class="optional-tag" data-i18n="ui.common.optional">（选填）</span></label>
+            <select name="major_category" data-i18n-options="major_category"></select>
+          </div>
+
+          <div class="field">
+            <label class="field-label">Q5. <span data-i18n="questions.nationality_background.label">你的国籍/户籍背景是？</span><span class="optional-tag" data-i18n="ui.common.optional">（选填）</span></label>
+            <select name="nationality_background" data-i18n-options="nationality_background"></select>
+          </div>
+
+          <div class="field">
+            <label class="field-label">Q6. <span data-i18n="questions.region.label">你目前主要居住/学习的地区是？</span><span class="optional-tag" data-i18n="ui.common.optional">（选填）</span></label>
+            <select name="region" data-i18n-options="region"></select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 2: Gender Identity & Sexual Orientation -->
+      <div class="form-card" id="section-gender" data-section-name="性别认同与性取向">
+        <h2 data-i18n="sections.gender">二、性别认同与性取向</h2>
+        <p style="font-size:13px; color:#6b7280; margin:-8px 0 16px;">以下题目较为私密，仅用于群体层面的统计分析。你可以选择“不愿透露”或跳过。</p>
+
+        <div class="field">
+          <label class="field-label">Q7. <span data-i18n="questions.gender_identity.label">你的自我性别认同是？</span><span class="optional-tag">（选填，可搜索）</span></label>
+          <p class="field-hint" data-i18n="questions.gender_identity.hint">你可以在搜索框中输入关键词查找，也可以直接浏览列表。</p>
+          <div class="combobox" id="gender-combobox">
+            <div class="combobox-input" id="gender-display" tabindex="0" data-i18n="ui.gender.display_placeholder">请选择或搜索你的自我性别认同</div>
+            <input type="hidden" name="gender_identity" id="gender-value" />
+            <input type="hidden" name="gender_identity_label" id="gender-label" />
+            <div class="combobox-dropdown" id="gender-dropdown">
+              <div class="combobox-search">
+                <input type="text" id="gender-search" placeholder="搜索..." autocomplete="off" data-i18n-placeholder="gender.search_placeholder" />
+              </div>
+              <div id="gender-options"></div>
+            </div>
+          </div>
+          <div id="gender-self-describe-box" style="display:none; margin-top:8px;">
+            <label style="font-size:13px; color:#374151;" data-i18n="questions.gender_identity_self_describe.label">你可以用自己的语言描述。请勿填写姓名、学号、联系方式等可识别你本人或他人身份的信息。</label>
+            <input type="text" name="gender_identity_self_describe" id="gender-self-describe" maxlength="80" data-i18n-placeholder="questions.gender_identity_self_describe.placeholder" placeholder="最多 80 字" />
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="field-label">Q8. <span data-i18n="questions.sexual_orientation.label">你的性取向更接近以下哪一项？</span><span class="optional-tag" data-i18n="ui.common.optional">（选填）</span></label>
+          <select name="sexual_orientation" id="sexual-orientation-select" data-i18n-options="sexual_orientation"></select>
+          <div id="so-self-describe-box" style="display:none; margin-top:8px;">
+            <label style="font-size:13px; color:#374151;" data-i18n="questions.sexual_orientation_self_describe.label">你可以用自己的语言描述。请勿填写姓名、学号、联系方式等可识别你本人或他人身份的信息。</label>
+            <input type="text" name="sexual_orientation_self_describe" id="so-self-describe" maxlength="80" data-i18n-placeholder="questions.sexual_orientation_self_describe.placeholder" placeholder="最多 80 字" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 3: Relationship Status -->
+      <div class="form-card" id="section-relationship" data-section-name="恋爱现状">
+        <h2 data-i18n="sections.relationship">三、恋爱现状</h2>
+
+        <div class="field">
+          <label class="field-label">Q9. <span data-i18n="questions.relationship_status.label">你目前的恋爱状态是？</span><span class="optional-tag" data-i18n="ui.common.optional">（选填）</span></label>
+          <select name="relationship_status" data-i18n-options="relationship_status"></select>
+        </div>
+
+        <div class="field">
+          <label class="field-label">Q10. <span data-i18n="questions.relationship_willingness.label">你对恋爱的意愿更接近？</span><span class="optional-tag" data-i18n="ui.common.optional">（选填）</span></label>
+          <select name="relationship_willingness" data-i18n-options="relationship_willingness"></select>
+        </div>
+      </div>
+
+      <!-- Section 4: Love Views -->
+      <div class="form-card" id="section-views" data-section-name="恋爱观念与影响因素">
+        <h2 data-i18n="sections.views">四、恋爱观念与影响因素</h2>
+
+        <div class="field">
+          <label class="field-label">Q11. <span data-i18n="questions.love_importance.label">你认为恋爱在大学生活中重要吗？</span><span class="optional-tag" data-i18n="ui.common.optional">（选填）</span></label>
+          <select name="love_importance" data-i18n-options="love_importance"></select>
+        </div>
+
+        <div class="field">
+          <label class="field-label">Q12. <span data-i18n="questions.influence_factors.label">哪些因素影响你目前的恋爱状态？</span><span class="optional-tag" data-i18n="ui.common.multiple">（可多选）</span></label>
+          <div class="option-group">
+            <label><input type="checkbox" name="influence_factors" value="academic_pressure" /> <span data-i18n="options.academic_pressure">学业压力</span></label>
+            <label><input type="checkbox" name="influence_factors" value="small_social_circle" /> <span data-i18n="options.small_social_circle">社交圈较小</span></label>
+            <label><input type="checkbox" name="influence_factors" value="lack_of_suitable_partner" /> <span data-i18n="options.lack_of_suitable_partner">缺少合适的交往对象</span></label>
+            <label><input type="checkbox" name="influence_factors" value="financial_constraints" /> <span data-i18n="options.financial_constraints">经济因素</span></label>
+            <label><input type="checkbox" name="influence_factors" value="family_expectations" /> <span data-i18n="options.family_expectations">家庭期望或态度</span></label>
+            <label><input type="checkbox" name="influence_factors" value="personal_goals" /> <span data-i18n="options.personal_goals">个人发展目标优先</span></label>
+            <label><input type="checkbox" name="influence_factors" value="past_experiences" /> <span data-i18n="options.past_experiences">过往经历影响</span></label>
+            <label><input type="checkbox" name="influence_factors" value="social_media_influence" /> <span data-i18n="options.social_media_influence">社交媒体影响</span></label>
+            <label><input type="checkbox" name="influence_factors" value="peer_pressure" /> <span data-i18n="options.peer_pressure">同辈压力</span></label>
+            <label><input type="checkbox" name="influence_factors" value="no_time" /> <span data-i18n="options.no_time">没有足够时间</span></label>
+            <label><input type="checkbox" name="influence_factors" value="prefer_not_to_say" /> <span data-i18n="options.prefer_not_to_say">不愿透露</span></label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="field-label">Q13. <span data-i18n="questions.love_view.label">你的恋爱观更接近以下哪种？</span><span class="optional-tag" data-i18n="ui.common.optional">（选填）</span></label>
+          <select name="love_view" data-i18n-options="love_view"></select>
+        </div>
+
+        <div class="field">
+          <label class="field-label">Q14. <span data-i18n="questions.partner_factors.label">择偶时你最看重什么？</span><span class="optional-tag" data-i18n="ui.common.multiple">（可多选）</span></label>
+          <div class="option-group">
+            <label><input type="checkbox" name="partner_factors" value="personality" /> <span data-i18n="options.personality">性格相合</span></label>
+            <label><input type="checkbox" name="partner_factors" value="appearance" /> <span data-i18n="options.appearance">外貌形象</span></label>
+            <label><input type="checkbox" name="partner_factors" value="values_match" /> <span data-i18n="options.values_match">三观一致</span></label>
+            <label><input type="checkbox" name="partner_factors" value="education_background" /> <span data-i18n="options.education_background">教育背景</span></label>
+            <label><input type="checkbox" name="partner_factors" value="family_background" /> <span data-i18n="options.family_background">家庭背景</span></label>
+            <label><input type="checkbox" name="partner_factors" value="sense_of_humor" /> <span data-i18n="options.sense_of_humor">幽默感</span></label>
+            <label><input type="checkbox" name="partner_factors" value="emotional_stability" /> <span data-i18n="options.emotional_stability">情绪稳定</span></label>
+            <label><input type="checkbox" name="partner_factors" value="ambition" /> <span data-i18n="options.ambition">上进心</span></label>
+            <label><input type="checkbox" name="partner_factors" value="shared_interests" /> <span data-i18n="options.shared_interests">共同兴趣</span></label>
+            <label><input type="checkbox" name="partner_factors" value="financial_stability" /> <span data-i18n="options.financial_stability">经济稳定</span></label>
+            <label><input type="checkbox" name="partner_factors" value="physical_attraction" /> <span data-i18n="options.physical_attraction">身体吸引力</span></label>
+            <label><input type="checkbox" name="partner_factors" value="kindness" /> <span data-i18n="options.kindness">善良体贴</span></label>
+            <label><input type="checkbox" name="partner_factors" value="prefer_not_to_say" /> <span data-i18n="options.prefer_not_to_say">不愿透露</span></label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="field-label">Q15. <span data-i18n="questions.long_distance_acceptance.label">你能接受异地恋吗？</span><span class="optional-tag" data-i18n="ui.common.optional">（选填）</span></label>
+          <select name="long_distance_acceptance" data-i18n-options="long_distance_acceptance"></select>
+        </div>
+
+        <div class="field">
+          <label class="field-label">Q16. <span data-i18n="questions.study_impact.label">你认为恋爱对学业有什么影响？</span><span class="optional-tag" data-i18n="ui.common.optional">（选填）</span></label>
+          <select name="study_impact" data-i18n-options="study_impact"></select>
+        </div>
+
+        <div class="field">
+          <label class="field-label">Q17. <span data-i18n="questions.relationship_core_values.label">你认为恋爱关系中最重要的是什么？</span><span class="optional-tag" data-i18n="ui.common.optional">（选填）</span></label>
+          <select name="relationship_core_values" data-i18n-options="relationship_core_values"></select>
+        </div>
+
+        <div class="field">
+          <label class="field-label">Q18. <span data-i18n="questions.conflict_handling.label">恋爱中发生冲突时你倾向于？</span><span class="optional-tag" data-i18n="ui.common.optional">（选填）</span></label>
+          <select name="conflict_handling" data-i18n-options="conflict_handling"></select>
+        </div>
+
+        <div class="field">
+          <label class="field-label">Q19. <span data-i18n="questions.relationship_pressure.label">你是否感受到来自外界或自身的恋爱压力？</span><span class="optional-tag" data-i18n="ui.common.optional">（选填）</span></label>
+          <select name="relationship_pressure" data-i18n-options="relationship_pressure"></select>
+        </div>
+
+        <div class="field">
+          <label class="field-label">Q20. <span data-i18n="questions.boundary_awareness.label">你对恋爱中个人边界感的看法？</span><span class="optional-tag" data-i18n="ui.common.optional">（选填）</span></label>
+          <select name="boundary_awareness" data-i18n-options="boundary_awareness"></select>
+        </div>
+
+        <div class="field">
+          <label class="field-label">Q21. <span data-i18n="questions.help_seeking.label">遇到情感问题时你会寻求帮助吗？</span><span class="optional-tag" data-i18n="ui.common.optional">（选填）</span></label>
+          <select name="help_seeking" data-i18n-options="help_seeking"></select>
+        </div>
+
+        <div class="field">
+          <label class="field-label">Q22. <span data-i18n="questions.school_education_need.label">你认为学校是否需要开展恋爱/情感教育？</span><span class="optional-tag" data-i18n="ui.common.optional">（选填）</span></label>
+          <select name="school_education_need" data-i18n-options="school_education_need"></select>
+        </div>
+
+        <div class="field">
+          <label class="field-label">Q23. <span data-i18n="questions.school_support.label">你认为学校目前提供的情感支持是否足够？</span><span class="optional-tag" data-i18n="ui.common.optional">（选填）</span></label>
+          <select name="school_support" data-i18n-options="school_support"></select>
+        </div>
+      </div>
+
+      <!-- Section 5: Open-ended -->
+      <div class="form-card" id="section-open" data-section-name="开放题">
+        <h2 data-i18n="sections.open">五、开放题</h2>
+
+        <div class="field">
+          <label class="field-label">Q24. <span data-i18n="questions.open_problem.label">目前你在恋爱方面最大的困扰或挑战是什么？</span><span class="optional-tag">（选填，最多 200 字）</span></label>
+          <textarea name="open_problem" rows="3" maxlength="200" data-i18n-placeholder="questions.open_problem.placeholder" placeholder="可在此输入..."></textarea>
+        </div>
+
+        <div class="field">
+          <label class="field-label">Q25. <span data-i18n="questions.open_suggestion.label">你对高校恋爱教育或情感支持有什么建议？</span><span class="optional-tag">（选填，最多 200 字）</span></label>
+          <textarea name="open_suggestion" rows="3" maxlength="200" data-i18n-placeholder="questions.open_suggestion.placeholder" placeholder="可在此输入..."></textarea>
+        </div>
+      </div>
+
+      <!-- Turnstile -->
+      <div class="form-card" id="section-submit" data-section-name="验证与提交">
+        <h2 data-i18n="sections.submit">六、验证与提交</h2>
+        <div class="submit-area">
+          <button type="submit" class="btn btn-primary" id="submit-btn" data-i18n="ui.button.submit">提交问卷</button>
+          <div id="status"></div>
+        </div>
+      </div>
+      <input type="hidden" name="nationality_country_code" id="nationality-country-code" />
+    </form>
+  </main>
+</div>
+
+<!-- Success Page -->
+<div id="success-page" class="page">
+  <main>
+    <div class="form-card" style="text-align:center; padding: 60px 24px;">
+      <h2 style="border:none;">提交成功</h2>
+      <p style="color:#6b7280;">感谢你的填写，你的匿名答卷将仅用于课程作业的统计分析。</p>
+      <button class="btn btn-primary" onclick="location.reload()" style="margin-top:20px;">再填一份</button>
+    </div>
+  </main>
+</div>
+<script>
+  const loadTime = Date.now();
+
+  // Gender identity options
+  const GENDER_OPTIONS = [
+    // group 1
+    { value: "female", label: "Female / 女性", group: "常规选项" },
+    { value: "male", label: "Male / 男性", group: "常规选项" },
+    { value: "prefer_not_to_say", label: "不愿透露", group: "常规选项" },
+    { value: "not_sure", label: "尚不确定", group: "常规选项" },
+    { value: "self_describe", label: "其他 / 自我描述", group: "常规选项" },
+    // group 2
+    { value: "woman", label: "Woman / 女性", group: "女性相关认同" },
+    { value: "girl", label: "Girl / 女孩", group: "女性相关认同" },
+    { value: "cisgender_woman", label: "Cisgender woman / 顺性别女性", group: "女性相关认同" },
+    { value: "cis_woman", label: "Cis woman / 顺性别女性", group: "女性相关认同" },
+    { value: "transgender_woman", label: "Transgender woman / 跨性别女性", group: "女性相关认同" },
+    { value: "trans_woman", label: "Trans woman / 跨性别女性", group: "女性相关认同" },
+    { value: "transfeminine", label: "Transfeminine / 跨女性化", group: "女性相关认同" },
+    { value: "femme", label: "Femme / 女性化认同", group: "女性相关认同" },
+    { value: "demigirl", label: "Demigirl / 半女性", group: "女性相关认同" },
+    { value: "demiwoman", label: "Demiwoman / 半女性", group: "女性相关认同" },
+    { value: "librafeminine", label: "Librafeminine / 偏女性的弱性别认同", group: "女性相关认同" },
+    { value: "paragirl", label: "Paragirl / 大部分女性认同", group: "女性相关认同" },
+    { value: "juxera", label: "Juxera / 接近女性但非完全女性", group: "女性相关认同" },
+    { value: "girlflux", label: "Girlflux / 女性感强度流动", group: "女性相关认同" },
+    // group 3
+    { value: "man", label: "Man / 男性", group: "男性相关认同" },
+    { value: "boy", label: "Boy / 男孩", group: "男性相关认同" },
+    { value: "cisgender_man", label: "Cisgender man / 顺性别男性", group: "男性相关认同" },
+    { value: "cis_man", label: "Cis man / 顺性别男性", group: "男性相关认同" },
+    { value: "transgender_man", label: "Transgender man / 跨性别男性", group: "男性相关认同" },
+    { value: "trans_man", label: "Trans man / 跨性别男性", group: "男性相关认同" },
+    { value: "transmasculine", label: "Transmasculine / 跨男性化", group: "男性相关认同" },
+    { value: "masc", label: "Masc / 男性化认同", group: "男性相关认同" },
+    { value: "demiboy", label: "Demiboy / 半男性", group: "男性相关认同" },
+    { value: "demiman", label: "Demiman / 半男性", group: "男性相关认同" },
+    { value: "libramasculine", label: "Libramasculine / 偏男性的弱性别认同", group: "男性相关认同" },
+    { value: "paraboy", label: "Paraboy / 大部分男性认同", group: "男性相关认同" },
+    { value: "proxvir", label: "Proxvir / 接近男性但非完全男性", group: "男性相关认同" },
+    { value: "boyflux", label: "Boyflux / 男性感强度流动", group: "男性相关认同" },
+    // group 4
+    { value: "nonbinary", label: "Non-binary / 非二元性别", group: "非二元与性别酷儿" },
+    { value: "non_binary", label: "Non binary / 非二元性别", group: "非二元与性别酷儿" },
+    { value: "enby", label: "Enby / 非二元", group: "非二元与性别酷儿" },
+    { value: "genderqueer", label: "Genderqueer / 性别酷儿", group: "非二元与性别酷儿" },
+    { value: "gender_nonconforming", label: "Gender non-conforming / 性别不顺从", group: "非二元与性别酷儿" },
+    { value: "gender_variant", label: "Gender variant / 性别变体", group: "非二元与性别酷儿" },
+    { value: "gender_diverse", label: "Gender diverse / 多元性别", group: "非二元与性别酷儿" },
+    { value: "gender_expansive", label: "Gender expansive / 扩展性别", group: "非二元与性别酷儿" },
+    { value: "gender_creative", label: "Gender creative / 创造性性别表达", group: "非二元与性别酷儿" },
+    { value: "gender_independent", label: "Gender independent / 独立性别认同", group: "非二元与性别酷儿" },
+    { value: "third_gender", label: "Third gender / 第三性别", group: "非二元与性别酷儿" },
+    { value: "other_gender", label: "Other gender / 其他性别", group: "非二元与性别酷儿" },
+    { value: "neither_man_nor_woman", label: "Neither man nor woman / 既非男性也非女性", group: "非二元与性别酷儿" },
+    { value: "both_man_and_woman", label: "Both man and woman / 同时认同男性与女性", group: "非二元与性别酷儿" },
+    { value: "between_man_and_woman", label: "Between man and woman / 介于男性与女性之间", group: "非二元与性别酷儿" },
+    // group 5
+    { value: "agender", label: "Agender / 无性别", group: "无性别、弱性别与中性" },
+    { value: "genderless", label: "Genderless / 无性别", group: "无性别、弱性别与中性" },
+    { value: "genderfree", label: "Genderfree / 不受性别定义", group: "无性别、弱性别与中性" },
+    { value: "gendervoid", label: "Gendervoid / 性别空无", group: "无性别、弱性别与中性" },
+    { value: "voidgender", label: "Voidgender / 空无性别", group: "无性别、弱性别与中性" },
+    { value: "nullgender", label: "Nullgender / 空性别", group: "无性别、弱性别与中性" },
+    { value: "neutrois", label: "Neutrois / 中性性别", group: "无性别、弱性别与中性" },
+    { value: "neutral_gender", label: "Neutral gender / 中性性别", group: "无性别、弱性别与中性" },
+    { value: "androgyne", label: "Androgyne / 雌雄同体式性别认同", group: "无性别、弱性别与中性" },
+    { value: "androgynous", label: "Androgynous / 中性或双性化认同", group: "无性别、弱性别与中性" },
+    { value: "maverique", label: "Maverique / 独立于男女框架的性别", group: "无性别、弱性别与中性" },
+    { value: "aporagender", label: "Aporagender / 非男非女且具有明确性别感", group: "无性别、弱性别与中性" },
+    { value: "aliagender", label: "Aliagender / 另性别", group: "无性别、弱性别与中性" },
+    { value: "epicene", label: "Epicene / 中性", group: "无性别、弱性别与中性" },
+    { value: "cassgender", label: "Cassgender / 性别对自我不重要", group: "无性别、弱性别与中性" },
+    { value: "greygender", label: "Greygender / 弱性别感", group: "无性别、弱性别与中性" },
+    { value: "graygender", label: "Graygender / 弱性别感", group: "无性别、弱性别与中性" },
+    // group 6
+    { value: "genderfluid", label: "Genderfluid / 性别流动", group: "流动性、变化性与多重性别" },
+    { value: "genderflux", label: "Genderflux / 性别强度流动", group: "流动性、变化性与多重性别" },
+    { value: "fluidflux", label: "Fluidflux / 性别类型与强度均流动", group: "流动性、变化性与多重性别" },
+    { value: "bigender", label: "Bigender / 双性别", group: "流动性、变化性与多重性别" },
+    { value: "trigender", label: "Trigender / 三性别", group: "流动性、变化性与多重性别" },
+    { value: "pangender", label: "Pangender / 泛性别", group: "流动性、变化性与多重性别" },
+    { value: "polygender", label: "Polygender / 多性别", group: "流动性、变化性与多重性别" },
+    { value: "multigender", label: "Multigender / 多重性别", group: "流动性、变化性与多重性别" },
+    { value: "omnigender", label: "Omnigender / 全性别", group: "流动性、变化性与多重性别" },
+    { value: "ambigender", label: "Ambigender / 双重或模糊性别", group: "流动性、变化性与多重性别" },
+    { value: "genderfae", label: "Genderfae / 不包含男性的性别流动", group: "流动性、变化性与多重性别" },
+    { value: "genderfaun", label: "Genderfaun / 不包含女性的性别流动", group: "流动性、变化性与多重性别" },
+    { value: "genderflor", label: "Genderflor / 不包含男性或女性的性别流动", group: "流动性、变化性与多重性别" },
+    { value: "genderfruct", label: "Genderfruct / 性别波动", group: "流动性、变化性与多重性别" },
+    { value: "genderfrith", label: "Genderfrith / 以男性与女性之外为主的流动", group: "流动性、变化性与多重性别" },
+    { value: "genderdoe", label: "Genderdoe / 偏女性范围流动", group: "流动性、变化性与多重性别" },
+    { value: "genderbuck", label: "Genderbuck / 偏男性范围流动", group: "流动性、变化性与多重性别" },
+    { value: "demifluid", label: "Demifluid / 部分性别固定、部分流动", group: "流动性、变化性与多重性别" },
+    { value: "demiflux", label: "Demiflux / 部分性别强度流动", group: "流动性、变化性与多重性别" },
+    { value: "genderfluid_nonbinary", label: "Genderfluid non-binary / 非二元性别流动", group: "流动性、变化性与多重性别" },
+    // group 7
+    { value: "demigender", label: "Demigender / 半性别", group: "部分性别与连接性认同" },
+    { value: "deminonbinary", label: "Deminonbinary / 半非二元", group: "部分性别与连接性认同" },
+    { value: "demineutral", label: "Demineutral / 半中性", group: "部分性别与连接性认同" },
+    { value: "demifluid_identity", label: "Demifluid identity / 半流动性别", group: "部分性别与连接性认同" },
+    { value: "demiflux_identity", label: "Demiflux identity / 半强度流动性别", group: "部分性别与连接性认同" },
+    { value: "semigender", label: "Semigender / 部分性别", group: "部分性别与连接性认同" },
+    { value: "hemigender", label: "Hemigender / 半性别", group: "部分性别与连接性认同" },
+    { value: "libragender", label: "Libragender / 弱性别认同", group: "部分性别与连接性认同" },
+    { value: "librafluid", label: "Librafluid / 弱性别流动", group: "部分性别与连接性认同" },
+    { value: "paragender", label: "Paragender / 大部分某性别认同", group: "部分性别与连接性认同" },
+    { value: "perigender", label: "Perigender / 接近某性别认同", group: "部分性别与连接性认同" },
+    { value: "quasigender", label: "Quasigender / 近似性别认同", group: "部分性别与连接性认同" },
+    { value: "offgender", label: "Offgender / 与某性别接近但不完全相同", group: "部分性别与连接性认同" },
+    { value: "gender_near", label: "Gender-near / 接近某性别", group: "部分性别与连接性认同" },
+    // group 8
+    { value: "two_spirit", label: "Two-Spirit / 双灵", group: "文化、社群与历史性别认同" },
+    { value: "hijra", label: "Hijra / 海吉拉", group: "文化、社群与历史性别认同" },
+    { value: "faafafine", label: "Fa'afafine", group: "文化、社群与历史性别认同" },
+    { value: "faafatama", label: "Fa'afatama", group: "文化、社群与历史性别认同" },
+    { value: "muxe", label: "Muxe", group: "文化、社群与历史性别认同" },
+    { value: "travesti", label: "Travesti", group: "文化、社群与历史性别认同" },
+    { value: "bakla", label: "Bakla", group: "文化、社群与历史性别认同" },
+    { value: "kathoey", label: "Kathoey", group: "文化、社群与历史性别认同" },
+    { value: "waria", label: "Waria", group: "文化、社群与历史性别认同" },
+    { value: "mahu", label: "Māhū", group: "文化、社群与历史性别认同" },
+    { value: "fakaleiti", label: "Fakaleiti", group: "文化、社群与历史性别认同" },
+    { value: "akavaine", label: "Akava'ine", group: "文化、社群与历史性别认同" },
+    { value: "bissu", label: "Bissu", group: "文化、社群与历史性别认同" },
+    { value: "calabai", label: "Calabai", group: "文化、社群与历史性别认同" },
+    { value: "calalai", label: "Calalai", group: "文化、社群与历史性别认同" },
+    { value: "x_gender", label: "X-gender", group: "文化、社群与历史性别认同" },
+    { value: "x_jenda", label: "X-jenda", group: "文化、社群与历史性别认同" },
+    { value: "sekhet", label: "Sekhet", group: "文化、社群与历史性别认同" },
+    { value: "sworn_virgin", label: "Sworn virgin", group: "文化、社群与历史性别认同" },
+    { value: "femminiello", label: "Femminiello", group: "文化、社群与历史性别认同" },
+    { value: "guevedoche", label: "Guevedoche", group: "文化、社群与历史性别认同" },
+    // group 9
+    { value: "transgender", label: "Transgender / 跨性别", group: "跨性别、非顺性别与相关伞状认同" },
+    { value: "trans", label: "Trans / 跨性别", group: "跨性别、非顺性别与相关伞状认同" },
+    { value: "trans_star", label: "Trans* / 跨性别伞状认同", group: "跨性别、非顺性别与相关伞状认同" },
+    { value: "non_cisgender", label: "Non-cisgender / 非顺性别", group: "跨性别、非顺性别与相关伞状认同" },
+    { value: "gender_minority", label: "Gender minority / 性别少数", group: "跨性别、非顺性别与相关伞状认同" },
+    { value: "transsexual", label: "Transsexual / 跨性别者", group: "跨性别、非顺性别与相关伞状认同" },
+    { value: "transvestite_identity", label: "Transvestite identity / 易装相关身份认同", group: "跨性别、非顺性别与相关伞状认同" },
+    { value: "crossdresser_identity", label: "Crossdresser identity / 易装相关身份认同", group: "跨性别、非顺性别与相关伞状认同" },
+    { value: "questioning_gender", label: "Questioning gender / 性别认同探索中", group: "跨性别、非顺性别与相关伞状认同" },
+    { value: "gender_questioning", label: "Gender questioning / 性别认同探索中", group: "跨性别、非顺性别与相关伞状认同" },
+    { value: "intergender", label: "Intergender / 间性别", group: "跨性别、非顺性别与相关伞状认同" },
+    { value: "intersex_identity", label: "Intersex identity / 间性相关认同", group: "跨性别、非顺性别与相关伞状认同" },
+    { value: "intersex_nonbinary", label: "Intersex non-binary / 间性非二元认同", group: "跨性别、非顺性别与相关伞状认同" },
+    // group 10
+    { value: "queer", label: "Queer / 酷儿", group: "其他广义或自定义认同" },
+    { value: "queer_gender", label: "Queer gender / 酷儿性别", group: "其他广义或自定义认同" },
+    { value: "pomogender", label: "Pomogender / 后现代性别认同", group: "其他广义或自定义认同" },
+    { value: "novigender", label: "Novigender / 难以归类或描述的性别", group: "其他广义或自定义认同" },
+    { value: "autigender", label: "Autigender / 与自我体验相关的性别认同", group: "其他广义或自定义认同" },
+    { value: "neurogender", label: "Neurogender / 与神经多样性体验相关的性别认同", group: "其他广义或自定义认同" },
+    { value: "xenogender", label: "Xenogender / 非传统语义框架性别", group: "其他广义或自定义认同" },
+    { value: "aesthetigender", label: "Aesthetigender / 与审美体验相关的性别", group: "其他广义或自定义认同" },
+    { value: "kingender", label: "Kingender / 与亲缘或身份体验相关的性别", group: "其他广义或自定义认同" },
+    { value: "personagender", label: "Personagender / 与人格体验相关的性别", group: "其他广义或自定义认同" },
+    { value: "egogender", label: "Egogender / 以自我体验定义的性别", group: "其他广义或自定义认同" },
+    { value: "charagender", label: "Charagender / 与角色体验相关的性别", group: "其他广义或自定义认同" },
+    { value: "mirrorgender", label: "Mirrorgender / 镜像性别", group: "其他广义或自定义认同" },
+    { value: "blurgender", label: "Blurgender / 模糊性别", group: "其他广义或自定义认同" },
+    { value: "chaosgender", label: "Chaosgender / 混沌性别", group: "其他广义或自定义认同" },
+    { value: "cosmicgender", label: "Cosmicgender / 宇宙性别", group: "其他广义或自定义认同" },
+    { value: "stargender", label: "Stargender / 星性别", group: "其他广义或自定义认同" },
+    { value: "solargender", label: "Solargender / 太阳性别", group: "其他广义或自定义认同" },
+    { value: "lunargender", label: "Lunargender / 月亮性别", group: "其他广义或自定义认同" },
+    { value: "cadensgender", label: "Cadensgender / 随音乐或节律变化的性别", group: "其他广义或自定义认同" },
+    { value: "colorgender", label: "Colorgender / 与颜色体验相关的性别", group: "其他广义或自定义认同" },
+    { value: "dreamgender", label: "Dreamgender / 梦境性别", group: "其他广义或自定义认同" },
+    { value: "oneirogender", label: "Oneirogender / 梦境相关性别", group: "其他广义或自定义认同" },
+    { value: "other_not_listed", label: "其他未列出", group: "其他广义或自定义认同" },
+    { value: "prefer_to_self_describe", label: "我希望自己描述", group: "其他广义或自定义认同" }
+  ];
+
+  const SELF_DESCRIBE_VALUES = new Set(["self_describe", "prefer_to_self_describe", "other_not_listed"]);
+
+  // Combobox logic
+  function initCombobox(opts) {
+    const { displayEl, valueEl, labelEl, dropdownEl, searchEl, optionsEl, optionsData, selfDescribeBox, selfDescribeInput } = opts;
+    let open = false;
+    let highlightedIndex = -1;
+    let filtered = [];
+
+    function getOptions() {
+      return I18n.loaded ? (I18n.raw("gender_options") || optionsData) : optionsData;
+    }
+
+    function renderOptions(query) {
+      const q = (query || "").toLowerCase().trim();
+      const translated = getOptions();
+      if (!q) {
+        filtered = [...translated];
+      } else {
+        filtered = translated.filter(o =>
+          o.label.toLowerCase().includes(q) ||
+          o.value.toLowerCase().includes(q) ||
+          o.group.toLowerCase().includes(q)
+        );
+      }
+      optionsEl.innerHTML = "";
+      if (filtered.length === 0) {
+        const empty = document.createElement('div');
+        empty.className = 'combobox-empty';
+        empty.textContent = I18n.t('gender.no_results');
+        optionsEl.appendChild(empty);
+        highlightedIndex = -1;
+        return;
+      }
+      let currentGroup = null;
+      filtered.forEach((opt, idx) => {
+        if (opt.group !== currentGroup) {
+          currentGroup = opt.group;
+          const g = document.createElement("div");
+          g.className = "combobox-group";
+          g.textContent = currentGroup;
+          optionsEl.appendChild(g);
+        }
+        const div = document.createElement("div");
+        div.className = "combobox-option";
+        div.dataset.index = idx;
+        div.textContent = opt.label;
+        div.addEventListener("click", () => selectOption(opt));
+        optionsEl.appendChild(div);
+      });
+      highlightedIndex = 0;
+      updateHighlight();
+    }
+
+    function updateHighlight() {
+      const els = optionsEl.querySelectorAll(".combobox-option");
+      els.forEach((el, i) => {
+        el.classList.toggle("highlighted", i === highlightedIndex);
+      });
+    }
+
+    function selectOption(opt) {
+      valueEl.value = opt.value;
+      labelEl.value = opt.label;
+      displayEl.textContent = opt.label;
+      closeDropdown();
+      if (selfDescribeBox) {
+        selfDescribeBox.style.display = SELF_DESCRIBE_VALUES.has(opt.value) ? "block" : "none";
+        if (!SELF_DESCRIBE_VALUES.has(opt.value)) selfDescribeInput.value = "";
+      }
+    }
+
+    window.addEventListener("i18n:changed", () => {
+      const option = getOptions().find(item => item.value === valueEl.value);
+      if (option) { displayEl.textContent = option.label; labelEl.value = option.label; }
+      renderOptions(searchEl.value);
+    });
+
+    if (I18n.loaded) {
+      const option = getOptions().find(item => item.value === valueEl.value);
+      if (option) { displayEl.textContent = option.label; labelEl.value = option.label; }
+    }
+
+    function openDropdown() {
+      open = true;
+      dropdownEl.classList.add("open");
+      renderOptions(searchEl.value);
+      searchEl.focus();
+    }
+
+    function closeDropdown() {
+      open = false;
+      dropdownEl.classList.remove("open");
+      searchEl.value = "";
+    }
+
+    displayEl.addEventListener("click", (e) => { e.stopPropagation(); open ? closeDropdown() : openDropdown(); });
+    displayEl.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open ? closeDropdown() : openDropdown(); }
+      if (e.key === "ArrowDown") { e.preventDefault(); openDropdown(); }
+    });
+
+    searchEl.addEventListener("input", () => { renderOptions(searchEl.value); });
+    searchEl.addEventListener("keydown", (e) => {
+      const max = optionsEl.querySelectorAll(".combobox-option").length - 1;
+      if (e.key === "ArrowDown") {
+        e.preventDefault();
+        highlightedIndex = Math.min(highlightedIndex + 1, max);
+        updateHighlight();
+      } else if (e.key === "ArrowUp") {
+        e.preventDefault();
+        highlightedIndex = Math.max(highlightedIndex - 1, 0);
+        updateHighlight();
+      } else if (e.key === "Enter") {
+        e.preventDefault();
+        if (highlightedIndex >= 0 && filtered[highlightedIndex]) {
+          selectOption(filtered[highlightedIndex]);
+        }
+      } else if (e.key === "Escape") {
+        closeDropdown();
+        displayEl.focus();
+      }
+    });
+
+    document.addEventListener("click", (e) => {
+      if (!displayEl.contains(e.target) && !dropdownEl.contains(e.target)) closeDropdown();
+    });
+  }
+
+  initCombobox({
+    displayEl: document.getElementById("gender-display"),
+    valueEl: document.getElementById("gender-value"),
+    labelEl: document.getElementById("gender-label"),
+    dropdownEl: document.getElementById("gender-dropdown"),
+    searchEl: document.getElementById("gender-search"),
+    optionsEl: document.getElementById("gender-options"),
+    optionsData: GENDER_OPTIONS,
+    selfDescribeBox: document.getElementById("gender-self-describe-box"),
+    selfDescribeInput: document.getElementById("gender-self-describe")
+  });
+
+  // Sexual orientation self-describe toggle
+  document.getElementById("sexual-orientation-select").addEventListener("change", function() {
+    const box = document.getElementById("so-self-describe-box");
+    box.style.display = this.value === "other" ? "block" : "none";
+    if (this.value !== "other") document.getElementById("so-self-describe").value = "";
+  });
+
+  // Privacy modal logic
+  const modal = document.getElementById("privacy-modal");
+  const consentCheck = document.getElementById("consent-check");
+  const crossBorderConsentCheck = document.getElementById("cross-border-consent-check");
+  const btnAgree = document.getElementById("btn-agree");
+  const btnDecline = document.getElementById("btn-decline");
+  const declinePage = document.getElementById("decline-page");
+  const surveyPage = document.getElementById("survey-page");
+  const underagePage = document.getElementById("underage-page");
+  const successPage = document.getElementById("success-page");
+  const adultFields = document.getElementById("adult-fields");
+
+  function updateAgreeButton() {
+    btnAgree.disabled = !(consentCheck.checked && crossBorderConsentCheck.checked);
+  }
+  consentCheck.addEventListener("change", updateAgreeButton);
+  crossBorderConsentCheck.addEventListener("change", updateAgreeButton);
+
+  document.getElementById("btn-start").addEventListener("click", () => {
+    const intro = document.getElementById("intro-page");
+    if (intro.classList.contains("is-leaving")) return;
+    intro.classList.add("is-leaving");
+    document.getElementById("btn-start").disabled = true;
+    setTimeout(() => {
+      intro.style.display = "none";
+      modal.style.display = "flex";
+    }, 460);
+  });
+
+  btnAgree.addEventListener("click", () => {
+    modal.style.display = "none";
+    surveyPage.classList.add("active");
+    window.scrollTo({ top: 0, behavior: "instant" });
+    void surveyPage.offsetHeight;
+    updateProgress();
+    requestAnimationFrame(() => requestAnimationFrame(() => updateProgress()));
+  });
+
+  btnDecline.addEventListener("click", () => {
+    modal.style.display = "none";
+    declinePage.classList.add("active");
+  });
+
+  // Progress bar
+  const sections = [
+    document.getElementById("section-background"),
+    document.getElementById("section-gender"),
+    document.getElementById("section-relationship"),
+    document.getElementById("section-views"),
+    document.getElementById("section-open"),
+    document.getElementById("section-submit")
+  ].filter(Boolean);
+  const progressSection = document.getElementById("progress-section");
+  const progressPercent = document.getElementById("progress-percent");
+  const progressFill = document.getElementById("progress-fill");
+
+  function updateProgress() {
+    let activeIdx = 0;
+    const scrollMid = window.scrollY + window.innerHeight / 2;
+    for (let i = 0; i < sections.length; i++) {
+      const rect = sections[i].getBoundingClientRect();
+      const top = rect.top + window.scrollY;
+      if (scrollMid >= top) activeIdx = i;
+    }
+    const pct = Math.round(((activeIdx + 1) / sections.length) * 100);
+    const name = sections[activeIdx]?.dataset.sectionName || "";
+    progressSection.textContent = `第 ${activeIdx + 1} / ${sections.length} 部分：${name}`;
+    progressPercent.textContent = `已完成 ${pct}%`;
+    progressFill.style.width = pct + "%";
+  }
+  window.addEventListener("scroll", updateProgress, { passive: true });
+  window.addEventListener("resize", updateProgress);
+  updateProgress();
+
+  // Age screening
+  const isAdultRadios = document.querySelectorAll('input[name="is_adult"]');
+  isAdultRadios.forEach(r => {
+    r.addEventListener("change", () => {
+      const isAdult = form.querySelector('input[name="is_adult"]:checked')?.value === "yes_18_or_above";
+      adultFields.style.display = isAdult ? "block" : "none";
+      adultFields.querySelectorAll('[required]').forEach(field => { field.disabled = !isAdult; });
+    });
+  });
+
+  // Form submission
+  const form = document.getElementById("survey-form");
+  const statusBox = document.getElementById("status");
+  const submitBtn = document.getElementById("submit-btn");
+
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    statusBox.className = "";
+    statusBox.textContent = "正在提交...";
+    submitBtn.disabled = true;
+
+    const formData = new FormData(form);
+    const payload = Object.fromEntries(formData.entries());
+    payload.interface_language = I18n.lang;
+
+    // Collect checkboxes as arrays
+    const multiFields = ["influence_factors", "partner_factors"];
+    multiFields.forEach(key => {
+      const values = formData.getAll(key);
+      if (values.length > 0) payload[key] = JSON.stringify(values);
+    });
+
+    // Consent
+    payload.consent = true;
+    payload.cross_border_consent = crossBorderConsentCheck.checked;
+
+    // Device info
+    payload.duration_seconds = Math.round((Date.now() - loadTime) / 1000);
+    const ua = navigator.userAgent || "";
+    payload.device_type = /iPad/i.test(ua) ? "tablet" : (/Mobi|Android|iPhone/i.test(ua) ? "mobile" : "desktop");
+    payload.screen_width = screen.width || 0;
+    payload.screen_height = screen.height || 0;
+    payload.device_pixel_ratio = window.devicePixelRatio || 1;
+    payload.color_depth = screen.colorDepth || 24;
+    payload.timezone = Intl.DateTimeFormat ? (Intl.DateTimeFormat().resolvedOptions().timeZone || "") : "";
+    payload.languages = navigator.languages ? navigator.languages.join(",") : (navigator.language || "");
+    payload.platform = navigator.platform || "";
+    payload.network_type = (navigator.connection && navigator.connection.effectiveType) ? navigator.connection.effectiveType : "unknown";
+
+    // Age screening: if not adult, block
+    if (payload.is_adult !== "yes_18_or_above") {
+      surveyPage.classList.remove("active");
+      underagePage.classList.add("active");
+      submitBtn.disabled = false;
+      return;
+    }
+
+    try {
+      const res = await fetch(`${window.SURVEY_API_BASE || ""}/api/submit`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      });
+
+      const result = await res.json();
+
+      if (!res.ok) {
+        throw new Error(result.error || "提交失败");
+      }
+
+      surveyPage.classList.remove("active");
+      successPage.classList.add("active");
+    } catch (err) {
+      statusBox.className = "err";
+      statusBox.textContent = "提交失败：" + err.message;
+      submitBtn.disabled = false;
+    }
+  });
+</script>
+<script>
+  (async function() {
+    const detected = I18n.detect();
+    await I18n.load(detected);
+    I18n.applyDOM();
+    I18n.renderAllDynamic();
+
+    I18n.bindLanguageSelector(document.getElementById("lang-select"));
+
+    function syncPaperLinks() {
+      const lang = I18n.lang;
+      document.getElementById('paper-link')?.setAttribute('href', `/paper.html?lang=${encodeURIComponent(lang)}`);
+      document.getElementById('paper-encrypt-link')?.setAttribute('href', `/paper-encrypt.html?lang=${encodeURIComponent(lang)}`);
+    }
+    syncPaperLinks();
+    window.addEventListener('i18n:changed', syncPaperLinks);
+
+    // Country selector logic
+    const nationalitySelect = document.querySelector('select[name="nationality_background"]');
+    const countryModal = document.getElementById("country-modal");
+    const countrySearch = document.getElementById("country-search");
+    const countryList = document.getElementById("country-list");
+    const countryCodeInput = document.getElementById("nationality-country-code");
+    let allCountries = [];
+
+    function openCountryModal() {
+      countryModal.style.display = "flex";
+      const raw = I18n.raw("countries") || {};
+      allCountries = Object.entries(raw).map(([code, name]) => ({ code, name }));
+      renderCountryList("");
+      if (countrySearch) countrySearch.focus();
+    }
+    window.closeCountryModal = function() {
+      countryModal.style.display = "none";
+      if (countrySearch) countrySearch.value = "";
+    };
+    window.selectCountry = function(code, name) {
+      countryCodeInput.value = code;
+      closeCountryModal();
+    };
+    function renderCountryList(query) {
+      const q = (query || "").toLowerCase().trim();
+      let filtered = allCountries;
+      if (q) {
+        filtered = allCountries.filter(c => c.name.toLowerCase().includes(q) || c.code.toLowerCase().includes(q));
+      }
+      let html = "";
+      if (filtered.length === 0) {
+        html = '<div style="padding:16px; text-align:center; color:#888;">' + I18n.t("ui.country.no_result") + '</div>';
+      } else {
+        filtered.forEach(c => {
+          html += `<div class="country-option" data-code="${c.code}" onclick="selectCountry('${c.code}', '${c.name.replace(/'/g, "\\'")}')">${c.name}<span class="country-code">${c.code}</span></div>`;
+        });
+      }
+      countryList.innerHTML = html;
+    }
+
+    if (nationalitySelect) {
+      nationalitySelect.addEventListener("change", function() {
+        if (this.value !== "china_mainland" && this.value !== "" && this.value !== "prefer_not_to_say") {
+          openCountryModal();
+        } else {
+          countryCodeInput.value = "";
+        }
+      });
+    }
+    if (countrySearch) {
+      countrySearch.addEventListener("input", function() { renderCountryList(this.value); });
+      countrySearch.addEventListener("keydown", function(e) { if (e.key === "Escape") closeCountryModal(); });
+    }
+    countryModal.addEventListener("click", function(e) { if (e.target === countryModal) closeCountryModal(); });
+  })();
+</script>
+
+<!-- Country Selector Modal -->
+<div id="country-modal" class="modal-overlay" style="display:none;">
+  <div class="modal-box" style="max-width:480px;">
+    <h2 data-i18n="ui.country.title">选择国家 / 地区</h2>
+    <div class="modal-body">
+      <input type="text" id="country-search" class="combobox-search-input" placeholder="搜索国家或地区..." data-i18n-placeholder="ui.country.search_placeholder" autocomplete="off" style="width:100%; padding:10px; border:1px solid #d1d5db; border-radius:8px; margin-bottom:12px;" />
+      <div id="country-list" style="max-height:320px; overflow-y:auto; border:1px solid #e5e7eb; border-radius:8px;">
+        <!-- JS will populate -->
+      </div>
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-secondary" onclick="closeCountryModal()" data-i18n="ui.country.close">关闭</button>
+    </div>
+  </div>
+</div>
+<script src="./immersive.js"></script>
+</body>
+</html>

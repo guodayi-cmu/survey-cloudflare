@@ -1,0 +1,9 @@
+name = "survey-cloudflare"
+compatibility_date = "2026-05-31"
+pages_build_output_dir = "public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "survey-db"  # Change if you use another database name
+# TODO: 把下面这行替换成你执行 `npx wrangler d1 create survey-db` 后拿到的 database_id
+database_id = "YOUR_D1_DATABASE_ID"

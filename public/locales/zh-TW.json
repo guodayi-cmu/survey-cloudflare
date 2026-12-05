@@ -1,0 +1,1667 @@
+{
+  "_meta": {
+    "name": "簡體中文",
+    "name_local": "繁體中文（台灣）",
+    "dir": "ltr",
+    "font": "system-ui, -apple-system, 'Segoe UI', sans-serif"
+  },
+  "defaults": {
+    "region": "north_china",
+    "nationality_background": "china_mainland"
+  },
+  "available_options": {
+    "is_adult": [
+      "yes_18_or_above",
+      "no_under_18"
+    ],
+    "age_group": [
+      "18_20",
+      "21_23",
+      "24_26",
+      "27_or_above",
+      "prefer_not_to_say"
+    ],
+    "education_stage": [
+      "senior_high_grade_3",
+      "equivalent_to_senior_high_grade_3",
+      "gap_year_or_not_currently_enrolled",
+      "college_preparatory_or_foundation",
+      "undergraduate_year_1",
+      "undergraduate_year_2",
+      "undergraduate_year_3",
+      "undergraduate_year_4",
+      "undergraduate_year_5_or_above",
+      "junior_college",
+      "postgraduate_master",
+      "postgraduate_doctoral",
+      "prefer_not_to_say"
+    ],
+    "major_category": [
+      "humanities",
+      "social_science",
+      "natural_science",
+      "engineering",
+      "medicine",
+      "arts",
+      "business",
+      "law",
+      "education",
+      "agriculture",
+      "prefer_not_to_say"
+    ],
+    "nationality_background": [
+      "china_mainland",
+      "hong_kong_macau_taiwan",
+      "overseas_chinese",
+      "other_country",
+      "prefer_not_to_say"
+    ],
+    "region": [
+      "north_china",
+      "northeast_china",
+      "east_china",
+      "central_china",
+      "south_china",
+      "southwest_china",
+      "northwest_china",
+      "overseas",
+      "prefer_not_to_say"
+    ],
+    "sexual_orientation": [
+      "heterosexual",
+      "homosexual",
+      "gay",
+      "lesbian",
+      "bisexual",
+      "pansexual",
+      "asexual",
+      "demisexual",
+      "queer",
+      "questioning",
+      "prefer_not_to_say",
+      "other"
+    ],
+    "relationship_status": [
+      "never_dated",
+      "dated_before_currently_single",
+      "currently_in_relationship",
+      "ambiguous_or_unofficial_relationship",
+      "not_sure_how_to_define",
+      "prefer_not_to_say"
+    ],
+    "relationship_willingness": [
+      "strongly_want",
+      "somewhat_want",
+      "let_it_be",
+      "not_now",
+      "clearly_not_want",
+      "prefer_not_to_say"
+    ],
+    "love_importance": [
+      "very_important",
+      "somewhat_important",
+      "neutral",
+      "not_very_important",
+      "not_important_at_all",
+      "prefer_not_to_say"
+    ],
+    "love_view": [
+      "serious_commitment",
+      "casual_dating",
+      "let_nature_take_course",
+      "marriage_oriented",
+      "experience_oriented",
+      "independent_love",
+      "prefer_not_to_say"
+    ],
+    "long_distance_acceptance": [
+      "fully_accept",
+      "somewhat_accept",
+      "depends",
+      "somewhat_reject",
+      "fully_reject",
+      "prefer_not_to_say"
+    ],
+    "study_impact": [
+      "very_positive",
+      "somewhat_positive",
+      "no_impact",
+      "somewhat_negative",
+      "very_negative",
+      "prefer_not_to_say"
+    ],
+    "relationship_core_values": [
+      "mutual_trust",
+      "communication",
+      "respect",
+      "shared_goals",
+      "emotional_support",
+      "personal_space",
+      "honesty",
+      "loyalty",
+      "growth_together",
+      "passion",
+      "prefer_not_to_say"
+    ],
+    "conflict_handling": [
+      "communicate_openly",
+      "cool_down_first",
+      "seek_compromise",
+      "avoid_conflict",
+      "ask_friends",
+      "seek_professional_help",
+      "prefer_not_to_say"
+    ],
+    "relationship_pressure": [
+      "strong_pressure",
+      "some_pressure",
+      "no_pressure",
+      "prefer_not_to_say"
+    ],
+    "boundary_awareness": [
+      "very_important",
+      "somewhat_important",
+      "not_very_important",
+      "prefer_not_to_say"
+    ],
+    "help_seeking": [
+      "always",
+      "sometimes",
+      "rarely",
+      "never",
+      "prefer_not_to_say"
+    ],
+    "school_education_need": [
+      "very_needed",
+      "somewhat_needed",
+      "neutral",
+      "not_very_needed",
+      "not_needed_at_all",
+      "prefer_not_to_say"
+    ],
+    "school_support": [
+      "very_sufficient",
+      "somewhat_sufficient",
+      "somewhat_insufficient",
+      "very_insufficient",
+      "prefer_not_to_say"
+    ]
+  },
+  "ui": {
+    "survey": {
+      "title": "高校大學生戀愛現狀調研",
+      "subtitle": "課程作業 · 匿名問卷 · 僅用於統計分析",
+      "title_line1": "高校大學生",
+      "title_line2": "戀愛現狀調研",
+      "short_title": "戀愛現狀調研"
+    },
+    "intro": {
+      "desc": "這是一份用於課程作業的匿名問卷，旨在瞭解高校學生在戀愛狀態、親密關係觀念、情感壓力與校園支持需求方面的整體情況。",
+      "time": "預計填寫時間：5–8 分鐘",
+      "method": "填寫方式：匿名、自願、可跳過敏感題",
+      "purpose": "資料用途：僅用於課程作業統計分析",
+      "eyebrow": "課程作業 · 匿名問卷",
+      "nav_about": "關於調研",
+      "nav_privacy": "隱私承諾",
+      "time_label": "所需時間",
+      "time_value": "5–8 分鐘，按自己的節奏填寫",
+      "method_label": "填寫方式",
+      "method_value": "匿名、自願，敏感題目可跳過",
+      "purpose_label": "資料用途",
+      "purpose_value": "僅用於課程作業的群體統計分析",
+      "footer_note": "不收集可直接辨識身分的資料",
+      "english_title": "College Student Relationship Survey",
+      "footer_project": "高校大學生戀愛現狀調研 · 課程作業"
+    },
+    "button": {
+      "start": "查看隱私說明並開始填寫",
+      "agree": "我已閱讀並同意，開始填寫",
+      "decline": "不同意，離開問卷",
+      "submit": "提交問卷",
+      "print": "列印此頁",
+      "copy": "複製密文",
+      "next_survey": "填寫下一份",
+      "paper_submit": "📄 不方便線上填寫？使用紙質郵寄提交",
+      "download_paper": "下載紙質版問卷",
+      "go_encrypt": "前往加密填寫端"
+    },
+    "common": {
+      "select_placeholder": "請選擇",
+      "optional": "（選填）",
+      "multiple": "（可多選）",
+      "required": "（必填）"
+    },
+    "progress": {
+      "section": "第 {current} / {total} 部分：{name}",
+      "percent": "已完成 {pct}%"
+    },
+    "status": {
+      "submitting": "正在提交...",
+      "submit_failed": "提交失敗：{msg}"
+    },
+    "success": {
+      "title": "提交成功",
+      "message": "感謝你的填寫，你的匿名答卷將僅用於課程作業的統計分析。",
+      "again": "再填一份"
+    },
+    "decline": {
+      "title": "你已選擇不參與本次問卷",
+      "message": "感謝你的閱讀。"
+    },
+    "underage": {
+      "title": "感謝你的關注",
+      "message": "由於本問卷涉及較為私密的個人問題，為保護未成年受訪者隱私，本問卷僅面向已年滿 18 週歲的受訪者開放。"
+    },
+    "privacy": {
+      "title": "研究物件告知與隱私說明",
+      "welcome": "歡迎參加《高校大學生戀愛現狀調研》。本問卷僅用於課程作業中的統計分析與學習研究，不用於商業用途、個體評價或身分辨識。",
+      "read_first": "在開始填寫前，請你仔細閱讀以下說明：",
+      "data_security": {
+        "title": "關於資料託管與安全",
+        "body": "本問卷使用雲端防護服務商提供的網站託管服務，並採取存取保護、防濫用驗證等安全措施。答卷僅用於本課程作業的群體彙總統計、圖表分析和結果討論。分析結果不會列出個人答案，也不會將單份答卷與具體個人對應。"
+      },
+      "cross_border": {
+        "title": "關於資料跨境儲存與傳輸",
+        "body": "本問卷的資料託管與處理伺服器位於歐盟境內，由雲端防護服務商在歐盟營運。你提交的匿名答卷和少量網路元資料會從中國大陸傳輸至歐盟伺服器，並在歐盟儲存和處理；現有安排不會將這些資料轉移至其他地區。跨境傳輸僅用於完成本課程作業的群體統計分析，不涉及商業用途。資料處理依照歐盟《通用資料保護規則》（GDPR）進行。"
+      },
+      "controller": {
+        "title": "關於個人資料處理者與聯絡方式",
+        "body": "如對資料處理有疑問，或希望行使查詢、更正、刪除、撤回同意等權利，請聯絡部署時設定的調查團隊信箱 {CONTACT_EMAIL}。"
+      },
+      "retention": {
+        "title": "關於儲存期限",
+        "body": "本問卷資料僅用於本課程作業的統計分析，課程作業完成並提交報告後即刪除原始資料。"
+      },
+      "jurisdiction": {
+        "title": "關於適用法律與爭議解決",
+        "body": "本問卷及本隱私說明的訂立、效力、解釋、履行和爭議解決，均適用中華人民共和國法律。你因使用本問卷或處理答卷與我們產生任何爭議，可先透過本說明所載聯絡方式協商解決；協商不成的，任何一方均可提交有管轄權的法院處理。繼續填寫問卷，即表示你已閱讀並同意上述法律適用和爭議解決方式。本隱私說明任何條款被有權機關認定無效或不可執行的，不影響其他條款的效力；對受影響條款，應按原目的作最接近的有效解釋。"
+      },
+      "anonymity": {
+        "title": "關於匿名性",
+        "body": "本問卷不會要求你提供姓名、學號、手機號碼、身分證字號、詳細住址或宿舍房號，也不會要求你提供 LINE、Instagram、Facebook 等社群媒體或通訊軟體的使用者名稱、帳號、QR 碼或聯絡資料。請不要在開放題中填寫任何足以辨識你本人或他人身分的內容。"
+      },
+      "abuse": {
+        "title": "關於防濫用資料",
+        "body": "為防止重複提交、惡意刷票和機器人提交，系統可能會記錄必要的安全超文字傳輸協定請求元資料，例如提交時間、瀏覽器辨識資料、雲端防護服務商提供的請求安全資料，以及經雜湊處理的網路請求辨識碼。"
+      },
+      "sensitive": {
+        "title": "關於敏感問題",
+        "body": "本問卷可能涉及國籍與居住地區、自我性別認同、性取向、戀愛狀態、戀愛觀念等較為私密的問題。相關題目僅用於群體統計分析。對於你不願回答的問題，可以選擇「不願透露」或跳過。"
+      },
+      "voluntary": {
+        "title": "關於自願參與",
+        "body": "你可以自願決定是否填寫本問卷，提交前也可以隨時離開。提交問卷即表示你已閱讀並理解以上說明，並同意將你的匿名答卷用於本課程作業的資料分析。"
+      },
+      "age": {
+        "title": "關於年齡限制",
+        "body": "如你未滿 18 週歲，建議不要繼續填寫涉及性別認同、性取向、戀愛經歷等私密內容的問題。系統會根據年齡與教育階段選擇，決定是否繼續進入正式問卷。"
+      },
+      "consent_check": "我確認已閱讀以上說明，並自願參加本問卷調查。",
+      "cross_border_consent": "我已知悉並單獨同意，我的匿名答卷資料跨境傳輸至歐盟境內儲存與處理。",
+      "paper_option": "如果你不方便線上填寫，也可以選擇",
+      "paper_link": "📄 紙質郵寄提交",
+      "ai": {
+        "title": "關於 AI 資料處理",
+        "body": "答卷和分析結果不會交由 AI 處理。"
+      },
+      "disclaimer": {
+        "title": "關於問卷性質與責任邊界",
+        "body": "本問卷僅用於課程作業中的學習研究與群體統計分析，不提供醫療、心理、法律或其他專業建議，也不構成任何專業服務關係。請在理解問卷性質的前提下自願參與。我們會依照本說明處理答卷，但任何網路儲存或傳輸都無法保證絕對安全；對因不可抗力、基礎設施故障或我們無法合理控制的第三方服務中斷造成的影響，在法律允許範圍內不承擔責任。上述約定不排除因故意、重大過失或適用法律規定的義務所產生的責任。"
+      }
+    },
+    "paper": {
+      "title": "高校大學生戀愛現狀調研 · 紙質版",
+      "subtitle": "紙質填寫版 · 課程作業 · 匿名問卷",
+      "id_label": "你的問卷編號：",
+      "copy_id": "複製編號",
+      "id_note": "請將此編號抄寫在紙質問卷頂部和信封上，以便我們核對。此編號與您的答卷一一對應。",
+      "notice_title": "填寫說明：",
+      "notice_anonymity": "本問卷採用匿名方式，僅用於課程作業中的統計分析。請勿填寫姓名、學號、手機號碼、身分證字號、詳細住址或宿舍房號，亦請勿提供 LINE、Instagram、Facebook 等社群媒體或通訊軟體的使用者名稱、帳號、QR 碼或聯絡資料。",
+      "submit_title": "📄 紙質問卷提交方式",
+      "submit_desc": "請將填寫完成的問卷裝入信封，透過以下任一方式郵寄：",
+      "ems": "中華郵政（限時掛號／EMS）",
+      "registered": "中華郵政掛號",
+      "upu": "中華郵政國際郵件",
+      "dhl": "DHL",
+      "address_title": "收件地址",
+      "address_line1": "{MAILING_ADDRESS}",
+      "address_line2": "{ORGANIZATION}",
+      "address_zip": "郵遞區號：{MAILING_POSTCODE}",
+      "footer_note": "紙質問卷將透過專用程式解密解析，配套唯一編號可回溯對應答案。所有資料僅用於課程作業統計分析。",
+      "copied": "編號已複製：",
+      "desc": "如果你不方便線上填寫，可以選擇以下任意一種紙質方式提交答卷。所有紙質結果與線上結果採用相同的資料結構，可統一匯出分析。",
+      "method1": {
+        "title": "方式一：傳統紙質版",
+        "step1": "下載列印空白問卷",
+        "step2": "手寫填寫所有題目",
+        "step3": "將問卷裝入信封郵寄"
+      },
+      "method2": {
+        "title": "方式二：端到端加密紙質版",
+        "step1": "線上填寫問卷",
+        "step2": "瀏覽器本機 AES-256-GCM 加密",
+        "step3": "列印加密密文後郵寄"
+      },
+      "address": {
+        "title": "📮 收件地址",
+        "line1": "{MAILING_ADDRESS} {ORGANIZATION}",
+        "line2": "郵遞區號：{MAILING_POSTCODE}",
+        "note": "支援：中華郵政（限時掛號／EMS）、中華郵政掛號、中華郵政國際郵件、DHL"
+      },
+      "close": "關閉",
+      "editor": {
+        "title": "紙質問卷填寫台",
+        "subtitle": "線上選填，列印成簡潔的黑白表格",
+        "progress": "填寫進度",
+        "answered": "已回答 {done} / 25 題",
+        "autosave": "已儲存在本機",
+        "not_saved": "瀏覽器無法儲存",
+        "clear": "清空全部答案",
+        "clear_confirm": "確定清空本頁所有答案嗎？此操作無法復原。",
+        "print_button": "列印黑白問卷",
+        "print_desc": "列印會保留已填答案和補充手寫行，不顯示網頁導覽、顏色和操作按鈕。",
+        "instructions": "使用方法",
+        "step1": "點選答案，或輸入自己的內容。",
+        "step2": "填寫進度自動儲存在本機瀏覽器。",
+        "step3": "列印後可用筆補充或修改。",
+        "handwriting": "保留手寫空間",
+        "handwriting_desc": "列印表格中，每道題都留有空白書寫行；已選答案也可以手寫修改。",
+        "private_title": "私隱僅留在本機",
+        "private_desc": "內容不會上傳伺服器；清除瀏覽器資料會同時刪除草稿。",
+        "notice2": "請在對應選項前的方框內打勾；「其他」可作簡短補充。",
+        "notice3": "開放題請在橫線上書寫，內容不超過 200 字。",
+        "notice4": "如不方便回答某題，可跳過或選擇「不願透露」。",
+        "notice5": "填寫完成後，請將本頁裝入信封，按下方地址郵寄。",
+        "equiv": "同等教育階段畢業年級（中職/技校/職高/國際高中、A-Level/IB/AP 等）",
+        "gap": "高中畢業後暫未入學 / 間隔年",
+        "unsure": "尚不確定",
+        "no_need": "無所謂",
+        "open_problem_hint": "可在這裡輸入，或留空後填寫在列印表格的橫線上。",
+        "open_suggestion_hint": "可在這裡輸入，或留空後填寫在列印表格的橫線上。",
+        "gender_hint": "可輸入關鍵詞搜尋，或選擇下方「其他 / 自我描述」。",
+        "other_gender": "其他 / 自我描述",
+        "other": "其他",
+        "print_note": "本問卷匿名填寫，請勿新增姓名、聯絡資料或其他可辨識個人身分的資料。",
+        "draft_note": "紙質問卷 · 不進行線上提交"
+      }
+    },
+    "lang": {
+      "switch": "🌐 語言",
+      "auto": "自動辨識",
+      "zh-CN": "簡體中文",
+      "zh-TW": "繁體中文（台灣）",
+      "zh-HK": "繁體中文（香港）",
+      "en": "English",
+      "ja": "日本語",
+      "ko": "한국어"
+    },
+    "gender": {
+      "search_placeholder": "搜索...",
+      "display_placeholder": "請選擇或搜索你的自我性別認同",
+      "empty_result": "未找到匹配項，你可以選擇「其他 / 自我描述」。",
+      "self_describe_hint": "你可以用自己的語言描述。請勿填寫姓名、學號、聯絡資料等足以辨識你本人或他人身分的資料。"
+    },
+    "sections": {
+      "gender_hint": "以下題目較為私密，僅用於群體層面的統計分析。你可以選擇「不願透露」或跳過。"
+    },
+    "encrypt": {
+      "title": "端到端加密紙質問卷 | E2E Encrypted Paper Survey",
+      "header": "🔒 端到端加密紙質問卷",
+      "subtitle": "資料在您的瀏覽器中完成加密，伺服器永遠無法讀取原始內容",
+      "step1": "線上填寫問卷",
+      "step2": "本地加密",
+      "step3": "列印密文",
+      "step4": "郵寄紙質密文",
+      "key_label": "🔐 加密方式說明",
+      "key_warning": "請務必把編號寫在紙上，與密文一起郵寄。若編號丟失，工作人員將無法解密。",
+      "success": "✅ 加密完成",
+      "result_desc": "您的答卷已透過 進階加密標準演算法在本地瀏覽器中完成加密。下方是加密後的密文，請列印此頁並郵寄。",
+      "print_title": "📄 加密紙質問卷 · 郵寄聯",
+      "paper_id_label": "問卷編號：",
+      "algorithm_label": "加密演算法：",
+      "time_label": "生成時間：",
+      "key_label_print": "解密密鑰（即問卷編號）：",
+      "address_label": "郵寄地址：{MAILING_ADDRESS} {ORGANIZATION}（郵遞區號：{MAILING_POSTCODE}）",
+      "submit_btn": "🔐 生成加密答卷並列印",
+      "print_btn": "🖨️ 列印此頁",
+      "copy_btn": "📋 複製密文",
+      "next_btn": "🔄 填寫下一份",
+      "to_decode": "→ 前往解密演示端",
+      "to_online": "返回線上問卷",
+      "copy_alert": "密文已複製到剪貼簿",
+      "error_prefix": "加密失敗：",
+      "encrypting": "正在加密..."
+    },
+    "decode": {
+      "title": "紙質問卷解密演示 | Paper Survey Decryption Demo",
+      "header": "🔓 紙質問卷解密演示端",
+      "subtitle": "輸入加密密文與密鑰，在本地瀏覽器中完成解密",
+      "step1_title": "Step 1: 輸入密文",
+      "cipher_label": "加密密文（從紙質問卷上抄寫或掃描）",
+      "cipher_placeholder": "貼上加密密文... 格式: ivBase64:cipherBase64",
+      "cipher_hint": "密文僅包含隨機字符，不包含任何可辨識的個人資料。",
+      "step2_title": "Step 2: 輸入解密密鑰",
+      "key_label": "解密密鑰",
+      "key_hint": "此密鑰與加密端使用的密鑰相同。密鑰不會上傳到伺服器。",
+      "decrypt_btn": "🔓 執行解密",
+      "result_title": "✅ 解密結果",
+      "export_btn": "📥 導出逗號分隔值檔案",
+      "reset_btn": "🔄 解密下一份",
+      "to_encrypt": "← 前往加密填寫端",
+      "to_online": "返回線上問卷",
+      "overlay_title": "🔐 正在使用 進階加密標準專用演算法解密..."
+    },
+    "country": {
+      "title": "選擇國家 / 地區",
+      "search_placeholder": "搜索國家或地區...",
+      "close": "關閉",
+      "no_result": "未找到匹配的國家或地區"
+    }
+  },
+  "sections": {
+    "background": "篩查與基本背景",
+    "gender": "性別認同與性取向",
+    "relationship": "戀愛現狀",
+    "views": "戀愛觀念與影響因素",
+    "open": "開放題",
+    "submit": "驗證與提交"
+  },
+  "questions": {
+    "adult-fields": {
+      "label": "你是否已年滿 18 週歲？"
+    },
+    "age_group": {
+      "label": "你的年齡段是？"
+    },
+    "education_stage": {
+      "label": "你目前所處的教育階段是？",
+      "hint": "如果你的教育路徑不是普通高中或普通本科，請選擇最接近你當前學習階段的選項。"
+    },
+    "major_category": {
+      "label": "你的專業所屬大類是？"
+    },
+    "nationality_background": {
+      "label": "你的國籍/戶籍背景是？"
+    },
+    "region": {
+      "label": "你目前主要居住/學習的地區是？"
+    },
+    "gender-combobox": {
+      "label": "你的自我性別認同是？（選填，可搜索）"
+    },
+    "sexual-orientation-select": {
+      "label": "你的性取向更接近以下哪一項？"
+    },
+    "relationship_status": {
+      "label": "你目前的戀愛狀態是？"
+    },
+    "relationship_willingness": {
+      "label": "你對戀愛的意願更接近？"
+    },
+    "love_importance": {
+      "label": "你認為戀愛在大學生活中重要嗎？"
+    },
+    "love_view": {
+      "label": "你的戀愛觀更接近以下哪種？"
+    },
+    "long_distance_acceptance": {
+      "label": "你能接受異地戀嗎？"
+    },
+    "study_impact": {
+      "label": "你認為戀愛對學業有什麼影響？"
+    },
+    "relationship_core_values": {
+      "label": "你認為戀愛關係中最重要的是什麼？"
+    },
+    "conflict_handling": {
+      "label": "戀愛中發生衝突時你傾向於？"
+    },
+    "relationship_pressure": {
+      "label": "你是否感受到來自外界或自身的戀愛壓力？"
+    },
+    "boundary_awareness": {
+      "label": "你對戀愛中個人邊界感的看法？"
+    },
+    "help_seeking": {
+      "label": "遇到情感問題時你會尋求幫助嗎？"
+    },
+    "school_education_need": {
+      "label": "你認為學校是否需要開展戀愛/情感教育？"
+    },
+    "school_support": {
+      "label": "你認為學校目前提供的情感支持是否足夠？"
+    },
+    "open_problem": {
+      "label": "目前你在戀愛方面最大的困擾或挑戰是什麼？",
+      "placeholder": "可在此輸入..."
+    },
+    "open_suggestion": {
+      "label": "你對高校戀愛教育或情感支持有什麼建議？",
+      "placeholder": "可在此輸入..."
+    },
+    "is_adult": {
+      "label": "你是否已年滿 18 週歲？"
+    },
+    "gender_identity": {
+      "label": "你的自我性別認同是？",
+      "hint": "你可以在搜索框中輸入關鍵詞查找，也可以直接瀏覽列表。"
+    },
+    "gender_identity_self_describe": {
+      "label": "你可以用自己的語言描述。請勿填寫姓名、學號、聯絡資料等足以辨識你本人或他人身分的資料。",
+      "placeholder": "最多 80 字"
+    },
+    "sexual_orientation_self_describe": {
+      "label": "你可以用自己的語言描述。請勿填寫姓名、學號、聯絡資料等足以辨識你本人或他人身分的資料。",
+      "placeholder": "最多 80 字"
+    },
+    "influence_factors": {
+      "label": "哪些因素影響你目前的戀愛狀態？"
+    },
+    "partner_factors": {
+      "label": "擇偶時你最看重什麼？"
+    },
+    "sexual_orientation": {
+      "label": "你的性取向更接近以下哪一項？"
+    }
+  },
+  "options": {
+    "18_20": "18–20 歲",
+    "21_23": "21–23 歲",
+    "24_26": "24–26 歲",
+    "27_or_above": "27 歲及以上",
+    "prefer_not_to_say": "不願透露",
+    "senior_high_grade_3": "普通高中高三",
+    "equivalent_to_senior_high_grade_3": "同等教育階段的畢業年級（中職三年級、技校三年級、職高三年級、國際高中 12 年級、A-Level / IB / AP 等）",
+    "gap_year_or_not_currently_enrolled": "高中畢業後暫未入學 / 間隔年 / 當前未在校",
+    "college_preparatory_or_foundation": "大學預科 / Foundation / 橋樑課程",
+    "undergraduate_year_1": "本科一年級 / 大一",
+    "undergraduate_year_2": "本科二年級 / 大二",
+    "undergraduate_year_3": "本科三年級 / 大三",
+    "undergraduate_year_4": "本科四年級 / 大四",
+    "undergraduate_year_5_or_above": "五年制或更高年級本科",
+    "junior_college": "專科 / 高職",
+    "postgraduate_master": "碩士研究生",
+    "postgraduate_doctoral": "博士研究生",
+    "other": "其他 / 自我描述",
+    "humanities": "人文科學",
+    "social_science": "社會科學",
+    "natural_science": "自然科學",
+    "engineering": "工程技術",
+    "medicine": "醫藥衛生",
+    "arts": "藝術體育",
+    "business": "經濟管理",
+    "law": "法學",
+    "education": "教育",
+    "agriculture": "農學",
+    "china_mainland": "中國大陸",
+    "hong_kong_macau_taiwan": "港澳臺地區",
+    "overseas_chinese": "海外華僑",
+    "other_country": "其他國家/地區",
+    "north_china": "華北地區",
+    "northeast_china": "東北地區",
+    "east_china": "華東地區",
+    "central_china": "華中地區",
+    "south_china": "華南地區",
+    "southwest_china": "西南地區",
+    "northwest_china": "西北地區",
+    "overseas": "海外",
+    "heterosexual": "異性戀 / Heterosexual",
+    "homosexual": "同性戀 / Homosexual",
+    "gay": "Gay",
+    "lesbian": "Lesbian",
+    "bisexual": "雙性戀 / Bisexual",
+    "pansexual": "泛性戀 / Pansexual",
+    "asexual": "無性戀 / Asexual",
+    "demisexual": "半性戀 / Demisexual",
+    "queer": "酷兒 / Queer",
+    "questioning": "尚不確定 / Questioning",
+    "never_dated": "從未戀愛過",
+    "dated_before_currently_single": "曾經戀愛，目前單身",
+    "currently_in_relationship": "正在戀愛中",
+    "ambiguous_or_unofficial_relationship": "處於曖昧或非正式關係中",
+    "not_sure_how_to_define": "不確定如何定義目前關係",
+    "strongly_want": "很希望戀愛",
+    "somewhat_want": "比較希望戀愛",
+    "let_it_be": "順其自然",
+    "not_now": "暫時不想戀愛",
+    "clearly_not_want": "明確不想戀愛",
+    "very_important": "非常重要",
+    "somewhat_important": "比較重要",
+    "neutral": "一般",
+    "not_very_important": "不太重要",
+    "not_important_at_all": "完全不重要",
+    "serious_commitment": "以結婚為目的的認真交往",
+    "casual_dating": "享受當下，不一定以結婚為目的",
+    "let_nature_take_course": "順其自然，不刻意追求",
+    "marriage_oriented": "以尋找終身伴侶為目標",
+    "experience_oriented": "積累戀愛經驗為主",
+    "independent_love": "保持獨立，戀愛是生活的補充",
+    "fully_accept": "完全可以接受",
+    "somewhat_accept": "比較可以接受",
+    "depends": "視具體情況而定",
+    "somewhat_reject": "比較不能接受",
+    "fully_reject": "完全不能接受",
+    "very_positive": "非常積極",
+    "somewhat_positive": "比較積極",
+    "no_impact": "沒有明顯影響",
+    "somewhat_negative": "比較消極",
+    "very_negative": "非常消極",
+    "mutual_trust": "相互信任",
+    "communication": "有效溝通",
+    "respect": "相互尊重",
+    "shared_goals": "共同目標",
+    "emotional_support": "情感支持",
+    "personal_space": "個人空間",
+    "honesty": "誠實坦誠",
+    "loyalty": "忠誠專一",
+    "growth_together": "共同成長",
+    "passion": "激情浪漫",
+    "communicate_openly": "直接溝通，表達想法",
+    "cool_down_first": "先冷靜一段時間",
+    "seek_compromise": "尋求妥協方案",
+    "avoid_conflict": "迴避衝突，等對方先開口",
+    "ask_friends": "向朋友傾訴或尋求建議",
+    "seek_professional_help": "尋求專業心理諮詢",
+    "strong_pressure": "壓力很大",
+    "some_pressure": "有一定壓力",
+    "no_pressure": "沒有壓力",
+    "always": "總是尋求幫助",
+    "sometimes": "有時會",
+    "rarely": "很少",
+    "never": "從不",
+    "very_needed": "非常需要",
+    "somewhat_needed": "比較需要",
+    "not_very_needed": "不太需要",
+    "not_needed_at_all": "完全不需要",
+    "very_sufficient": "非常充足",
+    "somewhat_sufficient": "比較充足",
+    "somewhat_insufficient": "不太充足",
+    "very_insufficient": "非常不足",
+    "yes_18_or_above": "是，我已年滿 18 週歲",
+    "no_under_18": "否，我未滿 18 週歲",
+    "academic_pressure": "學業壓力",
+    "small_social_circle": "社交圈較小",
+    "lack_of_suitable_partner": "缺少合適的交往物件",
+    "financial_constraints": "經濟因素",
+    "family_expectations": "家庭期望或態度",
+    "personal_goals": "個人發展目標優先",
+    "past_experiences": "過往經歷影響",
+    "social_media_influence": "社交媒體影響",
+    "peer_pressure": "同輩壓力",
+    "no_time": "沒有足夠時間",
+    "personality": "性格相合",
+    "appearance": "外貌形象",
+    "values_match": "三觀一致",
+    "education_background": "教育背景",
+    "family_background": "家庭背景",
+    "sense_of_humor": "幽默感",
+    "emotional_stability": "情緒穩定",
+    "ambition": "上進心",
+    "shared_interests": "共同興趣",
+    "financial_stability": "經濟穩定",
+    "physical_attraction": "身體吸引力",
+    "kindness": "善良體貼"
+  },
+  "gender_options": [
+    {
+      "value": "female",
+      "label": "Female / 女性",
+      "group": "常規選項"
+    },
+    {
+      "value": "male",
+      "label": "Male / 男性",
+      "group": "常規選項"
+    },
+    {
+      "value": "prefer_not_to_say",
+      "label": "不願透露 / Prefer not to say",
+      "group": "常規選項"
+    },
+    {
+      "value": "not_sure",
+      "label": "尚不確定 / Not sure",
+      "group": "常規選項"
+    },
+    {
+      "value": "self_describe",
+      "label": "其他 / 自我描述 / Other / Self-describe",
+      "group": "常規選項"
+    },
+    {
+      "value": "woman",
+      "label": "Woman / 女性",
+      "group": "女性相關認同"
+    },
+    {
+      "value": "girl",
+      "label": "Girl / 女孩",
+      "group": "女性相關認同"
+    },
+    {
+      "value": "cisgender_woman",
+      "label": "Cisgender woman / 順性別女性",
+      "group": "女性相關認同"
+    },
+    {
+      "value": "cis_woman",
+      "label": "Cis woman / 順性別女性",
+      "group": "女性相關認同"
+    },
+    {
+      "value": "transgender_woman",
+      "label": "Transgender woman / 跨性別女性",
+      "group": "女性相關認同"
+    },
+    {
+      "value": "trans_woman",
+      "label": "Trans woman / 跨性別女性",
+      "group": "女性相關認同"
+    },
+    {
+      "value": "transfeminine",
+      "label": "Transfeminine / 跨女性化",
+      "group": "女性相關認同"
+    },
+    {
+      "value": "femme",
+      "label": "Femme / 女性化認同",
+      "group": "女性相關認同"
+    },
+    {
+      "value": "demigirl",
+      "label": "Demigirl / 半女性",
+      "group": "女性相關認同"
+    },
+    {
+      "value": "demiwoman",
+      "label": "Demiwoman / 半女性",
+      "group": "女性相關認同"
+    },
+    {
+      "value": "librafeminine",
+      "label": "Librafeminine / 偏女性的弱性別認同",
+      "group": "女性相關認同"
+    },
+    {
+      "value": "paragirl",
+      "label": "Paragirl / 大部分女性認同",
+      "group": "女性相關認同"
+    },
+    {
+      "value": "juxera",
+      "label": "Juxera / 接近女性但非完全女性",
+      "group": "女性相關認同"
+    },
+    {
+      "value": "girlflux",
+      "label": "Girlflux / 女性感強度流動",
+      "group": "女性相關認同"
+    },
+    {
+      "value": "man",
+      "label": "Man / 男性",
+      "group": "男性相關認同"
+    },
+    {
+      "value": "boy",
+      "label": "Boy / 男孩",
+      "group": "男性相關認同"
+    },
+    {
+      "value": "cisgender_man",
+      "label": "Cisgender man / 順性別男性",
+      "group": "男性相關認同"
+    },
+    {
+      "value": "cis_man",
+      "label": "Cis man / 順性別男性",
+      "group": "男性相關認同"
+    },
+    {
+      "value": "transgender_man",
+      "label": "Transgender man / 跨性別男性",
+      "group": "男性相關認同"
+    },
+    {
+      "value": "trans_man",
+      "label": "Trans man / 跨性別男性",
+      "group": "男性相關認同"
+    },
+    {
+      "value": "transmasculine",
+      "label": "Transmasculine / 跨男性化",
+      "group": "男性相關認同"
+    },
+    {
+      "value": "masc",
+      "label": "Masc / 男性化認同",
+      "group": "男性相關認同"
+    },
+    {
+      "value": "demiboy",
+      "label": "Demiboy / 半男性",
+      "group": "男性相關認同"
+    },
+    {
+      "value": "demiman",
+      "label": "Demiman / 半男性",
+      "group": "男性相關認同"
+    },
+    {
+      "value": "libramasculine",
+      "label": "Libramasculine / 偏男性的弱性別認同",
+      "group": "男性相關認同"
+    },
+    {
+      "value": "paraboy",
+      "label": "Paraboy / 大部分男性認同",
+      "group": "男性相關認同"
+    },
+    {
+      "value": "proxvir",
+      "label": "Proxvir / 接近男性但非完全男性",
+      "group": "男性相關認同"
+    },
+    {
+      "value": "boyflux",
+      "label": "Boyflux / 男性感強度流動",
+      "group": "男性相關認同"
+    },
+    {
+      "value": "nonbinary",
+      "label": "Non-binary / 非二元性別",
+      "group": "非二元與性別酷兒"
+    },
+    {
+      "value": "non_binary",
+      "label": "Non binary / 非二元性別",
+      "group": "非二元與性別酷兒"
+    },
+    {
+      "value": "enby",
+      "label": "Enby / 非二元",
+      "group": "非二元與性別酷兒"
+    },
+    {
+      "value": "genderqueer",
+      "label": "Genderqueer / 性別酷兒",
+      "group": "非二元與性別酷兒"
+    },
+    {
+      "value": "gender_nonconforming",
+      "label": "Gender non-conforming / 性別不順從",
+      "group": "非二元與性別酷兒"
+    },
+    {
+      "value": "gender_variant",
+      "label": "Gender variant / 性別變體",
+      "group": "非二元與性別酷兒"
+    },
+    {
+      "value": "gender_diverse",
+      "label": "Gender diverse / 多元性別",
+      "group": "非二元與性別酷兒"
+    },
+    {
+      "value": "gender_expansive",
+      "label": "Gender expansive / 擴展性別",
+      "group": "非二元與性別酷兒"
+    },
+    {
+      "value": "gender_creative",
+      "label": "Gender creative / 創造性性別表達",
+      "group": "非二元與性別酷兒"
+    },
+    {
+      "value": "gender_independent",
+      "label": "Gender independent / 獨立性別認同",
+      "group": "非二元與性別酷兒"
+    },
+    {
+      "value": "third_gender",
+      "label": "Third gender / 第三性別",
+      "group": "非二元與性別酷兒"
+    },
+    {
+      "value": "other_gender",
+      "label": "Other gender / 其他性別",
+      "group": "非二元與性別酷兒"
+    },
+    {
+      "value": "neither_man_nor_woman",
+      "label": "Neither man nor woman / 既非男性也非女性",
+      "group": "非二元與性別酷兒"
+    },
+    {
+      "value": "both_man_and_woman",
+      "label": "Both man and woman / 同時認同男性與女性",
+      "group": "非二元與性別酷兒"
+    },
+    {
+      "value": "between_man_and_woman",
+      "label": "Between man and woman / 介於男性與女性之間",
+      "group": "非二元與性別酷兒"
+    },
+    {
+      "value": "agender",
+      "label": "Agender / 無性別",
+      "group": "無性別、弱性別與中性"
+    },
+    {
+      "value": "genderless",
+      "label": "Genderless / 無性別",
+      "group": "無性別、弱性別與中性"
+    },
+    {
+      "value": "genderfree",
+      "label": "Genderfree / 不受性別定義",
+      "group": "無性別、弱性別與中性"
+    },
+    {
+      "value": "gendervoid",
+      "label": "Gendervoid / 性別空無",
+      "group": "無性別、弱性別與中性"
+    },
+    {
+      "value": "voidgender",
+      "label": "Voidgender / 空無性別",
+      "group": "無性別、弱性別與中性"
+    },
+    {
+      "value": "nullgender",
+      "label": "Nullgender / 空性別",
+      "group": "無性別、弱性別與中性"
+    },
+    {
+      "value": "neutrois",
+      "label": "Neutrois / 中性性別",
+      "group": "無性別、弱性別與中性"
+    },
+    {
+      "value": "neutral_gender",
+      "label": "Neutral gender / 中性性別",
+      "group": "無性別、弱性別與中性"
+    },
+    {
+      "value": "androgyne",
+      "label": "Androgyne / 雌雄同體式性別認同",
+      "group": "無性別、弱性別與中性"
+    },
+    {
+      "value": "androgynous",
+      "label": "Androgynous / 中性或雙性化認同",
+      "group": "無性別、弱性別與中性"
+    },
+    {
+      "value": "maverique",
+      "label": "Maverique / 獨立於男女框架的性別",
+      "group": "無性別、弱性別與中性"
+    },
+    {
+      "value": "aporagender",
+      "label": "Aporagender / 非男非女且具有明確性別感",
+      "group": "無性別、弱性別與中性"
+    },
+    {
+      "value": "aliagender",
+      "label": "Aliagender / 另性別",
+      "group": "無性別、弱性別與中性"
+    },
+    {
+      "value": "epicene",
+      "label": "Epicene / 中性",
+      "group": "無性別、弱性別與中性"
+    },
+    {
+      "value": "cassgender",
+      "label": "Cassgender / 性別對自我不重要",
+      "group": "無性別、弱性別與中性"
+    },
+    {
+      "value": "greygender",
+      "label": "Greygender / 弱性別感",
+      "group": "無性別、弱性別與中性"
+    },
+    {
+      "value": "graygender",
+      "label": "Graygender / 弱性別感",
+      "group": "無性別、弱性別與中性"
+    },
+    {
+      "value": "genderfluid",
+      "label": "Genderfluid / 性別流動",
+      "group": "流動性、變化性與多重性別"
+    },
+    {
+      "value": "genderflux",
+      "label": "Genderflux / 性別強度流動",
+      "group": "流動性、變化性與多重性別"
+    },
+    {
+      "value": "fluidflux",
+      "label": "Fluidflux / 性別類型與強度均流動",
+      "group": "流動性、變化性與多重性別"
+    },
+    {
+      "value": "bigender",
+      "label": "Bigender / 雙性別",
+      "group": "流動性、變化性與多重性別"
+    },
+    {
+      "value": "trigender",
+      "label": "Trigender / 三性別",
+      "group": "流動性、變化性與多重性別"
+    },
+    {
+      "value": "pangender",
+      "label": "Pangender / 泛性別",
+      "group": "流動性、變化性與多重性別"
+    },
+    {
+      "value": "polygender",
+      "label": "Polygender / 多性別",
+      "group": "流動性、變化性與多重性別"
+    },
+    {
+      "value": "multigender",
+      "label": "Multigender / 多重性別",
+      "group": "流動性、變化性與多重性別"
+    },
+    {
+      "value": "omnigender",
+      "label": "Omnigender / 全性別",
+      "group": "流動性、變化性與多重性別"
+    },
+    {
+      "value": "ambigender",
+      "label": "Ambigender / 雙重或模糊性別",
+      "group": "流動性、變化性與多重性別"
+    },
+    {
+      "value": "genderfae",
+      "label": "Genderfae / 不包含男性的性別流動",
+      "group": "流動性、變化性與多重性別"
+    },
+    {
+      "value": "genderfaun",
+      "label": "Genderfaun / 不包含女性的性別流動",
+      "group": "流動性、變化性與多重性別"
+    },
+    {
+      "value": "genderflor",
+      "label": "Genderflor / 不包含男性或女性的性別流動",
+      "group": "流動性、變化性與多重性別"
+    },
+    {
+      "value": "genderfruct",
+      "label": "Genderfruct / 性別波動",
+      "group": "流動性、變化性與多重性別"
+    },
+    {
+      "value": "genderfrith",
+      "label": "Genderfrith / 以男性與女性之外為主的流動",
+      "group": "流動性、變化性與多重性別"
+    },
+    {
+      "value": "genderdoe",
+      "label": "Genderdoe / 偏女性範圍流動",
+      "group": "流動性、變化性與多重性別"
+    },
+    {
+      "value": "genderbuck",
+      "label": "Genderbuck / 偏男性範圍流動",
+      "group": "流動性、變化性與多重性別"
+    },
+    {
+      "value": "demifluid",
+      "label": "Demifluid / 部分性別固定、部分流動",
+      "group": "流動性、變化性與多重性別"
+    },
+    {
+      "value": "demiflux",
+      "label": "Demiflux / 部分性別強度流動",
+      "group": "流動性、變化性與多重性別"
+    },
+    {
+      "value": "genderfluid_nonbinary",
+      "label": "Genderfluid non-binary / 非二元性別流動",
+      "group": "流動性、變化性與多重性別"
+    },
+    {
+      "value": "demigender",
+      "label": "Demigender / 半性別",
+      "group": "部分性別與連接性認同"
+    },
+    {
+      "value": "deminonbinary",
+      "label": "Deminonbinary / 半非二元",
+      "group": "部分性別與連接性認同"
+    },
+    {
+      "value": "demineutral",
+      "label": "Demineutral / 半中性",
+      "group": "部分性別與連接性認同"
+    },
+    {
+      "value": "demifluid_identity",
+      "label": "Demifluid identity / 半流動性別",
+      "group": "部分性別與連接性認同"
+    },
+    {
+      "value": "demiflux_identity",
+      "label": "Demiflux identity / 半強度流動性別",
+      "group": "部分性別與連接性認同"
+    },
+    {
+      "value": "semigender",
+      "label": "Semigender / 部分性別",
+      "group": "部分性別與連接性認同"
+    },
+    {
+      "value": "hemigender",
+      "label": "Hemigender / 半性別",
+      "group": "部分性別與連接性認同"
+    },
+    {
+      "value": "libragender",
+      "label": "Libragender / 弱性別認同",
+      "group": "部分性別與連接性認同"
+    },
+    {
+      "value": "librafluid",
+      "label": "Librafluid / 弱性別流動",
+      "group": "部分性別與連接性認同"
+    },
+    {
+      "value": "paragender",
+      "label": "Paragender / 大部分某性別認同",
+      "group": "部分性別與連接性認同"
+    },
+    {
+      "value": "perigender",
+      "label": "Perigender / 接近某性別認同",
+      "group": "部分性別與連接性認同"
+    },
+    {
+      "value": "quasigender",
+      "label": "Quasigender / 近似性別認同",
+      "group": "部分性別與連接性認同"
+    },
+    {
+      "value": "offgender",
+      "label": "Offgender / 與某性別接近但不完全相同",
+      "group": "部分性別與連接性認同"
+    },
+    {
+      "value": "gender_near",
+      "label": "Gender-near / 接近某性別",
+      "group": "部分性別與連接性認同"
+    },
+    {
+      "value": "two_spirit",
+      "label": "Two-Spirit / 雙靈",
+      "group": "文化、社群與歷史性別認同"
+    },
+    {
+      "value": "hijra",
+      "label": "Hijra / 海吉拉",
+      "group": "文化、社群與歷史性別認同"
+    },
+    {
+      "value": "faafafine",
+      "label": "Fa'afafine",
+      "group": "文化、社群與歷史性別認同"
+    },
+    {
+      "value": "faafatama",
+      "label": "Fa'afatama",
+      "group": "文化、社群與歷史性別認同"
+    },
+    {
+      "value": "muxe",
+      "label": "Muxe",
+      "group": "文化、社群與歷史性別認同"
+    },
+    {
+      "value": "travesti",
+      "label": "Travesti",
+      "group": "文化、社群與歷史性別認同"
+    },
+    {
+      "value": "bakla",
+      "label": "Bakla",
+      "group": "文化、社群與歷史性別認同"
+    },
+    {
+      "value": "kathoey",
+      "label": "Kathoey",
+      "group": "文化、社群與歷史性別認同"
+    },
+    {
+      "value": "waria",
+      "label": "Waria",
+      "group": "文化、社群與歷史性別認同"
+    },
+    {
+      "value": "mahu",
+      "label": "Māhū",
+      "group": "文化、社群與歷史性別認同"
+    },
+    {
+      "value": "fakaleiti",
+      "label": "Fakaleiti",
+      "group": "文化、社群與歷史性別認同"
+    },
+    {
+      "value": "akavaine",
+      "label": "Akava'ine",
+      "group": "文化、社群與歷史性別認同"
+    },
+    {
+      "value": "bissu",
+      "label": "Bissu",
+      "group": "文化、社群與歷史性別認同"
+    },
+    {
+      "value": "calabai",
+      "label": "Calabai",
+      "group": "文化、社群與歷史性別認同"
+    },
+    {
+      "value": "calalai",
+      "label": "Calalai",
+      "group": "文化、社群與歷史性別認同"
+    },
+    {
+      "value": "x_gender",
+      "label": "X-gender",
+      "group": "文化、社群與歷史性別認同"
+    },
+    {
+      "value": "x_jenda",
+      "label": "X-jenda",
+      "group": "文化、社群與歷史性別認同"
+    },
+    {
+      "value": "sekhet",
+      "label": "Sekhet",
+      "group": "文化、社群與歷史性別認同"
+    },
+    {
+      "value": "sworn_virgin",
+      "label": "Sworn virgin",
+      "group": "文化、社群與歷史性別認同"
+    },
+    {
+      "value": "femminiello",
+      "label": "Femminiello",
+      "group": "文化、社群與歷史性別認同"
+    },
+    {
+      "value": "guevedoche",
+      "label": "Guevedoche",
+      "group": "文化、社群與歷史性別認同"
+    },
+    {
+      "value": "transgender",
+      "label": "Transgender / 跨性別",
+      "group": "跨性別、非順性別與相關傘狀認同"
+    },
+    {
+      "value": "trans",
+      "label": "Trans / 跨性別",
+      "group": "跨性別、非順性別與相關傘狀認同"
+    },
+    {
+      "value": "trans_star",
+      "label": "Trans* / 跨性別傘狀認同",
+      "group": "跨性別、非順性別與相關傘狀認同"
+    },
+    {
+      "value": "non_cisgender",
+      "label": "Non-cisgender / 非順性別",
+      "group": "跨性別、非順性別與相關傘狀認同"
+    },
+    {
+      "value": "gender_minority",
+      "label": "Gender minority / 性別少數",
+      "group": "跨性別、非順性別與相關傘狀認同"
+    },
+    {
+      "value": "transsexual",
+      "label": "Transsexual / 跨性別者",
+      "group": "跨性別、非順性別與相關傘狀認同"
+    },
+    {
+      "value": "transvestite_identity",
+      "label": "Transvestite identity / 易裝相關身分認同",
+      "group": "跨性別、非順性別與相關傘狀認同"
+    },
+    {
+      "value": "crossdresser_identity",
+      "label": "Crossdresser identity / 易裝相關身分認同",
+      "group": "跨性別、非順性別與相關傘狀認同"
+    },
+    {
+      "value": "questioning_gender",
+      "label": "Questioning gender / 性別認同探索中",
+      "group": "跨性別、非順性別與相關傘狀認同"
+    },
+    {
+      "value": "gender_questioning",
+      "label": "Gender questioning / 性別認同探索中",
+      "group": "跨性別、非順性別與相關傘狀認同"
+    },
+    {
+      "value": "intergender",
+      "label": "Intergender / 間性別",
+      "group": "跨性別、非順性別與相關傘狀認同"
+    },
+    {
+      "value": "intersex_identity",
+      "label": "Intersex identity / 間性相關認同",
+      "group": "跨性別、非順性別與相關傘狀認同"
+    },
+    {
+      "value": "intersex_nonbinary",
+      "label": "Intersex non-binary / 間性非二元認同",
+      "group": "跨性別、非順性別與相關傘狀認同"
+    },
+    {
+      "value": "queer",
+      "label": "Queer / 酷兒",
+      "group": "其他廣義或自定義認同"
+    },
+    {
+      "value": "queer_gender",
+      "label": "Queer gender / 酷兒性別",
+      "group": "其他廣義或自定義認同"
+    },
+    {
+      "value": "pomogender",
+      "label": "Pomogender / 後現代性別認同",
+      "group": "其他廣義或自定義認同"
+    },
+    {
+      "value": "novigender",
+      "label": "Novigender / 難以歸類或描述的性別",
+      "group": "其他廣義或自定義認同"
+    },
+    {
+      "value": "autigender",
+      "label": "Autigender / 與自我體驗相關的性別認同",
+      "group": "其他廣義或自定義認同"
+    },
+    {
+      "value": "neurogender",
+      "label": "Neurogender / 與神經多樣性體驗相關的性別認同",
+      "group": "其他廣義或自定義認同"
+    },
+    {
+      "value": "xenogender",
+      "label": "Xenogender / 非傳統語義框架性別",
+      "group": "其他廣義或自定義認同"
+    },
+    {
+      "value": "aesthetigender",
+      "label": "Aesthetigender / 與審美體驗相關的性別",
+      "group": "其他廣義或自定義認同"
+    },
+    {
+      "value": "kingender",
+      "label": "Kingender / 與親緣或身分體驗相關的性別",
+      "group": "其他廣義或自定義認同"
+    },
+    {
+      "value": "personagender",
+      "label": "Personagender / 與人格體驗相關的性別",
+      "group": "其他廣義或自定義認同"
+    },
+    {
+      "value": "egogender",
+      "label": "Egogender / 以自我體驗定義的性別",
+      "group": "其他廣義或自定義認同"
+    },
+    {
+      "value": "charagender",
+      "label": "Charagender / 與角色體驗相關的性別",
+      "group": "其他廣義或自定義認同"
+    },
+    {
+      "value": "mirrorgender",
+      "label": "Mirrorgender / 鏡像性別",
+      "group": "其他廣義或自定義認同"
+    },
+    {
+      "value": "blurgender",
+      "label": "Blurgender / 模糊性別",
+      "group": "其他廣義或自定義認同"
+    },
+    {
+      "value": "chaosgender",
+      "label": "Chaosgender / 混沌性別",
+      "group": "其他廣義或自定義認同"
+    },
+    {
+      "value": "cosmicgender",
+      "label": "Cosmicgender / 宇宙性別",
+      "group": "其他廣義或自定義認同"
+    },
+    {
+      "value": "stargender",
+      "label": "Stargender / 星性別",
+      "group": "其他廣義或自定義認同"
+    },
+    {
+      "value": "solargender",
+      "label": "Solargender / 太陽性別",
+      "group": "其他廣義或自定義認同"
+    },
+    {
+      "value": "lunargender",
+      "label": "Lunargender / 月亮性別",
+      "group": "其他廣義或自定義認同"
+    },
+    {
+      "value": "cadensgender",
+      "label": "Cadensgender / 隨音樂或節律變化的性別",
+      "group": "其他廣義或自定義認同"
+    },
+    {
+      "value": "colorgender",
+      "label": "Colorgender / 與顏色體驗相關的性別",
+      "group": "其他廣義或自定義認同"
+    },
+    {
+      "value": "dreamgender",
+      "label": "Dreamgender / 夢境性別",
+      "group": "其他廣義或自定義認同"
+    },
+    {
+      "value": "oneirogender",
+      "label": "Oneirogender / 夢境相關性別",
+      "group": "其他廣義或自定義認同"
+    },
+    {
+      "value": "other_not_listed",
+      "label": "其他未列出 / Other (not listed)",
+      "group": "其他廣義或自定義認同"
+    },
+    {
+      "value": "prefer_to_self_describe",
+      "label": "我希望自己描述 / Prefer to self-describe",
+      "group": "其他廣義或自定義認同"
+    }
+  ],
+  "gender_groups": {
+    "常规选项": "常規選項",
+    "女性相关认同": "女性相關認同",
+    "男性相关认同": "男性相關認同",
+    "非二元与性别酷儿": "非二元與性別酷兒",
+    "无性别、弱性别与中性": "無性別、弱性別與中性",
+    "流动性、变化性与多重性别": "流動性、變化性與多重性別",
+    "部分性别与连接性认同": "部分性別與連接性認同",
+    "文化、社群与历史性别认同": "文化、社群與歷史性別認同",
+    "跨性别、非顺性别与相关伞状认同": "跨性別、非順性別與相關傘狀認同",
+    "其他广义或自定义认同": "其他廣義或自定義認同"
+  },
+  "errors": {
+    "请求格式错误": "請求格式錯誤。",
+    "请先同意知情同意说明": "請先同意知情同意說明。",
+    "本问卷仅面向年满_18_周岁的受访者": "本問卷僅面向年滿 18 週歲的受訪者。",
+    "年龄段选项不合法": "年齡段選項不合法。",
+    "教育阶段选项不合法": "教育階段選項不合法。",
+    "缺少_turnstile_验证": "缺少 人機驗證 驗證。",
+    "人机验证失败请刷新后重试": "人機驗證失敗，請重新整理後重試。",
+    "数据库未绑定": "資料庫未綁定。",
+    "性别认同自我描述不能超过_80_字": "性別認同自我描述不能超過 80 字。",
+    "性取向自我描述不能超过_80_字": "性取向自我描述不能超過 80 字。",
+    "恋爱状态选项不合法": "戀愛狀態選項不合法。",
+    "恋爱意愿选项不合法": "戀愛意願選項不合法。",
+    "数据库写入失败": "資料庫寫入失敗：",
+    "服务器内部错误": "伺服器內部錯誤：",
+    "method_not_allowed": "不允許的方法。",
+    "INVALID_REQUEST_FORMAT": "請求格式錯誤。",
+    "MISSING_CONSENT": "請先同意知情同意說明。",
+    "AGE_RESTRICTION": "本問卷僅面向年滿 18 週歲的受訪者。",
+    "INVALID_AGE_GROUP": "年齡段選項不合法。",
+    "INVALID_EDUCATION_STAGE": "教育階段選項不合法。",
+    "MISSING_TURNSTILE": "缺少 人機驗證 驗證。",
+    "TURNSTILE_FAILED": "人機驗證失敗，請重新整理後重試。",
+    "DATABASE_NOT_BOUND": "資料庫未綁定。",
+    "GENDER_DESCRIBE_TOO_LONG": "性別認同自我描述不能超過 80 字。",
+    "ORIENTATION_DESCRIBE_TOO_LONG": "性取向自我描述不能超過 80 字。",
+    "INVALID_RELATIONSHIP_STATUS": "戀愛狀態選項不合法。",
+    "INVALID_RELATIONSHIP_WILLINGNESS": "戀愛意願選項不合法。",
+    "DATABASE_WRITE_FAILED": "資料庫寫入失敗：",
+    "SERVER_INTERNAL_ERROR": "伺服器內部錯誤：",
+    "METHOD_NOT_ALLOWED": "不允許的方法。"
+  },
+  "decode.columns.paper_id": "問卷編號",
+  "decode.columns.is_adult": "是否年滿18歲",
+  "decode.columns.age_group": "年齡段",
+  "decode.columns.education_stage": "教育階段",
+  "decode.columns.major_category": "專業大類",
+  "decode.columns.nationality_background": "國籍/戶籍",
+  "decode.columns.region": "所在地區",
+  "decode.columns.gender_identity": "性別認同",
+  "decode.columns.sexual_orientation": "性取向",
+  "decode.columns.relationship_status": "戀愛狀態",
+  "decode.columns.relationship_willingness": "戀愛意願",
+  "decode.columns.love_importance": "戀愛重要性",
+  "decode.columns.influence_factors": "影響因素",
+  "decode.columns.love_view": "戀愛觀",
+  "decode.columns.partner_factors": "擇偶因素",
+  "decode.columns.long_distance_acceptance": "異地戀接受度",
+  "decode.columns.study_impact": "對學業影響",
+  "decode.columns.relationship_core_values": "關係核心",
+  "decode.columns.conflict_handling": "衝突處理",
+  "decode.columns.relationship_pressure": "戀愛壓力",
+  "decode.columns.boundary_awareness": "邊界感",
+  "decode.columns.help_seeking": "求助行為",
+  "decode.columns.school_education_need": "戀愛教育需求",
+  "decode.columns.school_support": "情感支持評價",
+  "decode.columns.open_problem": "困擾或挑戰",
+  "decode.columns.open_suggestion": "建議",
+  "decode.empty": "未填寫",
+  "decode.error.no_cipher": "請輸入密文",
+  "decode.error.no_key": "請輸入解密密鑰",
+  "decode.error.decrypt_failed": "解密失敗：{msg}",
+  "countries": {
+    "CN": "中國",
+    "TW": "中國臺灣省",
+    "MO": "中國澳門特別行政區",
+    "HK": "中國香港特別行政區",
+    "DK": "丹麥",
+    "UA": "烏克蘭",
+    "UZ": "烏茲別克斯坦",
+    "UY": "烏拉圭",
+    "YE": "也門",
+    "IL": "以色列",
+    "IQ": "伊拉克",
+    "IR": "伊朗",
+    "RU": "俄羅斯",
+    "IS": "冰島",
+    "LY": "利比亞",
+    "CA": "加拿大",
+    "GH": "加納",
+    "HU": "匈牙利",
+    "ZA": "南非",
+    "QA": "卡塔爾",
+    "LU": "盧森堡",
+    "IN": "印度",
+    "ID": "印度尼西亞",
+    "GT": "危地馬拉",
+    "CU": "古巴",
+    "KZ": "哈薩克斯坦",
+    "CO": "哥倫比亞",
+    "CR": "哥斯達黎加",
+    "TR": "土耳其",
+    "EG": "埃及",
+    "MX": "墨西哥",
+    "AT": "奧地利",
+    "VE": "委內瑞拉",
+    "BD": "孟加拉國",
+    "NG": "尼日利亞",
+    "NP": "尼泊爾",
+    "PK": "巴基斯坦",
+    "PG": "巴布亞新幾內亞",
+    "PA": "巴拿馬",
+    "BR": "巴西",
+    "GR": "希臘",
+    "DE": "德國",
+    "IT": "意大利",
+    "LV": "拉脫維亞",
+    "NO": "挪威",
+    "CZ": "捷克",
+    "MA": "摩洛哥",
+    "SK": "斯洛伐克",
+    "LK": "斯里蘭卡",
+    "SG": "新加坡",
+    "NZ": "新西蘭",
+    "JP": "日本",
+    "CL": "智利",
+    "KH": "柬埔寨",
+    "BE": "比利時",
+    "SA": "沙特阿拉伯",
+    "FR": "法國",
+    "PL": "波蘭",
+    "TH": "泰國",
+    "AU": "澳大利亞",
+    "IE": "愛爾蘭",
+    "JM": "牙買加",
+    "SE": "瑞典",
+    "CH": "瑞士",
+    "KW": "科威特",
+    "PE": "秘魯",
+    "LT": "立陶宛",
+    "JO": "約旦",
+    "MM": "緬甸",
+    "RO": "羅馬尼亞",
+    "US": "美國",
+    "LA": "老撾",
+    "KE": "肯尼亞",
+    "FI": "芬蘭",
+    "GB": "英國",
+    "NL": "荷蘭",
+    "PH": "菲律賓",
+    "PT": "葡萄牙",
+    "MN": "蒙古",
+    "ES": "西班牙",
+    "VN": "越南",
+    "AF": "阿富汗",
+    "DZ": "阿爾及利亞",
+    "AL": "阿爾巴尼亞",
+    "OM": "阿曼",
+    "AR": "阿根廷",
+    "AE": "阿聯酋",
+    "KR": "韓國",
+    "MV": "馬爾代夫",
+    "MY": "馬來西亞",
+    "MG": "馬達加斯加",
+    "LB": "黎巴嫩"
+  },
+  "gender.search_placeholder": "搜索...",
+  "gender.no_results": "未找到匹配項，你可以選擇“其他 / 自我描述”。"
+}
